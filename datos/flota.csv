@@ -1,0 +1,5 @@
+vehiculo_id,tipo,capacidad_kg,refrigerado,max_paradas
+V1,Camioneta refrigerada,1500,True,8
+V2,Camión seco,3500,False,10
+V3,Camioneta seca,1200,False,8
+V4,Pickup,800,False,6

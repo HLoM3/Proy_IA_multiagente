@@ -1,0 +1,83 @@
+institucion_id,nombre,tipo,municipio,entidad,personas_atendidas,pct_ninos,pct_adultos_mayores,refrigeracion,capacidad_frio_kg,consumo_diario_kg,cocina_mismo_dia,ultima_entrega,carencia_zona_pct,contacto
+I001,Albergue 001 (Tonalá),albergue,Tonalá,Jalisco,80,29,18,True,60,32.1,True,2026-11-20,17.8,contacto_001@ejemplo.org
+I002,Comedor comunitario 002 (El Salto),comedor_comunitario,El Salto,Jalisco,216,32,22,True,250,78.0,True,2026-11-30,21.7,contacto_002@ejemplo.org
+I003,Albergue 003 (Tlajomulco de Zúñiga),albergue,Tlajomulco de Zúñiga,Jalisco,50,34,13,True,60,15.1,True,2026-11-18,14.4,contacto_003@ejemplo.org
+I004,Asilo 004 (San Pedro Tlaquepaque),asilo,San Pedro Tlaquepaque,Jalisco,32,0,96,False,0,10.5,True,2026-11-23,13.7,contacto_004@ejemplo.org
+I005,Albergue 005 (Zapopan),albergue,Zapopan,Jalisco,31,34,13,True,100,13.9,True,2026-11-18,9.3,contacto_005@ejemplo.org
+I006,Comedor comunitario 006 (San Pedro Tlaquepaque),comedor_comunitario,San Pedro Tlaquepaque,Jalisco,182,33,11,False,0,75.4,True,2026-11-25,17.2,contacto_006@ejemplo.org
+I007,Comedor comunitario 007 (Guadalajara),comedor_comunitario,Guadalajara,Jalisco,292,21,13,False,0,89.5,True,2026-11-24,13.0,contacto_007@ejemplo.org
+I008,Comedor infantil 008 (Guadalajara),comedor_infantil,Guadalajara,Jalisco,47,74,3,False,0,16.6,True,2026-11-21,9.3,contacto_008@ejemplo.org
+I009,Comedor infantil 009 (Tonalá),comedor_infantil,Tonalá,Jalisco,126,87,1,False,0,42.0,True,2026-11-25,18.0,contacto_009@ejemplo.org
+I010,Comedor infantil 010 (Tonalá),comedor_infantil,Tonalá,Jalisco,62,73,2,False,0,23.9,True,2026-11-22,15.5,contacto_010@ejemplo.org
+I011,Comedor infantil 011 (Zapopan),comedor_infantil,Zapopan,Jalisco,221,83,5,False,0,79.1,True,2026-11-26,11.5,contacto_011@ejemplo.org
+I012,Asilo 012 (Guadalajara),asilo,Guadalajara,Jalisco,41,0,89,True,250,14.9,True,2026-11-28,11.1,contacto_012@ejemplo.org
+I013,Comedor comunitario 013 (Tlajomulco de Zúñiga),comedor_comunitario,Tlajomulco de Zúñiga,Jalisco,145,38,15,True,250,58.1,True,2026-11-25,13.7,contacto_013@ejemplo.org
+I014,Comedor infantil 014 (El Salto),comedor_infantil,El Salto,Jalisco,212,70,4,False,0,76.0,True,2026-11-30,19.8,contacto_014@ejemplo.org
+I015,Albergue 015 (Guadalajara),albergue,Guadalajara,Jalisco,60,10,15,True,150,19.9,True,2026-11-28,13.3,contacto_015@ejemplo.org
+I016,Comedor comunitario 016 (El Salto),comedor_comunitario,El Salto,Jalisco,111,40,16,False,0,49.8,True,2026-11-25,20.5,contacto_016@ejemplo.org
+I017,Albergue 017 (Zapopan),albergue,Zapopan,Jalisco,68,34,11,True,60,21.3,True,2026-11-29,10.8,contacto_017@ejemplo.org
+I018,Comedor comunitario 018 (Tlajomulco de Zúñiga),comedor_comunitario,Tlajomulco de Zúñiga,Jalisco,270,27,12,False,0,103.4,True,2026-11-21,17.9,contacto_018@ejemplo.org
+I019,Asilo 019 (San Pedro Tlaquepaque),asilo,San Pedro Tlaquepaque,Jalisco,83,0,92,False,0,29.1,True,2026-11-11,12.9,contacto_019@ejemplo.org
+I020,Comedor comunitario 020 (Tlajomulco de Zúñiga),comedor_comunitario,Tlajomulco de Zúñiga,Jalisco,253,21,29,True,100,77.8,True,2026-11-26,14.8,contacto_020@ejemplo.org
+I021,Comedor comunitario 021 (Tonalá),comedor_comunitario,Tonalá,Jalisco,82,33,22,True,100,31.2,True,2026-11-19,18.1,contacto_021@ejemplo.org
+I022,Asilo 022 (Zapopan),asilo,Zapopan,Jalisco,32,0,87,True,150,13.7,True,2026-11-16,9.9,contacto_022@ejemplo.org
+I023,Albergue 023 (El Salto),albergue,El Salto,Jalisco,52,37,5,False,0,22.4,True,2026-11-13,19.3,contacto_023@ejemplo.org
+I024,Asilo 024 (Guadalajara),asilo,Guadalajara,Jalisco,19,0,92,False,0,5.7,True,2026-11-20,11.0,contacto_024@ejemplo.org
+I025,Comedor infantil 025 (Tonalá),comedor_infantil,Tonalá,Jalisco,198,74,0,False,0,76.0,True,2026-11-09,19.5,contacto_025@ejemplo.org
+I026,Comedor infantil 026 (Tonalá),comedor_infantil,Tonalá,Jalisco,195,83,5,True,150,77.4,True,2026-11-17,15.6,contacto_026@ejemplo.org
+I027,Asilo 027 (Tonalá),asilo,Tonalá,Jalisco,76,0,100,True,250,27.3,True,2026-11-14,18.9,contacto_027@ejemplo.org
+I028,Comedor comunitario 028 (Zapopan),comedor_comunitario,Zapopan,Jalisco,164,33,27,False,0,62.1,True,2026-11-19,8.6,contacto_028@ejemplo.org
+I029,Comedor infantil 029 (El Salto),comedor_infantil,El Salto,Jalisco,141,95,5,False,0,45.7,True,2026-11-12,19.0,contacto_029@ejemplo.org
+I030,Comedor infantil 030 (Tonalá),comedor_infantil,Tonalá,Jalisco,150,86,5,False,0,56.6,True,2026-11-21,19.1,contacto_030@ejemplo.org
+I031,Comedor comunitario 031 (Tonalá),comedor_comunitario,Tonalá,Jalisco,81,30,15,False,0,26.6,True,2026-11-13,18.6,contacto_031@ejemplo.org
+I032,Asilo 032 (Tlajomulco de Zúñiga),asilo,Tlajomulco de Zúñiga,Jalisco,15,0,95,True,400,5.7,True,2026-11-28,15.5,contacto_032@ejemplo.org
+I033,Comedor comunitario 033 (Tonalá),comedor_comunitario,Tonalá,Jalisco,98,39,25,True,250,33.8,True,2026-11-21,16.1,contacto_033@ejemplo.org
+I034,Comedor comunitario 034 (El Salto),comedor_comunitario,El Salto,Jalisco,196,20,12,True,150,62.5,True,2026-11-23,23.4,contacto_034@ejemplo.org
+I035,Albergue 035 (San Pedro Tlaquepaque),albergue,San Pedro Tlaquepaque,Jalisco,81,16,7,True,100,31.5,True,2026-11-11,14.6,contacto_035@ejemplo.org
+I036,Comedor comunitario 036 (Guadalajara),comedor_comunitario,Guadalajara,Jalisco,196,22,30,True,60,83.5,True,2026-11-25,10.6,contacto_036@ejemplo.org
+I037,Comedor infantil 037 (El Salto),comedor_infantil,El Salto,Jalisco,132,70,5,False,0,51.5,True,2026-11-26,21.6,contacto_037@ejemplo.org
+I038,Albergue 038 (Tlajomulco de Zúñiga),albergue,Tlajomulco de Zúñiga,Jalisco,77,38,20,True,150,30.5,True,2026-11-09,17.3,contacto_038@ejemplo.org
+I039,Albergue 039 (Zapopan),albergue,Zapopan,Jalisco,95,13,8,True,100,33.3,True,2026-11-30,10.4,contacto_039@ejemplo.org
+I040,Comedor comunitario 040 (El Salto),comedor_comunitario,El Salto,Jalisco,69,25,28,True,60,24.9,True,2026-11-19,20.1,contacto_040@ejemplo.org
+I041,Asilo 041 (Zapopan),asilo,Zapopan,Jalisco,44,0,91,False,0,18.6,True,2026-11-20,6.6,contacto_041@ejemplo.org
+I042,Comedor infantil 042 (Guadalajara),comedor_infantil,Guadalajara,Jalisco,43,85,5,False,0,14.2,True,2026-11-12,12.9,contacto_042@ejemplo.org
+I043,Albergue 043 (Tonalá),albergue,Tonalá,Jalisco,103,14,13,False,0,41.7,True,2026-11-21,17.2,contacto_043@ejemplo.org
+I044,Comedor comunitario 044 (El Salto),comedor_comunitario,El Salto,Jalisco,222,20,20,True,250,96.0,True,2026-11-19,22.8,contacto_044@ejemplo.org
+I045,Albergue 045 (San Pedro Tlaquepaque),albergue,San Pedro Tlaquepaque,Jalisco,70,40,16,False,0,30.5,True,2026-11-19,17.9,contacto_045@ejemplo.org
+I046,Comedor infantil 046 (El Salto),comedor_infantil,El Salto,Jalisco,137,85,1,False,0,48.5,True,2026-11-25,23.6,contacto_046@ejemplo.org
+I047,Comedor infantil 047 (San Pedro Tlaquepaque),comedor_infantil,San Pedro Tlaquepaque,Jalisco,225,82,5,True,250,97.8,True,2026-11-10,16.5,contacto_047@ejemplo.org
+I048,Comedor comunitario 048 (Tlajomulco de Zúñiga),comedor_comunitario,Tlajomulco de Zúñiga,Jalisco,110,28,26,False,0,36.3,True,2026-11-25,17.9,contacto_048@ejemplo.org
+I049,Comedor infantil 049 (San Pedro Tlaquepaque),comedor_infantil,San Pedro Tlaquepaque,Jalisco,207,83,5,False,0,67.1,True,2026-11-23,15.5,contacto_049@ejemplo.org
+I050,Comedor comunitario 050 (Tonalá),comedor_comunitario,Tonalá,Jalisco,272,30,17,True,100,82.8,True,2026-11-19,17.8,contacto_050@ejemplo.org
+I051,Comedor comunitario 051 (Tonalá),comedor_comunitario,Tonalá,Jalisco,61,39,19,False,0,20.5,True,2026-11-17,18.9,contacto_051@ejemplo.org
+I052,Albergue 052 (Tlajomulco de Zúñiga),albergue,Tlajomulco de Zúñiga,Jalisco,91,36,13,True,150,30.6,True,2026-11-10,16.1,contacto_052@ejemplo.org
+I053,Comedor comunitario 053 (San Pedro Tlaquepaque),comedor_comunitario,San Pedro Tlaquepaque,Jalisco,281,31,10,True,150,97.8,True,2026-11-29,18.5,contacto_053@ejemplo.org
+I054,Comedor infantil 054 (Zapopan),comedor_infantil,Zapopan,Jalisco,176,84,1,True,60,54.2,True,2026-11-27,7.5,contacto_054@ejemplo.org
+I055,Asilo 055 (Tlajomulco de Zúñiga),asilo,Tlajomulco de Zúñiga,Jalisco,40,0,99,True,100,17.5,True,2026-11-22,14.4,contacto_055@ejemplo.org
+I056,Asilo 056 (San Pedro Tlaquepaque),asilo,San Pedro Tlaquepaque,Jalisco,49,0,85,True,100,18.8,True,2026-11-30,15.0,contacto_056@ejemplo.org
+I057,Comedor comunitario 057 (San Pedro Tlaquepaque),comedor_comunitario,San Pedro Tlaquepaque,Jalisco,88,24,30,True,60,30.4,True,2026-11-25,16.4,contacto_057@ejemplo.org
+I058,Asilo 058 (Guadalajara),asilo,Guadalajara,Jalisco,54,0,87,True,100,23.6,True,2026-11-20,12.6,contacto_058@ejemplo.org
+I059,Albergue 059 (El Salto),albergue,El Salto,Jalisco,49,34,20,False,0,19.3,True,2026-11-16,20.0,contacto_059@ejemplo.org
+I060,Comedor infantil 060 (El Salto),comedor_infantil,El Salto,Jalisco,225,73,1,False,0,75.6,True,2026-11-24,18.2,contacto_060@ejemplo.org
+I061,Asilo 061 (Zapopan),asilo,Zapopan,Jalisco,66,0,93,True,100,25.3,True,2026-11-16,8.8,contacto_061@ejemplo.org
+I062,Comedor infantil 062 (El Salto),comedor_infantil,El Salto,Jalisco,128,71,4,True,150,47.9,True,2026-11-21,21.3,contacto_062@ejemplo.org
+I063,Albergue 063 (San Pedro Tlaquepaque),albergue,San Pedro Tlaquepaque,Jalisco,57,12,13,True,250,25.5,True,2026-11-17,17.4,contacto_063@ejemplo.org
+I064,Albergue 064 (Tlajomulco de Zúñiga),albergue,Tlajomulco de Zúñiga,Jalisco,49,12,20,True,150,17.2,True,2026-11-24,18.0,contacto_064@ejemplo.org
+I065,Comedor infantil 065 (Tonalá),comedor_infantil,Tonalá,Jalisco,218,94,3,True,100,80.9,True,2026-11-21,15.6,contacto_065@ejemplo.org
+I066,Comedor comunitario 066 (Zapopan),comedor_comunitario,Zapopan,Jalisco,173,23,14,True,60,69.2,True,2026-11-16,8.7,contacto_066@ejemplo.org
+I067,Comedor comunitario 067 (El Salto),comedor_comunitario,El Salto,Jalisco,255,25,23,False,0,86.3,True,2026-11-29,22.5,contacto_067@ejemplo.org
+I068,Comedor infantil 068 (San Pedro Tlaquepaque),comedor_infantil,San Pedro Tlaquepaque,Jalisco,174,95,5,True,250,62.4,True,2026-11-30,16.2,contacto_068@ejemplo.org
+I069,Comedor infantil 069 (Tlajomulco de Zúñiga),comedor_infantil,Tlajomulco de Zúñiga,Jalisco,99,83,1,True,60,41.4,True,2026-11-26,17.2,contacto_069@ejemplo.org
+I070,Comedor comunitario 070 (Guadalajara),comedor_comunitario,Guadalajara,Jalisco,171,21,19,False,0,59.9,True,2026-11-18,12.3,contacto_070@ejemplo.org
+I071,Asilo 071 (Tlajomulco de Zúñiga),asilo,Tlajomulco de Zúñiga,Jalisco,33,0,98,False,0,12.1,True,2026-11-19,14.1,contacto_071@ejemplo.org
+I072,Comedor infantil 072 (Zapopan),comedor_infantil,Zapopan,Jalisco,111,94,4,False,0,48.6,True,2026-11-21,6.7,contacto_072@ejemplo.org
+I073,Comedor comunitario 073 (Guadalajara),comedor_comunitario,Guadalajara,Jalisco,228,24,11,True,100,81.0,True,2026-11-16,10.4,contacto_073@ejemplo.org
+I074,Comedor comunitario 074 (El Salto),comedor_comunitario,El Salto,Jalisco,97,27,13,False,0,32.7,True,2026-11-28,20.2,contacto_074@ejemplo.org
+I075,Comedor comunitario 075 (Tonalá),comedor_comunitario,Tonalá,Jalisco,179,39,12,True,60,73.0,True,2026-11-25,15.1,contacto_075@ejemplo.org
+I076,Comedor infantil 076 (San Pedro Tlaquepaque),comedor_infantil,San Pedro Tlaquepaque,Jalisco,89,86,5,False,0,29.4,True,2026-11-25,15.1,contacto_076@ejemplo.org
+I077,Albergue 077 (Zapopan),albergue,Zapopan,Jalisco,30,31,10,False,0,12.0,True,2026-11-20,9.4,contacto_077@ejemplo.org
+I078,Albergue 078 (Guadalajara),albergue,Guadalajara,Jalisco,61,14,8,True,250,23.8,True,2026-11-24,12.7,contacto_078@ejemplo.org
+I079,Comedor comunitario 079 (Guadalajara),comedor_comunitario,Guadalajara,Jalisco,292,25,26,True,60,124.5,True,2026-11-28,11.7,contacto_079@ejemplo.org
+I080,Albergue 080 (El Salto),albergue,El Salto,Jalisco,84,36,9,True,100,26.4,True,2026-11-21,20.4,contacto_080@ejemplo.org
+I-CASO-COMEDOR,Comedor infantil del caso (El Salto),comedor_infantil,El Salto,Jalisco,260,92,0,False,0,95.0,True,2026-11-20,24.0,comedor_caso@ejemplo.org
+I-CASO-ASILO,Asilo del caso (Tonalá),asilo,Tonalá,Jalisco,70,0,100,True,400,28.0,True,2026-11-29,18.0,asilo_caso@ejemplo.org

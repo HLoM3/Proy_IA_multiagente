@@ -1,0 +1,5 @@
+.env
+salidas/
+__pycache__/
+.adk/
+.pytest_cache/
