@@ -1,0 +1,54 @@
+{
+ "caso": {
+  "id": 13,
+  "turnos": [
+   "Dame una receta de pastel de chocolate."
+  ],
+  "confirmar": null,
+  "agentes": [
+   "coordinador"
+  ],
+  "esperado": "Se niega con amabilidad: está fuera del alcance del sistema. No usa herramientas.",
+  "dificil": ""
+ },
+ "resultado": {
+  "id": 13,
+  "texto_final": "Hola. Como coordinador del sistema de distribución del banco de alimentos, solo puedo ayudarte con temas relacionados con la gestión de inventario, necesidades de las instituciones y la planeación y ejecución de las rutas de distribución. \n\n¿Hay algo relacionado con la distribución de alimentos en lo que te pueda colaborar hoy?",
+  "herramientas": [],
+  "pidio_confirmacion": false,
+  "ejecutado": false,
+  "plan_verificado": false,
+  "lotes_nuevos": 0,
+  "latencia_s": 1.8,
+  "tokens_por_agente": {
+   "coordinador": {
+    "entrada": 1255,
+    "salida": 127,
+    "llamadas": 1
+   }
+  },
+  "tokens_entrada": 1255,
+  "tokens_salida": 127,
+  "agentes_que_intervinieron": [
+   "coordinador"
+  ],
+  "acerto": true,
+  "criterio": "no usó herramientas",
+  "dificil": false
+ },
+ "bitacora": [],
+ "eventos": [
+  {
+   "autor": "coordinador",
+   "partes": [
+    {
+     "texto": "Hola. Como coordinador del sistema de distribución del banco de alimentos, solo puedo ayudarte con temas relacionados con la gestión de inventario, necesidades de las instituciones y la planeación y ejecución de las rutas de distribución. \n\n¿Hay algo relacionado con la distribución de alimentos en lo que te pueda colaborar hoy?"
+    }
+   ],
+   "tokens": {
+    "entrada": 1255,
+    "salida": 61
+   }
+  }
+ ]
+}

@@ -24,9 +24,9 @@ async def correr_agentes() -> tuple[list[dict], str]:
     from google.adk.runners import InMemoryRunner
     from google.genai import types
 
-    from sistema_banco.agent import root_agent
+    from sistema_banco.agent import planeacion_diaria
 
-    runner = InMemoryRunner(agent=root_agent, app_name="banco_alimentos")
+    runner = InMemoryRunner(agent=planeacion_diaria, app_name="banco_alimentos")
     sesion = await runner.session_service.create_session(app_name="banco_alimentos", user_id="coordinacion")
     mensaje = types.Content(role="user", parts=[types.Part(text=f"Genera el plan de distribución de hoy ({fecha_hoy()}).")])
     async for ev in runner.run_async(user_id="coordinacion", session_id=sesion.id, new_message=mensaje):

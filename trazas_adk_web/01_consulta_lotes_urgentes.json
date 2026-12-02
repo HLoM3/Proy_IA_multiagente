@@ -1,0 +1,180 @@
+{
+ "id": "e76ae292-087f-45f2-b168-57df66b41a51",
+ "appName": "sistema_banco",
+ "userId": "coordinacion",
+ "state": {
+  "bitacora": [
+   {
+    "agente": "agente_inventario",
+    "herramienta": "resumen_lotes_urgentes",
+    "args": {
+     "max_lotes": 20
+    }
+   },
+   {
+    "agente": "coordinador",
+    "herramienta": "agente_inventario",
+    "args": {
+     "request": "¿Qué lotes caducan hoy o mañana?"
+    }
+   }
+  ],
+  "resumen_inventario": "Los siguientes lotes tienen entre 1 y 2 días de vida útil restante:\n\n**Caducan mañana (1 día restante):**\n* **L02807**: Coliflor (118.1 kg) — *estimado*\n* **L02665**: Mandarina (110.6 kg) — *estimado*\n* **L02658**: Nopal (86.0 kg) — *estimado*\n* **L-CASO-SINFECHA**: Guanábana (60.0 kg) — *sin fecha/estimado*\n* **L02828**: Lechuga (55.8 kg) — *estimado*\n* **L02792**: Ejote (35.2 kg) — *estimado*\n* **L02782**: Ejote (26.0 kg) — *estimado*\n* **L02741**: Tortilla de maíz (15.6 kg) — *estimado*\n* **L02726**: Mango (13.6 kg) — *estimado*\n* **L02795**: Comida preparada (3.9 kg) — *fecha de caducidad*\n\n**Caducan en 2 días:**\n* **L-CASO-JITOMATE**: Jitomate (800.0 kg) — *fecha de caducidad*\n* **L02682**: Leche (52.3 kg) — *estimado*\n* **L02824**: Lechuga (38.9 kg) — *estimado*\n* **L02829**: Bolillo (37.8 kg) — *fecha de caducidad*\n* **L02817**: Pan dulce (36.7 kg) — *fecha de caducidad*\n* **L02804**: Coliflor (22.7 kg) — *estimado*\n* **L02787**: Brócoli (13.9 kg) — *estimado*\n* **L02679**: Mango (8.0 kg) — *estimado*"
+ },
+ "events": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "¿Qué lotes caducan hoy o mañana?"
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-25425163-d786-4e79-8ade-bc30d0c0ef67",
+   "author": "user",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": ""
+   },
+   "id": "ea10a8f7-5711-462b-96d1-d48885f0d698",
+   "timestamp": 1796246276.6332705
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "functionCall": {
+       "id": "call_9525996630508426160",
+       "args": {
+        "request": "¿Qué lotes caducan hoy o mañana?"
+       },
+       "name": "agente_inventario"
+      },
+      "thoughtSignature": "EuwHCukHAVjVB3uQa4yH8XrK8SMu_XsKmGmcw1uQK9vvUmDlacdt0VNlHEaBoVzvHkkotP5XdhJRBzB51AqnQp3wStFSB4DtOPT8C3OftsyiYdGD6Te-JtKOh0P2Os2uMAu9gSBN1ShQGS3i3AifVSWv0CejuBZ5_CqR3h8zCd2u42CmkYrBhFB3Alvh7f72WOT6eXLbRw08C98hGqjL7QgpjDrQu0-adNBpgUQ8xQipNvqrISwc3fb1IWCWXj0o6OFIEhE4Dn7bak_PQCZbVA3cVd5M8DWbEi6fCP5nykqd_hnyr3k6XovTF0grQJ9jXFd9PNNxHurxZho-z-LQOOy9EzXryk_MOfIXZf2jsQE_KsiAWtMZVTVbM9Ndem6DI8nKzHxmk4lIYVayjiNRgaFbIuio_jACtR0ng9nsfCR6zwHm2IP3tAqJao300IXmPf95qQMlINL91_DkI0jSFcBze6ks_7v9Rl-ZILHho5ppv8_T3g1_q2rVlZb8g3WFwszpyKxGbQ_UqN4a_19N1YQ8GrRLgOm8zcRiaBc2ekCLr60hIae6RsrPwaWQPs8jAjbgPX9Bpwg_uJo0oIyJSoZ6j9I2VbxGJpiLGk_6W3g3B3c7WF87NWVIyaHoHq0wZ_-JzTlfp3lYu0ijldCEiC4va_ROuwuKVXYq4v9SgBGAF3yMn744l5Zr3dQzaFMhAVCnhHqLjuuQUSc4PqnaepFJrVbe-gsj4U2neLDFr7G0WiG3cCbYLBSddqjuSyEyilpuchSm9sjSF4j5Q-Om-isvOaXNi0rgAp4zWe5CgUWPd07aTYddf3ACU0PKATaEKJ15gpUsCjIJuYPd4SIFB-Qvpg5okRLgBUE0Fzb4GE8zHofHHWCT0MQaj9benT9WqUmyP9Gkt0QALaR93xEkxVz32UDS15KHl4s7OgGzyXXcbj0IUo6ZAJqz-6tQJNa96eneAFS0wCrCO3wDEr5mjvlCjDVZdFIAvmn1OdWm1xZ5YDRtC8rCk844-pvO4SEkBhR8wQkjkYej_ojhrFwFIoxURtVsAwoM0zeFjsZSwgm7mXhzAG6KBby57hCLoVeOBd2oCGXkzbo8O9hoaeGDRHRVaIONHz1ySRNuDqP6JxxBF8orXAs9XM6B6ELq7JV6IoXv8hs0zvEM-iL-RDV2eoZxDSgxYAke7C2LGtKCJLGoucJlbhVd3LoIVGy85VC8pShQ1d1VXY02hSZHkRCehBevr6W8Tk6folJF81B2WV-ySHWOMybadoCbck-R_IkVODEBoZnWr1FlsMtl7FYgOd69HS9b0SFN8jXxN8oOraPHlgoe7pjdJposmt9CIh8="
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "candidatesTokenCount": 28,
+    "promptTokenCount": 1258,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1258
+     }
+    ],
+    "thoughtsTokenCount": 222,
+    "totalTokenCount": 1508
+   },
+   "invocationId": "e-25425163-d786-4e79-8ade-bc30d0c0ef67",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "longRunningToolIds": [],
+   "id": "d5d0c5e8-87b8-402b-bb42-71b05cc4a705",
+   "timestamp": 1796246276.740371
+  },
+  {
+   "content": {
+    "parts": [
+     {
+      "functionResponse": {
+       "id": "call_9525996630508426160",
+       "name": "agente_inventario",
+       "response": {
+        "result": "Los siguientes lotes tienen entre 1 y 2 días de vida útil restante:\n\n**Caducan mañana (1 día restante):**\n* **L02807**: Coliflor (118.1 kg) — *estimado*\n* **L02665**: Mandarina (110.6 kg) — *estimado*\n* **L02658**: Nopal (86.0 kg) — *estimado*\n* **L-CASO-SINFECHA**: Guanábana (60.0 kg) — *sin fecha/estimado*\n* **L02828**: Lechuga (55.8 kg) — *estimado*\n* **L02792**: Ejote (35.2 kg) — *estimado*\n* **L02782**: Ejote (26.0 kg) — *estimado*\n* **L02741**: Tortilla de maíz (15.6 kg) — *estimado*\n* **L02726**: Mango (13.6 kg) — *estimado*\n* **L02795**: Comida preparada (3.9 kg) — *fecha de caducidad*\n\n**Caducan en 2 días:**\n* **L-CASO-JITOMATE**: Jitomate (800.0 kg) — *fecha de caducidad*\n* **L02682**: Leche (52.3 kg) — *estimado*\n* **L02824**: Lechuga (38.9 kg) — *estimado*\n* **L02829**: Bolillo (37.8 kg) — *fecha de caducidad*\n* **L02817**: Pan dulce (36.7 kg) — *fecha de caducidad*\n* **L02804**: Coliflor (22.7 kg) — *estimado*\n* **L02787**: Brócoli (13.9 kg) — *estimado*\n* **L02679**: Mango (8.0 kg) — *estimado*"
+       }
+      }
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-25425163-d786-4e79-8ade-bc30d0c0ef67",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {
+     "bitacora": [
+      {
+       "agente": "agente_inventario",
+       "herramienta": "resumen_lotes_urgentes",
+       "args": {
+        "max_lotes": 20
+       }
+      },
+      {
+       "agente": "coordinador",
+       "herramienta": "agente_inventario",
+       "args": {
+        "request": "¿Qué lotes caducan hoy o mañana?"
+       }
+      }
+     ],
+     "resumen_inventario": "Los siguientes lotes tienen entre 1 y 2 días de vida útil restante:\n\n**Caducan mañana (1 día restante):**\n* **L02807**: Coliflor (118.1 kg) — *estimado*\n* **L02665**: Mandarina (110.6 kg) — *estimado*\n* **L02658**: Nopal (86.0 kg) — *estimado*\n* **L-CASO-SINFECHA**: Guanábana (60.0 kg) — *sin fecha/estimado*\n* **L02828**: Lechuga (55.8 kg) — *estimado*\n* **L02792**: Ejote (35.2 kg) — *estimado*\n* **L02782**: Ejote (26.0 kg) — *estimado*\n* **L02741**: Tortilla de maíz (15.6 kg) — *estimado*\n* **L02726**: Mango (13.6 kg) — *estimado*\n* **L02795**: Comida preparada (3.9 kg) — *fecha de caducidad*\n\n**Caducan en 2 días:**\n* **L-CASO-JITOMATE**: Jitomate (800.0 kg) — *fecha de caducidad*\n* **L02682**: Leche (52.3 kg) — *estimado*\n* **L02824**: Lechuga (38.9 kg) — *estimado*\n* **L02829**: Bolillo (37.8 kg) — *fecha de caducidad*\n* **L02817**: Pan dulce (36.7 kg) — *fecha de caducidad*\n* **L02804**: Coliflor (22.7 kg) — *estimado*\n* **L02787**: Brócoli (13.9 kg) — *estimado*\n* **L02679**: Mango (8.0 kg) — *estimado*"
+    },
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "e93a3344-99c4-4719-96ef-5e6a8ff1df5c",
+   "timestamp": 1796246290.940559
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "text": "El **Agente de Inventario** reporta los siguientes lotes que caducan hoy o en los próximos 1-2 días:\n\n### **Caducan mañana (1 día restante):**\n* **L02807**: Coliflor (118.1 kg)\n* **L02665**: Mandarina (110.6 kg)\n* **L02658**: Nopal (86.0 kg)\n* **L-CASO-SINFECHA**: Guanábana (60.0 kg)\n* **L02828**: Lechuga (55.8 kg)\n* **L02792**: Ejote (35.2 kg)\n* **L02782**: Ejote (26.0 kg)\n* **L02741**: Tortilla de maíz (15.6 kg)\n* **L02726**: Mango (13.6 kg)\n* **L02795**: Comida preparada (3.9 kg)\n\n### **Caducan en 2 días:**\n* **L-CASO-JITOMATE**: Jitomate (800.0 kg)\n* **L02682**: Leche (52.3 kg)\n* **L02824**: Lechuga (38.9 kg)\n* **L02829**: Bolillo (37.8 kg)\n* **L02817**: Pan dulce (36.7 kg)\n* **L02804**: Coliflor (22.7 kg)\n* **L02787**: Brócoli (13.9 kg)\n* **L02679**: Mango (8.0 kg)",
+      "thoughtSignature": "EuMDCuADAVjVB3sA3blk84R2ofev6gATXx1-x4RedNdshe2i_XqKkXlCkoHi5kSKuF9aIXdP9Vbc4Dsb2PiV7ye7t5dbzK7-SNekX8-sorgEDCWvsbNNJD8P4VjcgkSJewSzqXpX7pSwymffUOYS-RHwypEJ-9GLE0YSTAXdKPC2t6vQQ4cQRkVb2NZavnfHISttl7GkRbLKRd4v6h2GuXjeNAijALmuC1BVJpFTEVtbkNsQ4phKWlYbQ9nYBbRwpiSf-oE4YQIfkaHH3zRjEgSfVkFkm0Gf-67TwdWjArpz2NPdX4adWCusjJF0Lp5Dv-12I5d5WIuHnkKwCeszBbnk88StVgDBPAmZmkPnnTzcVNRm2znI0JPER0yXBwss8--WKUqSH3iHPNsjt68B9AF-HgupB2W6SJ8Yti62B7iz7YkJ0dI-BC8Tk3sPHGDCzy37vs8zZkY6Gbd8gTU4_AyIyJIR8ZBemfi19JPgaWR6zSDMgQuG5SdvgX7FgXceSjQrO36Txnvr7eWGWKWUpIFAdxSQ7Apn6I_h-oSAh8qS6s8JwxLhsXSNfS8ECNXV3WLhC_n_gg1TQeTZcFKf-vGG-4wyQJsDipTjQGDBtGS66nWNiuCuCz-OLHB91yL5rUersMYw"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "candidatesTokenCount": 405,
+    "promptTokenCount": 2019,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2019
+     }
+    ],
+    "thoughtsTokenCount": 66,
+    "totalTokenCount": 2490
+   },
+   "invocationId": "e-25425163-d786-4e79-8ade-bc30d0c0ef67",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "c87ae07d-22f6-4778-a6fe-72d06a739607",
+   "timestamp": 1796246290.9640458
+  }
+ ],
+ "lastUpdateTime": 1796246290.9640458
+}

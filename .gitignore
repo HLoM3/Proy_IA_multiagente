@@ -3,3 +3,6 @@ salidas/
 __pycache__/
 .adk/
 .pytest_cache/
+datos/fuentes/
+evals/*.log
+reporte/*.docx

@@ -1,7 +1,7 @@
 """Herramientas del agente de NECESIDADES (padrón de instituciones y datos de INEGI; no toca inventario).
 Responsable: Coordinador(a) de atención a instituciones."""
 from ..config import DIAS_MAX_SIN_ENTREGA, fecha_hoy
-from ..datos import cargar_carencia, cargar_entregas, cargar_instituciones
+from ..datos import _leer, cargar_carencia, cargar_entregas, cargar_instituciones
 from ..reglas import prioridad_institucion, rechazos_recientes
 
 
@@ -52,11 +52,22 @@ def consultar_historial_entregas(institucion_id: str) -> dict:
 
 
 def consultar_carencia_entidad(entidad: str) -> dict:
-    """Porcentaje de población con carencia por acceso a la alimentación en una entidad (INEGI)."""
+    """Porcentaje y miles de personas con carencia por acceso a la alimentación nutritiva y de calidad
+    en una entidad (o "Nacional"), INEGI, Pobreza multidimensional 2024."""
     for c in cargar_carencia():
         if c["entidad"].lower() == entidad.lower():
             return c
     return {"error": f"Sin dato para {entidad}", "disponibles": [c["entidad"] for c in cargar_carencia()]}
 
 
-HERRAMIENTAS = [resumen_instituciones_prioritarias, consultar_historial_entregas, consultar_carencia_entidad]
+def consultar_poblacion_municipio(municipio: str) -> dict:
+    """Población total y % de niños (0-14) y adultos mayores (60+) de un municipio de Jalisco (INEGI, Censo 2020)."""
+    filas = _leer("inegi/poblacion_municipios.csv")
+    for m in filas:
+        if m["municipio"].lower() == municipio.strip().lower():
+            return m
+    return {"error": f"Sin dato para {municipio}"}
+
+
+HERRAMIENTAS = [resumen_instituciones_prioritarias, consultar_historial_entregas, consultar_carencia_entidad,
+                consultar_poblacion_municipio]

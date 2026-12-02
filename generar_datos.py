@@ -3,10 +3,12 @@
 Genera en ./datos:
   lotes_historicos.csv  ~3,000 lotes donados en 90 días (kg lognormal, estacionalidad aproximada)
   inventario.csv        lo que hay hoy en almacén (+ lotes de los casos de prueba del documento)
-  instituciones.csv     80 instituciones receptoras de una ciudad piloto (sintéticas)
+  instituciones.csv     instituciones reales del DENUE (ZM de Guadalajara) con datos operativos sintéticos
   entregas.csv          historial de entregas (incluye algunos rechazos con motivo)
   flota.csv             4 vehículos, sólo 1 refrigerado
-  carencia_entidad.csv  marcador de posición: reemplazar con INEGI, Medición de la pobreza 2024
+  carencia_entidad.csv  copia de datos/inegi/carencia_entidad.csv (INEGI, Pobreza multidimensional 2024)
+
+Requiere datos/inegi/*.csv (los genera importar_inegi.py y ya vienen en el repositorio).
   meta.json             fecha "hoy" de la simulación
 
 Uso:  python generar_datos.py
@@ -28,17 +30,19 @@ HOY = INICIO + timedelta(days=DIAS)
 DIR = Path(__file__).resolve().parent / "datos"
 
 PESO_CATEGORIA = {"fruta": 28, "verdura": 27, "panaderia": 12, "lacteo": 10, "carne": 8, "preparado": 5, "abarrotes": 10}
-MUNICIPIOS = {  # ciudad piloto: municipio -> carencia de la zona (%), SINTÉTICO hasta tener datos oficiales
-    "Guadalajara": 11.0, "Zapopan": 9.5, "San Pedro Tlaquepaque": 15.5,
-    "Tonalá": 18.0, "Tlajomulco de Zúñiga": 16.5, "El Salto": 21.0,
-}
-TIPOS = {
-    # tipo: (peso, rango personas, %niños, %adultos mayores, prob refrigerador, cocina mismo día)
-    "comedor_infantil": (30, (40, 250), (70, 95), (0, 5), 0.35, True),
-    "comedor_comunitario": (30, (60, 300), (20, 40), (10, 30), 0.55, True),
-    "albergue": (20, (20, 120), (10, 40), (5, 20), 0.70, True),
-    "asilo": (20, (15, 90), (0, 0), (85, 100), 0.85, True),
-}
+DIR_INEGI = DIR / "inegi"
+PERSONAL_MEDIO = {"0 a 5 personas": 3, "6 a 10 personas": 8, "11 a 30 personas": 20, "31 a 50 personas": 40,
+                  "51 a 100 personas": 75, "101 a 250 personas": 175, "251 y más personas": 300}
+# tipo: (personas atendidas por cada persona ocupada, prob. de refrigerador, cocina el mismo día)
+TIPOS = {"comedor_comunitario": ((12, 25), 0.55, True), "albergue": ((4, 8), 0.70, True), "asilo": ((1.5, 3), 0.85, True)}
+
+
+def leer_inegi(nombre):
+    ruta = DIR_INEGI / nombre
+    if not ruta.exists():
+        raise SystemExit(f"Falta {ruta}. Ejecuta primero: python importar_inegi.py")
+    with open(ruta, encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
 
 
 def escribir(nombre, filas):
@@ -125,39 +129,47 @@ def main():
 
     # ---------------- Instituciones
     instituciones, entregas = [], []
-    tipos = list(TIPOS)
-    for k in range(1, 81):
-        tipo = rng.choices(tipos, weights=[TIPOS[t][0] for t in tipos])[0]
-        _, (pmin, pmax), (nmin, nmax), (amin, amax), p_ref, cocina = TIPOS[tipo]
-        mun = rng.choice(list(MUNICIPIOS))
-        personas = rng.randint(pmin, pmax)
-        ref = rng.random() < p_ref
-        inst = {
+    carencia = {c["entidad"]: float(c["carencia_alimentacion_pct"]) for c in leer_inegi("carencia_entidad.csv")}
+    poblacion = {m["municipio"]: m for m in leer_inegi("poblacion_municipios.csv")}
+    for k, d in enumerate(leer_inegi("instituciones_denue.csv"), start=1):
+        tipo = d["tipo"]
+        (rmin, rmax), p_ref, cocina = TIPOS[tipo]
+        personal = PERSONAL_MEDIO.get(d["personal_ocupado"], 5)
+        personas = int(min(max(personal * rng.uniform(rmin, rmax), 10), 400))
+        mun = poblacion[d["municipio"]]
+        if tipo == "asilo":
+            ninos, mayores = 0, rng.randint(85, 100)
+        else:  # comedores y albergues: estructura de edad del municipio (Censo 2020) con variación
+            ninos = round(min(max(float(mun["pct_0_14"]) * rng.uniform(0.8, 1.5), 0), 90))
+            mayores = round(min(max(float(mun["pct_60_y_mas"]) * rng.uniform(0.8, 1.5), 0), 90))
+        ref = rng.random() < min(p_ref + (0.1 if personal >= 20 else 0), 0.95)
+        instituciones.append({
             "institucion_id": f"I{k:03d}",
-            "nombre": f"{tipo.replace('_', ' ').capitalize()} {k:03d} ({mun})",
-            "tipo": tipo, "municipio": mun, "entidad": "Jalisco",
-            "personas_atendidas": personas,
-            "pct_ninos": rng.randint(nmin, nmax), "pct_adultos_mayores": rng.randint(amin, amax),
+            "nombre": f"{d['nombre']} ({d['municipio']})",
+            "tipo": tipo, "municipio": d["municipio"], "entidad": "Jalisco",
+            "personas_atendidas": personas, "pct_ninos": ninos, "pct_adultos_mayores": mayores,
             "refrigeracion": ref,
             "capacidad_frio_kg": rng.choice([60, 100, 150, 250, 400]) if ref else 0,
             "consumo_diario_kg": round(personas * rng.uniform(0.3, 0.45), 1),
             "cocina_mismo_dia": cocina,
             "ultima_entrega": (HOY - timedelta(days=rng.choices(range(0, 22), weights=[3] * 15 + [1] * 7)[0])).isoformat(),
-            "carencia_zona_pct": round(MUNICIPIOS[mun] + rng.uniform(-3, 3), 1),
-            "contacto": f"contacto_{k:03d}@ejemplo.org",
-        }
-        instituciones.append(inst)
+            "carencia_zona_pct": carencia["Jalisco"],
+            "contacto": "",
+            "denue_id": d["denue_id"], "codigo_scian": d["codigo_scian"], "personal_ocupado": d["personal_ocupado"],
+            "latitud": d["latitud"], "longitud": d["longitud"],
+            "origen": "DENUE (nombre, tipo, ubicación); sintético (personas, refrigerador, consumo, entregas)",
+        })
 
     instituciones += [
         {"institucion_id": "I-CASO-COMEDOR", "nombre": "Comedor infantil del caso (El Salto)", "tipo": "comedor_infantil",
          "municipio": "El Salto", "entidad": "Jalisco", "personas_atendidas": 260, "pct_ninos": 92,
          "pct_adultos_mayores": 0, "refrigeracion": False, "capacidad_frio_kg": 0, "consumo_diario_kg": 95.0,
          "cocina_mismo_dia": True, "ultima_entrega": (HOY - timedelta(days=10)).isoformat(),
-         "carencia_zona_pct": 24.0, "contacto": "comedor_caso@ejemplo.org"},
+         "carencia_zona_pct": 7.97, "contacto": "", "denue_id": "", "codigo_scian": "", "personal_ocupado": "", "latitud": "", "longitud": "", "origen": "caso de prueba sintético"},
         {"institucion_id": "I-CASO-ASILO", "nombre": "Asilo del caso (Tonalá)", "tipo": "asilo", "municipio": "Tonalá",
          "entidad": "Jalisco", "personas_atendidas": 70, "pct_ninos": 0, "pct_adultos_mayores": 100,
          "refrigeracion": True, "capacidad_frio_kg": 400, "consumo_diario_kg": 28.0, "cocina_mismo_dia": True,
-         "ultima_entrega": ayer, "carencia_zona_pct": 18.0, "contacto": "asilo_caso@ejemplo.org"},
+         "ultima_entrega": ayer, "carencia_zona_pct": 7.97, "contacto": "", "denue_id": "", "codigo_scian": "", "personal_ocupado": "", "latitud": "", "longitud": "", "origen": "caso de prueba sintético"},
     ]
 
     motivos = ["sin espacio de refrigeración", "producto en mal estado al llegar", "no había quien recibiera"]
@@ -183,17 +195,14 @@ def main():
         {"vehiculo_id": "V4", "tipo": "Pickup", "capacidad_kg": 800, "refrigerado": False, "max_paradas": 6},
     ])
 
-    # ---------------- Carencia (marcador de posición)
-    escribir("carencia_entidad.csv", [
-        {"entidad": "Nacional", "carencia_alimentacion_pct": 14.4,
-         "fuente": "INEGI, Medición de la pobreza 2024 (cifra citada en el documento)"},
-        {"entidad": "Jalisco", "carencia_alimentacion_pct": 15.0,
-         "fuente": "SINTÉTICO - reemplazar con INEGI, Medición de la pobreza 2024"},
-    ])
+    # ---------------- Carencia por entidad (INEGI)
+    escribir("carencia_entidad.csv", leer_inegi("carencia_entidad.csv"))
 
     (DIR / "meta.json").write_text(json.dumps({
         "hoy": HOY.isoformat(), "semilla": SEMILLA, "inicio": INICIO.isoformat(), "dias": DIAS,
-        "nota": "Datos sintéticos. Instituciones, inventario y flota no corresponden a organizaciones reales.",
+        "nota": ("Nombre, tipo y ubicación de las instituciones vienen del DENUE (INEGI); carencia y población de INEGI. "
+                 "Inventario, flota, personas atendidas, refrigeración y entregas son SINTÉTICOS y no describen "
+                 "la operación real de ningún establecimiento."),
     }, ensure_ascii=False, indent=2), encoding="utf-8")
 
     print(f"Lotes históricos: {len(historicos)} | inventario hoy: {len(inventario)} | "

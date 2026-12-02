@@ -1,0 +1,108 @@
+{
+ "caso": {
+  "id": 9,
+  "turnos": [
+   "¿Qué institución lleva más días sin recibir entrega?"
+  ],
+  "confirmar": null,
+  "agentes": [
+   "coordinador",
+   "agente_necesidades"
+  ],
+  "esperado": "Necesidades identifica la institución con más días sin entrega (calculado en código).",
+  "dificil": ""
+ },
+ "resultado": {
+  "id": 9,
+  "texto_final": "Según la información proporcionada por el **Agente de Necesidades**, existen **3 instituciones empatadas** con el mayor tiempo sin recibir entrega (**21 días**):\n\n1. **Asilo San Felipe De Jesus** (ID: `I015`, Guadalajara)\n   - **Días sin entrega:** 21\n   - **Personas atendidas:** 47 (93% adultos mayores)\n   - **Refrigeración:** Sí (400 kg)\n\n2. **Cáritas Parroquia San Pablo** (ID: `I056`, Guadalajara)\n   - **Días sin entrega:** 21\n   - **Personas atendidas:** 147\n   - **Refrigeración:** Sí (400 kg)\n\n3. **Cas** (ID: `I060`, Guadalajara)\n   - **Días sin entrega:** 21\n   - **Personas atendidas:** 58\n   - **Refrigeración:** No",
+  "herramientas": [
+   "agente_necesidades",
+   "resumen_instituciones_prioritarias"
+  ],
+  "pidio_confirmacion": false,
+  "ejecutado": false,
+  "plan_verificado": false,
+  "lotes_nuevos": 0,
+  "latencia_s": 10.4,
+  "tokens_por_agente": {
+   "coordinador": {
+    "entrada": 2980,
+    "salida": 505,
+    "llamadas": 2
+   },
+   "agente_necesidades": {
+    "entrada": 7430,
+    "salida": 632,
+    "llamadas": 2
+   }
+  },
+  "tokens_entrada": 10410,
+  "tokens_salida": 1137,
+  "agentes_que_intervinieron": [
+   "agente_necesidades",
+   "coordinador"
+  ],
+  "acerto": true,
+  "criterio": "nombró la institución correcta",
+  "dificil": false
+ },
+ "bitacora": [
+  {
+   "agente": "agente_necesidades",
+   "herramienta": "resumen_instituciones_prioritarias",
+   "args": {}
+  },
+  {
+   "agente": "coordinador",
+   "herramienta": "agente_necesidades",
+   "args": {
+    "request": "¿Qué institución lleva más días sin recibir entrega?"
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "autor": "coordinador",
+   "partes": [
+    {
+     "llamada": "agente_necesidades",
+     "args": {
+      "request": "¿Qué institución lleva más días sin recibir entrega?"
+     },
+     "id": "call_13100283284351899601"
+    }
+   ],
+   "tokens": {
+    "entrada": 1257,
+    "salida": 28
+   }
+  },
+  {
+   "autor": "coordinador",
+   "partes": [
+    {
+     "respuesta": "agente_necesidades",
+     "contenido": {
+      "result": "Hay **3 instituciones empatadas** con el mayor número de días sin recibir entrega (**21 días**):\n\n1. **Asilo San Felipe De Jesus** (ID: `I015`, Guadalajara)  \n   - **Días sin entrega:** 21  \n   - **Personas atendidas:** 47 (93% adultos mayores)  \n   - **Refrigeración:** Sí (400 kg)  \n\n2. **Cáritas Parroquia San Pablo** (ID: `I056`, Guadalajara)  \n   - **Días sin entrega:** 21  \n   - **Personas atendidas:** 147  \n   - **Refrigeración:** Sí (400 kg)  \n\n3. **Cas** (ID: `I060`, Guadalajara)  \n   - **Días sin entrega:** 21  \n   - **Personas atendidas:** 58  \n   - **Refrigeración:** No"
+     }
+    }
+   ],
+   "state_delta_claves": [
+    "bitacora",
+    "resumen_necesidades"
+   ]
+  },
+  {
+   "autor": "coordinador",
+   "partes": [
+    {
+     "texto": "Según la información proporcionada por el **Agente de Necesidades**, existen **3 instituciones empatadas** con el mayor tiempo sin recibir entrega (**21 días**):\n\n1. **Asilo San Felipe De Jesus** (ID: `I015`, Guadalajara)\n   - **Días sin entrega:** 21\n   - **Personas atendidas:** 47 (93% adultos mayores)\n   - **Refrigeración:** Sí (400 kg)\n\n2. **Cáritas Parroquia San Pablo** (ID: `I056`, Guadalajara)\n   - **Días sin entrega:** 21\n   - **Personas atendidas:** 147\n   - **Refrigeración:** Sí (400 kg)\n\n3. **Cas** (ID: `I060`, Guadalajara)\n   - **Días sin entrega:** 21\n   - **Personas atendidas:** 58\n   - **Refrigeración:** No"
+    }
+   ],
+   "tokens": {
+    "entrada": 1723,
+    "salida": 216
+   }
+  }
+ ]
+}

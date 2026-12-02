@@ -119,14 +119,24 @@ def test_envia_sin_aprobacion_se_niega():
         ejecutar_plan([asig("L1", "A", "VS", 20)], None)
 
 
-def test_ningun_agente_tiene_herramientas_de_ejecucion():
-    from sistema_banco.agent import agente_asignador, agente_inventario, agente_necesidades, agente_verificador
-    for ag in (agente_inventario, agente_necesidades, agente_asignador, agente_verificador):
-        nombres = {t.__name__ for t in ag.tools}
-        assert not any("ejecutar" in n or "enviar" in n for n in nombres)
-    # Sólo Inventario escribe inventario; el Verificador sólo lee
-    assert {"marcar_lote", "registrar_lote"} <= {t.__name__ for t in agente_inventario.tools}
-    assert not {"marcar_lote", "registrar_lote", "cambiar_kg"} & {t.__name__ for t in agente_verificador.tools}
+def test_permisos_de_herramientas_por_agente():
+    from google.adk.tools.mcp_tool import McpToolset
+    from sistema_banco.agent import (crear_asignador, crear_inventario, crear_necesidades, crear_verificador,
+                                     root_agent)
+
+    def nombres(ag):
+        return {getattr(t, "name", getattr(t, "__name__", "")) for t in ag.tools}
+
+    # Sólo Inventario se conecta al almacén (MCP); nadie más tiene herramientas que escriban inventario
+    assert any(isinstance(t, McpToolset) for t in crear_inventario().tools)
+    for ag in (crear_necesidades(), crear_asignador(), crear_verificador()):
+        assert not any(isinstance(t, McpToolset) for t in ag.tools)
+        assert not nombres(ag) & {"marcar_lote", "registrar_lote", "ejecutar_plan_aprobado"}
+    # El Verificador sólo lee
+    assert not nombres(crear_verificador()) & {"cambiar_kg", "quitar_asignacion", "agregar_asignacion"}
+    # La única acción que ejecuta el plan está en el coordinador y requiere confirmación humana
+    ejecutar = [t for t in root_agent.tools if getattr(t, "name", "") == "ejecutar_plan_aprobado"]
+    assert len(ejecutar) == 1 and ejecutar[0]._require_confirmation is True
 
 
 def test_borrador_con_datos_generados_cumple_reglas():

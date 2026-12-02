@@ -1,0 +1,47 @@
+# Changelog
+
+Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
+
+## [0.5.0] - 2026-12-02
+### Cambiado (cambio único entre la corrida 1 y la 2 de los evals)
+- `include_contents="none"` en Asignador y Verificador: reciben el contexto por state (`{resumen_*}`,
+  `{retroalimentacion_verificador}`, `{decisiones_asignador}`) y sus propias herramientas, en lugar del historial
+  completo de la sesión (que incluía todas las respuestas de herramientas de los otros agentes).
+### Agregado
+- `evals/traza_adk_web.py` y `trazas_adk_web/`: sesiones de `adk web` guardadas como trazas.
+- `reporte/generar_reporte.py`: llena la plantilla del reporte con los resultados de los evals.
+
+## [0.4.0] - 2026-12-02
+### Agregado
+- **Coordinador raíz** (`coordinador`, LlmAgent): habla con la coordinación de distribución, delega en los
+  agentes (AgentTool) y responde prompts libres (plan del día, consultas, registros).
+- **Aprobación humana con `require_confirmation`**: `ejecutar_plan_aprobado` es un
+  `FunctionTool(require_confirmation=True)`; no escribe hasta que la persona confirma en ADK y respeta el rechazo.
+- **Servidor MCP del almacén** (`servidor_mcp_almacen.py`): el agente de Inventario usa sus herramientas vía
+  `McpToolset` (stdio). Segundo tipo de herramienta además de funciones propias.
+- **Observabilidad** (`sistema_banco/trazas.py`): tokens por agente y bitácora de qué agente usó qué herramienta.
+- **Evals** (`evals/`): 15 casos (7 difíciles) con respuesta esperada, agentes esperados y revisión automática;
+  guardan aciertos, latencia, tokens por agente y la traza de eventos de cada caso.
+- `requirements.txt` con versiones fijas (google-adk 2.9.0).
+
+## [0.3.0] - 2026-12-02
+### Agregado
+- Fuentes públicas de INEGI (`importar_inegi.py`): carencia alimentaria por entidad (Pobreza multidimensional
+  2024), población por municipio (Censo 2020, ITER) e instituciones de asistencia social de la ZM de
+  Guadalajara (DENUE). Herramienta `consultar_poblacion_municipio` para Necesidades.
+### Cambiado
+- Las instituciones ahora son las 138 del DENUE (con datos operativos sintéticos).
+
+## [0.2.0] - 2026-12-02
+### Agregado
+- El Asignador decide con criterio propio: `analizar_propuesta` (kilos urgentes sin asignar, capacidad libre,
+  equidad, rechazos) y parámetros `horizonte_dias` / `excluir_instituciones` del borrador.
+- El Verificador revisa las decisiones de criterio del Asignador.
+### Cambiado
+- Inventario sintético realista (repartos y merma de días anteriores).
+
+## [0.1.0] - 2026-12-02
+### Agregado
+- Cuatro agentes (Inventario, Necesidades, Asignador, Verificador) con Google ADK: ParallelAgent + LoopAgent.
+- Reglas deterministas de vida útil, prioridad, inocuidad, capacidad y equidad (`reglas.py`).
+- Generador de datos sintéticos con semilla fija, aprobación humana en CLI (`main.py`) y 16 pruebas.

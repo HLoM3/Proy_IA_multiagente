@@ -4,34 +4,48 @@ ODS 12.3 (desperdicio de alimentos) y 2.1 (acceso a alimentación). Hecho con Go
 
 ## Agentes
 
-| Agente | Responsable | Permisos (herramientas) |
-|---|---|---|
-| Inventario | Coordinación de almacén | Lee y escribe `inventario.csv` (`marcar_lote`, `registrar_lote`) |
-| Necesidades | Atención a instituciones | Lee instituciones, entregas y carencia INEGI; no ve inventario |
-| Asignador | Coordinación de distribución | Lee todo; escribe sólo la propuesta (estado de la sesión) |
-| Verificador | Calidad e inocuidad | Sólo lectura; aprueba o regresa observaciones |
+| Agente | Responsable | Herramientas (tipo) | Permisos |
+|---|---|---|---|
+| Coordinador (raíz) | Coordinación de distribución | AgentTool de los demás; `ver_plan_actual`, `editar_plan`, `ejecutar_plan_aprobado` (funciones propias) | Única acción que escribe salidas; con `require_confirmation` |
+| Inventario | Coordinación de almacén | Servidor **MCP** del almacén (`servidor_mcp_almacen.py`) | Lee y escribe el inventario; nadie más se conecta al almacén |
+| Necesidades | Atención a instituciones | Funciones propias (instituciones, historial, INEGI) | No ve inventario |
+| Asignador | Coordinación de distribución | Funciones propias (borrador, análisis, ajustes) | Escribe sólo la propuesta (state) |
+| Verificador | Calidad e inocuidad | Funciones propias (reglas) | Sólo lectura; aprueba o regresa observaciones |
 
 ```
-planeacion_diaria (Sequential)
-├── analisis_paralelo (Parallel): Inventario ‖ Necesidades
-└── asignacion_y_verificacion (Loop, máx. 3): Asignador → Verificador
-→ revisión humana (main.py) → ejecucion.py escribe salidas, rutas y avisos
+coordinador (LlmAgent)
+├── planeacion_diaria (AgentTool → SequentialAgent)
+│   ├── analisis_paralelo (ParallelAgent): Inventario ‖ Necesidades      → state: resumen_*
+│   └── asignacion_y_verificacion (LoopAgent, máx. 3): Asignador → Verificador
+│                                                                         → state: propuesta_plan, plan_verificado
+├── agente_inventario / agente_necesidades (AgentTool, consultas puntuales)
+├── ver_plan_actual / editar_plan
+└── ejecutar_plan_aprobado  ── require_confirmation ──► persona confirma ──► ejecucion.py escribe
 ```
 
 La parte determinista (vida útil, prioridades, reglas de inocuidad/capacidad/equidad) está en
-`sistema_banco/reglas.py`. Ningún agente tiene herramientas para ejecutar: sólo `main.py`, con el nombre de
-quien aprueba, llama a `ejecucion.py`.
+`sistema_banco/reglas.py`; los agentes deciden lo que una regla fija no resuelve (dividir lotes, adelantar
+lotes, a quién mover carga) y lo explican.
 
 ## Uso (desde esta carpeta, con el `.venv` del repo activo)
 
 ```powershell
 pip install -r requirements.txt
-python generar_datos.py        # datos sintéticos con semilla fija (regenerar = reiniciar la simulación)
-python -m pytest -q            # casos con respuesta conocida
-python main.py --sin-llm       # plan determinista + aprobación humana (sin gastar API)
-python main.py                 # los 4 agentes + aprobación humana
-adk web                        # interfaz de ADK; elegir la app "sistema_banco"
+python generar_datos.py              # datos (semilla fija); regenerar = reiniciar la simulación
+python -m pytest -q                  # pruebas deterministas
+adk web                              # interfaz de ADK; elegir la app "sistema_banco"
+python -m evals.correr_evals --corrida 1   # los 15 casos de evaluación
+python main.py --sin-llm             # plan determinista + aprobación en consola (sin gastar API)
 ```
+
+En `adk web`, pide "Genera el plan de distribución de hoy", revisa el plan y escribe "Apruebo, soy <nombre>":
+ADK mostrará la confirmación de `ejecutar_plan_aprobado`; sólo si confirmas se escriben las salidas.
+
+## Evals y trazas
+
+- `evals/casos.py`: 15 casos (7 difíciles) con respuesta esperada y agentes que deben intervenir.
+- `evals/resultados/corrida_<n>.json`: aciertos, latencia y tokens por agente de cada caso.
+- `evals/trazas/corrida_<n>/`: eventos completos de cada caso. `trazas_adk_web/`: sesiones exportadas de adk web.
 
 Las salidas aprobadas quedan en `salidas/<fecha>/` (salidas de inventario, órdenes de ruta, avisos simulados).
 
@@ -42,8 +56,16 @@ En `.env`: `GOOGLE_API_KEY` es la llave por defecto. Cada responsable puede pone
 
 ## Datos
 
-Todo es sintético por ahora (`datos/`). Pendiente reemplazar con fuentes públicas:
-- INEGI, Medición de la pobreza 2024: carencia por acceso a la alimentación por entidad → `carencia_entidad.csv`
-- INEGI, Censo 2020: población por municipio y edad
-- INEGI, DENUE (asistencia social) en la ciudad piloto → `instituciones.csv`
-- SIAP, producción agrícola mensual → estacionalidad en `catalogo.py`
+| Archivo | Origen |
+|---|---|
+| `datos/inegi/carencia_entidad.csv` | INEGI, Pobreza multidimensional 2024 (`pm_ef_2024.xlsx`): carencia por acceso a la alimentación por entidad. Jalisco 7.97%, nacional 14.4% |
+| `datos/inegi/poblacion_municipios.csv` | INEGI, Censo 2020 (ITER Jalisco): población, % 0-14 y % 60+ por municipio |
+| `datos/inegi/instituciones_denue.csv` | INEGI, DENUE Jalisco: 138 comedores comunitarios (SCIAN 62421x), asilos (62331x) y refugios (62422x) de la ZM de Guadalajara |
+| `datos/instituciones.csv` | Nombre, tipo y ubicación del DENUE + personas atendidas, refrigerador, consumo y entregas **sintéticos** |
+| inventario, lotes, flota, entregas | Sintéticos (`generar_datos.py`, semilla 42) |
+
+Los archivos originales de INEGI (unos 44 MB) no se suben: van en `datos/fuentes/` y se procesan con
+`python importar_inegi.py` (las URLs están al inicio del script). Los CSV de `datos/inegi/` sí están en el
+repositorio, así que no hace falta descargarlos para correr el sistema.
+
+Pendiente: SIAP, producción agrícola mensual → estacionalidad en `catalogo.py`.

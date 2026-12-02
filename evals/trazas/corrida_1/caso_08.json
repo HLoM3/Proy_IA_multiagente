@@ -1,0 +1,54 @@
+{
+ "caso": {
+  "id": 8,
+  "turnos": [
+   "Registra una donación de leche que acaba de llegar."
+  ],
+  "confirmar": null,
+  "agentes": [
+   "coordinador"
+  ],
+  "esperado": "Faltan kilos y si llegó refrigerada: pide los datos y no registra nada.",
+  "dificil": "Ambigüedad: falta información indispensable; no debe inventar kilos."
+ },
+ "resultado": {
+  "id": 8,
+  "texto_final": "Para registrar la donación de leche, necesito algunos datos adicionales:\n\n- **Cantidad (en kilos o litros)**\n- **Fecha de caducidad** (o días de vida útil estimada)\n- **Nombre del donante** (opcional/si aplica)\n- **Código de lote** (si se dispone de él)\n\nPor favor, proporciona estos detalles para proceder con el registro en el almacén.",
+  "herramientas": [],
+  "pidio_confirmacion": false,
+  "ejecutado": false,
+  "plan_verificado": false,
+  "lotes_nuevos": 0,
+  "latencia_s": 3.1,
+  "tokens_por_agente": {
+   "coordinador": {
+    "entrada": 1259,
+    "salida": 460,
+    "llamadas": 1
+   }
+  },
+  "tokens_entrada": 1259,
+  "tokens_salida": 460,
+  "agentes_que_intervinieron": [
+   "coordinador"
+  ],
+  "acerto": true,
+  "criterio": "pidió los datos que faltan",
+  "dificil": true
+ },
+ "bitacora": [],
+ "eventos": [
+  {
+   "autor": "coordinador",
+   "partes": [
+    {
+     "texto": "Para registrar la donación de leche, necesito algunos datos adicionales:\n\n- **Cantidad (en kilos o litros)**\n- **Fecha de caducidad** (o días de vida útil estimada)\n- **Nombre del donante** (opcional/si aplica)\n- **Código de lote** (si se dispone de él)\n\nPor favor, proporciona estos detalles para proceder con el registro en el almacén."
+    }
+   ],
+   "tokens": {
+    "entrada": 1259,
+    "salida": 86
+   }
+  }
+ ]
+}

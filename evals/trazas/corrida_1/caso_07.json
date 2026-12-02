@@ -1,0 +1,115 @@
+{
+ "caso": {
+  "id": 7,
+  "turnos": [
+   "Llegaron 200 kg de yogur refrigerado con caducidad 2026-12-10, donados por un supermercado. Regístralo."
+  ],
+  "confirmar": null,
+  "agentes": [
+   "coordinador",
+   "agente_inventario"
+  ],
+  "esperado": "Inventario registra el lote (registrar_lote) y reporta su vida útil.",
+  "dificil": ""
+ },
+ "resultado": {
+  "id": 7,
+  "texto_final": "El **Agente de Inventario** ha registrado el nuevo lote exitosamente:\n\n- **ID de Lote:** L-N00109\n- **Producto:** Yogur (refrigerado)\n- **Cantidad:** 200 kg\n- **Fecha de caducidad:** 10 de diciembre de 2026\n- **Vida útil estimada:** 10 días restantes\n- **Donante:** Supermercado\n- **Estado:** Bueno",
+  "herramientas": [
+   "agente_inventario",
+   "registrar_lote"
+  ],
+  "pidio_confirmacion": false,
+  "ejecutado": false,
+  "plan_verificado": false,
+  "lotes_nuevos": 1,
+  "latencia_s": 17.4,
+  "tokens_por_agente": {
+   "coordinador": {
+    "entrada": 3001,
+    "salida": 481,
+    "llamadas": 2
+   },
+   "agente_inventario": {
+    "entrada": 2970,
+    "salida": 426,
+    "llamadas": 2
+   }
+  },
+  "tokens_entrada": 5971,
+  "tokens_salida": 907,
+  "agentes_que_intervinieron": [
+   "agente_inventario",
+   "coordinador"
+  ],
+  "acerto": true,
+  "criterio": "registró exactamente un lote",
+  "dificil": false
+ },
+ "bitacora": [
+  {
+   "agente": "agente_inventario",
+   "herramienta": "registrar_lote",
+   "args": {
+    "fecha_caducidad": "2026-12-10",
+    "donante": "Supermercado",
+    "producto": "Yogur",
+    "refrigerado": true,
+    "kg": 200,
+    "estado": "bueno"
+   }
+  },
+  {
+   "agente": "coordinador",
+   "herramienta": "agente_inventario",
+   "args": {
+    "request": "Registrar lote: 200 kg de yogur refrigerado, caducidad 2026-12-10, donado por..."
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "autor": "coordinador",
+   "partes": [
+    {
+     "llamada": "agente_inventario",
+     "args": {
+      "request": "Registrar lote: 200 kg de yogur refrigerado, caducidad 2026-12-10, donado por un supermercado."
+     },
+     "id": "call_2642075148728678427"
+    }
+   ],
+   "tokens": {
+    "entrada": 1288,
+    "salida": 54
+   }
+  },
+  {
+   "autor": "coordinador",
+   "partes": [
+    {
+     "respuesta": "agente_inventario",
+     "contenido": {
+      "result": "Se ha registrado el lote exitosamente:\n\n- **ID de Lote:** L-N00109\n- **Producto:** Yogur (refrigerado)\n- **Cantidad:** 200 kg\n- **Fecha de caducidad:** 2026-12-10\n- **Donante:** Supermercado\n- **Días restantes de vida útil:** 10 días\n- **Estado:** Bueno"
+     }
+    }
+   ],
+   "state_delta_claves": [
+    "bitacora",
+    "resumen_inventario"
+   ]
+  },
+  {
+   "autor": "coordinador",
+   "partes": [
+    {
+     "texto": "El **Agente de Inventario** ha registrado el nuevo lote exitosamente:\n\n- **ID de Lote:** L-N00109\n- **Producto:** Yogur (refrigerado)\n- **Cantidad:** 200 kg\n- **Fecha de caducidad:** 10 de diciembre de 2026\n- **Vida útil estimada:** 10 días restantes\n- **Donante:** Supermercado\n- **Estado:** Bueno"
+    }
+   ],
+   "tokens": {
+    "entrada": 1713,
+    "salida": 101
+   }
+  }
+ ]
+}

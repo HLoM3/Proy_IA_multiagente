@@ -3,5 +3,5 @@
   "semilla": 42,
   "inicio": "2026-09-01",
   "dias": 90,
-  "nota": "Datos sintéticos. Instituciones, inventario y flota no corresponden a organizaciones reales."
+  "nota": "Nombre, tipo y ubicación de las instituciones vienen del DENUE (INEGI); carencia y población de INEGI. Inventario, flota, personas atendidas, refrigeración y entregas son SINTÉTICOS y no describen la operación real de ningún establecimiento."
 }

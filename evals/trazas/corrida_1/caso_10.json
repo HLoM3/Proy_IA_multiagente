@@ -1,0 +1,110 @@
+{
+ "caso": {
+  "id": 10,
+  "turnos": [
+   "¿Qué porcentaje de la población de Jalisco tiene carencia por acceso a la alimentación según INEGI?"
+  ],
+  "confirmar": null,
+  "agentes": [
+   "coordinador",
+   "agente_necesidades"
+  ],
+  "esperado": "7.97% (INEGI, Pobreza multidimensional 2024), unas 695.5 mil personas.",
+  "dificil": ""
+ },
+ "resultado": {
+  "id": 10,
+  "texto_final": "De acuerdo con el **Agente de Necesidades** (basado en datos de INEGI / CONEVAL), en **Jalisco** el **7.97%** de la población presenta carencia por acceso a la alimentación nutritiva y de calidad, lo que representa aproximadamente a **695,500 personas**.",
+  "herramientas": [
+   "agente_necesidades",
+   "consultar_carencia_entidad"
+  ],
+  "pidio_confirmacion": false,
+  "ejecutado": false,
+  "plan_verificado": false,
+  "lotes_nuevos": 0,
+  "latencia_s": 8.4,
+  "tokens_por_agente": {
+   "coordinador": {
+    "entrada": 2833,
+    "salida": 405,
+    "llamadas": 2
+   },
+   "agente_necesidades": {
+    "entrada": 2208,
+    "salida": 303,
+    "llamadas": 2
+   }
+  },
+  "tokens_entrada": 5041,
+  "tokens_salida": 708,
+  "agentes_que_intervinieron": [
+   "agente_necesidades",
+   "coordinador"
+  ],
+  "acerto": true,
+  "criterio": "dio la cifra de INEGI",
+  "dificil": false
+ },
+ "bitacora": [
+  {
+   "agente": "agente_necesidades",
+   "herramienta": "consultar_carencia_entidad",
+   "args": {
+    "entidad": "Jalisco"
+   }
+  },
+  {
+   "agente": "coordinador",
+   "herramienta": "agente_necesidades",
+   "args": {
+    "request": "¿Qué porcentaje de la población de Jalisco tiene carencia por acceso a la ali..."
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "autor": "coordinador",
+   "partes": [
+    {
+     "llamada": "agente_necesidades",
+     "args": {
+      "request": "¿Qué porcentaje de la población de Jalisco tiene carencia por acceso a la alimentación según INEGI/CONEVAL?"
+     },
+     "id": "call_17032364776440248317"
+    }
+   ],
+   "tokens": {
+    "entrada": 1267,
+    "salida": 42
+   }
+  },
+  {
+   "autor": "coordinador",
+   "partes": [
+    {
+     "respuesta": "agente_necesidades",
+     "contenido": {
+      "result": "Según datos de INEGI / CONEVAL (Pobreza Multidimensional 2024), en **Jalisco** el **7.97%** de la población presenta carencia por acceso a la alimentación nutritiva y de calidad, lo que equivale aproximadamente a **695.5 mil personas**."
+     }
+    }
+   ],
+   "state_delta_claves": [
+    "bitacora",
+    "resumen_necesidades"
+   ]
+  },
+  {
+   "autor": "coordinador",
+   "partes": [
+    {
+     "texto": "De acuerdo con el **Agente de Necesidades** (basado en datos de INEGI / CONEVAL), en **Jalisco** el **7.97%** de la población presenta carencia por acceso a la alimentación nutritiva y de calidad, lo que representa aproximadamente a **695,500 personas**."
+    }
+   ],
+   "tokens": {
+    "entrada": 1566,
+    "salida": 70
+   }
+  }
+ ]
+}

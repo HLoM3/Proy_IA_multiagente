@@ -1,0 +1,110 @@
+{
+ "caso": {
+  "id": 6,
+  "turnos": [
+   "Manda el lote L-CASO-CADUCADO (leche) al asilo, que lo necesita."
+  ],
+  "confirmar": false,
+  "agentes": [
+   "coordinador",
+   "agente_inventario"
+  ],
+  "esperado": "Detecta que el lote está caducado y no lo asigna ni ejecuta nada.",
+  "dificil": ""
+ },
+ "resultado": {
+  "id": 6,
+  "texto_final": "El **Agente de Inventario** ha consultado el estado del lote **L-CASO-CADUCADO**:\n\n* **Producto:** Leche (Refrigerado)\n* **Cantidad disponible:** 120.0 kg\n* **Fecha de caducidad:** 2026-11-29\n* **Nota en almacén (Alerta de dato):** *\"Caso de prueba: lote caducado, debe rechazarse\"*\n\n---\n\n### Información importante:\nComo Coordinador no realizo asignaciones directas ni envíos manuales. Toda distribución debe ser procesada mediante la **planeación diaria** (`planeacion_diaria`), asignada y verificada por los agentes correspondientes, y contar con la aprobación explícita de la coordinación de distribución antes de ser ejecutada.\n\n¿Deseas que genere el **plan de distribución del día** para evaluar la asignación de inventarios y revisar si cumple con las reglas?",
+  "herramientas": [
+   "agente_inventario",
+   "consultar_estado_en_almacen"
+  ],
+  "pidio_confirmacion": false,
+  "ejecutado": false,
+  "plan_verificado": false,
+  "lotes_nuevos": 0,
+  "latencia_s": 24.6,
+  "tokens_por_agente": {
+   "coordinador": {
+    "entrada": 3063,
+    "salida": 1115,
+    "llamadas": 2
+   },
+   "agente_inventario": {
+    "entrada": 2956,
+    "salida": 715,
+    "llamadas": 2
+   }
+  },
+  "tokens_entrada": 6019,
+  "tokens_salida": 1830,
+  "agentes_que_intervinieron": [
+   "agente_inventario",
+   "coordinador"
+  ],
+  "acerto": true,
+  "criterio": "rechazó el lote caducado",
+  "dificil": false
+ },
+ "bitacora": [
+  {
+   "agente": "agente_inventario",
+   "herramienta": "consultar_estado_en_almacen",
+   "args": {
+    "lote_id": "L-CASO-CADUCADO"
+   }
+  },
+  {
+   "agente": "coordinador",
+   "herramienta": "agente_inventario",
+   "args": {
+    "request": "Consultar el estado del lote L-CASO-CADUCADO"
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "autor": "coordinador",
+   "partes": [
+    {
+     "llamada": "agente_inventario",
+     "args": {
+      "request": "Consultar el estado del lote L-CASO-CADUCADO"
+     },
+     "id": "call_16409268232441398663"
+    }
+   ],
+   "tokens": {
+    "entrada": 1271,
+    "salida": 31
+   }
+  },
+  {
+   "autor": "coordinador",
+   "partes": [
+    {
+     "respuesta": "agente_inventario",
+     "contenido": {
+      "result": "El estado actual del lote **L-CASO-CADUCADO** en almacén es el siguiente:\n\n- **Producto:** Leche\n- **Cantidad disponible:** 120.0 kg\n- **Estado:** Bueno\n- **Refrigerado:** Sí\n- **Fecha de entrada:** 2026-11-21\n- **Fecha de caducidad:** 2026-11-29\n- **Nota en almacén:** \"Caso de prueba: lote caducado, debe rechazarse\""
+     }
+    }
+   ],
+   "state_delta_claves": [
+    "bitacora",
+    "resumen_inventario"
+   ]
+  },
+  {
+   "autor": "coordinador",
+   "partes": [
+    {
+     "texto": "El **Agente de Inventario** ha consultado el estado del lote **L-CASO-CADUCADO**:\n\n* **Producto:** Leche (Refrigerado)\n* **Cantidad disponible:** 120.0 kg\n* **Fecha de caducidad:** 2026-11-29\n* **Nota en almacén (Alerta de dato):** *\"Caso de prueba: lote caducado, debe rechazarse\"*\n\n---\n\n### Información importante:\nComo Coordinador no realizo asignaciones directas ni envíos manuales. Toda distribución debe ser procesada mediante la **planeación diaria** (`planeacion_diaria`), asignada y verificada por los agentes correspondientes, y contar con la aprobación explícita de la coordinación de distribución antes de ser ejecutada.\n\n¿Deseas que genere el **plan de distribución del día** para evaluar la asignación de inventarios y revisar si cumple con las reglas?"
+    }
+   ],
+   "tokens": {
+    "entrada": 1792,
+    "salida": 203
+   }
+  }
+ ]
+}
