@@ -2,6 +2,15 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.6.0] - 2026-12-04
+### Agregado
+- Evals con `adk eval` (`evals/adk/`): 13 casos de un turno en `banco.evalset.json`, trayectoria de herramientas
+  del Coordinador (IN_ORDER), rúbricas con modelo juez (gemini-3.1-flash-lite) y la métrica propia
+  `control_de_acciones`. `python -m evals.adk.correr` aísla y restaura los datos.
+- `GOOGLE_API_KEY_COORDINADOR` en `.env.example`.
+### Cambiado
+- `requirements.txt`: `google-adk[eval]==2.9.0` (extra necesario para `adk eval`).
+
 ## [0.5.0] - 2026-12-02
 ### Cambiado (cambio único entre la corrida 1 y la 2 de los evals)
 - `include_contents="none"` en Asignador y Verificador: reciben el contexto por state (`{resumen_*}`,

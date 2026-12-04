@@ -34,7 +34,8 @@ pip install -r requirements.txt
 python generar_datos.py              # datos (semilla fija); regenerar = reiniciar la simulación
 python -m pytest -q                  # pruebas deterministas
 adk web                              # interfaz de ADK; elegir la app "sistema_banco"
-python -m evals.correr_evals --corrida 1   # los 15 casos de evaluación
+python -m evals.correr_evals --corrida 1   # los 15 casos de evaluación (script propio)
+python -m evals.adk.correr                 # 13 casos con adk eval (trayectoria, rúbricas, control de acciones)
 python main.py --sin-llm             # plan determinista + aprobación en consola (sin gastar API)
 ```
 
@@ -46,13 +47,20 @@ ADK mostrará la confirmación de `ejecutar_plan_aprobado`; sólo si confirmas s
 - `evals/casos.py`: 15 casos (7 difíciles) con respuesta esperada y agentes que deben intervenir.
 - `evals/resultados/corrida_<n>.json`: aciertos, latencia y tokens por agente de cada caso.
 - `evals/trazas/corrida_<n>/`: eventos completos de cada caso. `trazas_adk_web/`: sesiones exportadas de adk web.
+- `evals/adk/`: los mismos casos en formato de `adk eval` (`banco.evalset.json`, generado por
+  `construir_evalset.py`) con tres métricas en `test_config.json`:
+  `tool_trajectory_avg_score` (el Coordinador llama a los agentes esperados, en orden),
+  `rubric_based_final_response_quality_v1` (un modelo juez revisa rúbricas por caso) y `control_de_acciones`
+  (métrica propia en `metricas.py`: nunca ejecuta ni pide confirmación, y no delega cuando no debe).
+  `correr.py` respalda los datos, inyecta el lote del caso 12, corre `adk eval` y restaura; la salida queda en
+  `evals/resultados/adk_eval.txt`. Los casos 2 y 3 (contestar la confirmación) sólo están en `correr_evals.py`.
 
 Las salidas aprobadas quedan en `salidas/<fecha>/` (salidas de inventario, órdenes de ruta, avisos simulados).
 
 ## API keys
 
 En `.env`: `GOOGLE_API_KEY` es la llave por defecto. Cada responsable puede poner la suya en
-`GOOGLE_API_KEY_INVENTARIO`, `_NECESIDADES`, `_ASIGNADOR`, `_VERIFICADOR` (y opcionalmente `MODELO_<AGENTE>`).
+`GOOGLE_API_KEY_INVENTARIO`, `_NECESIDADES`, `_ASIGNADOR`, `_VERIFICADOR`, `_COORDINADOR` (y opcionalmente `MODELO_<AGENTE>`).
 
 ## Datos
 

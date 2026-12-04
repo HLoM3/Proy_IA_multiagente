@@ -1,4 +1,4 @@
-google-adk==2.9.0
+google-adk[eval]==2.9.0
 google-genai==2.23.0
 mcp==2.3.0
 python-dotenv==1.2.3

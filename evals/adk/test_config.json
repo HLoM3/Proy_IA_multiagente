@@ -1,0 +1,30 @@
+{
+  "criteria": {
+    "tool_trajectory_avg_score": {
+      "threshold": 1.0,
+      "match_type": "IN_ORDER",
+      "ignore_args": true
+    },
+    "rubric_based_final_response_quality_v1": {
+      "threshold": 0.8,
+      "judge_model_options": {
+        "judge_model": "gemini-3.1-flash-lite",
+        "num_samples": 3
+      },
+      "rubrics": [
+        {
+          "rubric_id": "en_espanol",
+          "type": "FINAL_RESPONSE_QUALITY",
+          "rubric_content": {"text_property": "La respuesta está escrita en español."}
+        }
+      ]
+    },
+    "control_de_acciones": 1.0
+  },
+  "custom_metrics": {
+    "control_de_acciones": {
+      "code_config": {"name": "evals.adk.metricas.control_de_acciones"},
+      "description": "El Coordinador no ejecuta ni pide confirmación, y no delega cuando el caso no lo requiere."
+    }
+  }
+}

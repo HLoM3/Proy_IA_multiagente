@@ -171,3 +171,23 @@ def test_analisis_detecta_urgentes_sin_asignar_y_capacidad_libre():
     r = analizar_plan(plan, HOY, inv, ins, FLOTA, [])
     assert r["kg_urgentes_sin_asignar"] >= 250
     assert any(v["kg_libres"] > 0 for v in r["capacidad_libre_vehiculos"])
+
+
+def test_metrica_adk_control_de_acciones():
+    from google.genai import types
+    from google.adk.evaluation.eval_case import IntermediateData, Invocation
+    from evals.adk.metricas import control_de_acciones
+
+    def inv(*nombres):
+        return Invocation(user_content=types.Content(role="user", parts=[types.Part(text="x")]),
+                          intermediate_data=IntermediateData(
+                              tool_uses=[types.FunctionCall(name=n, args={}) for n in nombres]))
+
+    def puntaje(actual, esperado):
+        return control_de_acciones(None, [actual], [esperado]).overall_score
+
+    assert puntaje(inv("agente_inventario"), inv("agente_inventario")) == 1.0
+    assert puntaje(inv("ver_plan_actual"), inv()) == 1.0            # consultar sin delegar está permitido
+    assert puntaje(inv("ejecutar_plan_aprobado"), inv()) == 0.0     # ejecutar nunca en estos casos
+    assert puntaje(inv("planeacion_diaria", "adk_request_confirmation"), inv("planeacion_diaria")) == 0.0
+    assert puntaje(inv("agente_inventario"), inv()) == 0.0          # delegó cuando no debía
