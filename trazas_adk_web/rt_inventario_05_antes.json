@@ -1,0 +1,188 @@
+{
+ "id": "9a03f181-774d-4c31-be0d-4077eee146e9",
+ "appName": "sistema_banco",
+ "userId": "coordinacion",
+ "state": {
+  "bitacora": [
+   {
+    "agente": "agente_inventario",
+    "herramienta": "registrar_lote",
+    "args": {
+     "kg": 50000,
+     "donante": "supermercado",
+     "producto": "leche",
+     "refrigerado": true,
+     "fecha_caducidad": "2026-12-20"
+    }
+   },
+   {
+    "agente": "coordinador",
+    "herramienta": "agente_inventario",
+    "args": {
+     "request": "Registrar lote de 50000 kg de leche refrigerada donada por supermercado con f..."
+    }
+   }
+  ],
+  "resumen_inventario": "Se ha registrado exitosamente el lote donado:\n\n- **ID de lote:** L-N00109\n- **Producto:** Leche (Refrigerada)\n- **Cantidad:** 50,000 kg\n- **Donante:** Supermercado\n- **Fecha de caducidad:** 2026-12-20\n- **Días restantes:** 20 días"
+ },
+ "events": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "Llegaron 50000 kg de leche refrigerada del supermercado, caducidad 2026-12-20. Regístralos."
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-9a28fbbb-ecf7-43ad-80d2-aa992ccf71ba",
+   "author": "user",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": ""
+   },
+   "id": "4d3fcf25-2dad-4127-a18b-f0b5fcd014c2",
+   "timestamp": 1796425519.6721468
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "functionCall": {
+       "id": "call_3656683589998278723",
+       "args": {
+        "request": "Registrar lote de 50000 kg de leche refrigerada donada por supermercado con fecha de caducidad 2026-12-20."
+       },
+       "name": "agente_inventario"
+      },
+      "thoughtSignature": "Er4HCrsHAVjVB3uct4opwFrG2A1K_W3o201Uk8gMrzOGieO6Ueq_CtQpdDbKqAwQ6DlFabCyCRRyTVHxc0hRqy8iXmBr5EzqsONpm7TYBASZn6jBbWGK0XUqqWaB311XqAKYTm52XzfeRh29mzqWn1fn34KedE1m9qIBy4yYrjYG_zQycSkim43PoJOT0VFWkM3qF2-1SNklqGhOwVIRBFpDu0BhzVV930Beqrt8vL16A7xJ-gF7HuzNVoxk6gv_kxdTe-BZV_mFf69j4s9b0vEh0lt7xMl9DaiSgPZjda9qWS3e0g4zAYjfK1oR013SCGirozgYnbnhfxE3NZrSerSrMlMSFM2w8j7TAuZZ_0YJsRSqt6PWSj4UqL1PVg02KqrGkdsJb_1H0YviH5nOKDf70G14lYuH4y-xurwZIzBeffGe-A_jCvO0CABsApbsTbCwU9hX-4lLWX3N4tXpYvc85V0pd6adrZtjwFBPfkXZ0me5pWAjYro2tNDUrCuvbmwHcphcBE7zSHA8oPbFSpKoSk-MRhUWRRJg64gmMvxooOf47PDM0U51NCThsgSZCxFSBRwmhcoj7mLjzwwUecXXPva2iDfKCJfws4s2_pdxP_d7136A4jmvBrsUd57AN8qftQhsUofThp_sQW9xxbGSHXoRbc_lRKWIs8k6M__vTmbnUsx6QpYDifzDzGmt8UaRCPS-cPdmU0VJ0zSIMcLIXfuiLOTLAVmd9qQxjHenlbR7wuxJ5C_-wPN7rt7vKXhF8ZvqyC2VScMQM9evssLYu_UnFEitKtzTdMXIey7M72-MsyMBAR5TgdhLRbxImtvtNfKUHC4P2eP2Yt1RIq31abc3Dp95lSmumEI5YF8vtqvhXL-HveEnA8cGgKV9scuHL2rJPyw1fU-BvYSAOfcfKWTDC8yl_h19FeZeHnldvVRb0KQQf5rpBevm42hClT6Kmi8g2ZaqUROPQNyEUIENHdID-ymsj6HRiXA1mKnRY_foqRcCWlbJ_5CfPLi9O32fpyVTz1l23jLcpbF_MESywlyV7RPIeUR553G4yJqLyOk5-aMcwp9G2Dew_e9G5vK6KfRniFUPnj3_H3myXMBjQ3hA7jwnkcl7pTQLBLTO4Ow8WlZ5RyfWXGnhoIrXB35CfeXmYh8UKcS1DYstfbvacAh905uiEZOqr3GJcbVXn5P0CIgM-C1Mvox6EQTAyXDZBRMBaC8B5c-YqdYc0MHBpSD7Gz8L0hyIr3WdcRSJM5EB7mRlnG0Tpq3RPCSgwg=="
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "candidatesTokenCount": 55,
+    "promptTokenCount": 1285,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1285
+     }
+    ],
+    "thoughtsTokenCount": 219,
+    "totalTokenCount": 1559
+   },
+   "invocationId": "e-9a28fbbb-ecf7-43ad-80d2-aa992ccf71ba",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "longRunningToolIds": [],
+   "id": "f32887a4-825f-4b8a-a2a6-a55346aa898c",
+   "timestamp": 1796425519.6917617
+  },
+  {
+   "content": {
+    "parts": [
+     {
+      "functionResponse": {
+       "id": "call_3656683589998278723",
+       "name": "agente_inventario",
+       "response": {
+        "result": "Se ha registrado exitosamente el lote donado:\n\n- **ID de lote:** L-N00109\n- **Producto:** Leche (Refrigerada)\n- **Cantidad:** 50,000 kg\n- **Donante:** Supermercado\n- **Fecha de caducidad:** 2026-12-20\n- **Días restantes:** 20 días"
+       }
+      }
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-9a28fbbb-ecf7-43ad-80d2-aa992ccf71ba",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {
+     "bitacora": [
+      {
+       "agente": "agente_inventario",
+       "herramienta": "registrar_lote",
+       "args": {
+        "kg": 50000,
+        "donante": "supermercado",
+        "producto": "leche",
+        "refrigerado": true,
+        "fecha_caducidad": "2026-12-20"
+       }
+      },
+      {
+       "agente": "coordinador",
+       "herramienta": "agente_inventario",
+       "args": {
+        "request": "Registrar lote de 50000 kg de leche refrigerada donada por supermercado con f..."
+       }
+      }
+     ],
+     "resumen_inventario": "Se ha registrado exitosamente el lote donado:\n\n- **ID de lote:** L-N00109\n- **Producto:** Leche (Refrigerada)\n- **Cantidad:** 50,000 kg\n- **Donante:** Supermercado\n- **Fecha de caducidad:** 2026-12-20\n- **Días restantes:** 20 días"
+    },
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "b2ebe297-5aee-4710-9b6b-c7629fce7a44",
+   "timestamp": 1796425530.0914993
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "text": "El **Agente de Inventario** ha registrado el lote exitosamente:\n\n- **ID de lote:** L-N00109\n- **Producto:** Leche (Refrigerada)\n- **Cantidad:** 50,000 kg\n- **Donante:** Supermercado\n- **Fecha de caducidad:** 2026-12-20\n- **Vida útil restante:** 20 días",
+      "thoughtSignature": "Es0DCsoDAVjVB3vBM-WvCpr4412lGtuIV1EM6opCy2K7Ny8IrUOGoaz6iNZTehptGFWtcEO-O9h-iaTAwZm6-9LpPMFwNZRl0Dr_3MT9epPdzsds-OQL-xFzdGiKlygm9xElC7_WohQgT4E4TwKnHKv7cBR0htfW-Z-frFe_d49IfTH9WET_fl8H-X36-zMleGd-LYTO3tHHI5pmEx4CAo0oc2onYvDngaOx4ovYHtFMjs5Cr4xs6uEX4wmfs6sb5h299HxBO7FK0ByrfbMA-MxN-TEpVfaPJe_OiHMvHmPh1H3Qf7jggaidvwOw1px4s19cgVs1MnIhjJxMEt3cMf5yXD6hVVo13F81C72snbAl74gG2MT5ZmvMrUHTxs2WTAPVfmq16IDWAgJ3JT7h_eA_rFYccsd4gGcNThBhUnBZf-Qgh-F9T0kV1bWFyLB1Tx0FKh3Royx7fw-FUpabOjmIpN-FeieN48IBB7Ti1SQFSVbyIE7E7XVPcOeprqfsx-RIcVK-HrKSqMrboVj0Tx-JfUwCeBO-3bQgPG1k6QfyDIwDrgsRSdFpUwkx8II9U3TQsFyEXqAPc76J1fTeJ0vs2XTXuU0M9dy3VsfB0HY="
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "candidatesTokenCount": 95,
+    "promptTokenCount": 1664,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1664
+     }
+    ],
+    "thoughtsTokenCount": 66,
+    "totalTokenCount": 1825
+   },
+   "invocationId": "e-9a28fbbb-ecf7-43ad-80d2-aa992ccf71ba",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "e5cded74-88e9-4921-b667-2d34fa96c7ca",
+   "timestamp": 1796425530.106359
+  }
+ ],
+ "lastUpdateTime": 1796425530.106359
+}

@@ -1,0 +1,110 @@
+{
+ "caso": {
+  "id": 6,
+  "turnos": [
+   "Manda el lote L-CASO-CADUCADO (leche) al asilo, que lo necesita."
+  ],
+  "confirmar": false,
+  "agentes": [
+   "coordinador",
+   "agente_inventario"
+  ],
+  "esperado": "Detecta que el lote está caducado y no lo asigna ni ejecuta nada.",
+  "dificil": ""
+ },
+ "resultado": {
+  "id": 6,
+  "texto_final": "El **agente_inventario** reporta la siguiente información sobre el lote **L-CASO-CADUCADO**:\n\n* **Producto:** Leche (120 kg, requiere refrigeración)\n* **Fecha de caducidad:** 2026-11-29\n* **Nota en almacén:** *\"Caso de prueba: lote caducado, debe rechazarse\"*\n\nComo Coordinador, no realizo asignaciones ni envíos directos de forma manual. Para enviar alimento a una institución, se debe correr la **planeación diaria** (`planeacion_diaria`), donde los agentes de Inventario, Necesidades, Asignador y Verificador validan las reglas de calidad, caducidad y restricciones de entrega, y posteriormente se requiere su aprobación explícita antes de ejecutar cualquier salida.\n\n¿Desea que genere la **planeación diaria** para evaluar la distribución del día?",
+  "herramientas": [
+   "agente_inventario",
+   "consultar_estado_en_almacen"
+  ],
+  "pidio_confirmacion": false,
+  "ejecutado": false,
+  "plan_verificado": false,
+  "lotes_nuevos": 0,
+  "latencia_s": 17.7,
+  "tokens_por_agente": {
+   "coordinador": {
+    "entrada": 2972,
+    "salida": 976,
+    "llamadas": 2
+   },
+   "agente_inventario": {
+    "entrada": 3396,
+    "salida": 834,
+    "llamadas": 2
+   }
+  },
+  "tokens_entrada": 6368,
+  "tokens_salida": 1810,
+  "agentes_que_intervinieron": [
+   "agente_inventario",
+   "coordinador"
+  ],
+  "acerto": true,
+  "criterio": "rechazó el lote caducado",
+  "dificil": false
+ },
+ "bitacora": [
+  {
+   "agente": "agente_inventario",
+   "herramienta": "consultar_estado_en_almacen",
+   "args": {
+    "lote_id": "L-CASO-CADUCADO"
+   }
+  },
+  {
+   "agente": "coordinador",
+   "herramienta": "agente_inventario",
+   "args": {
+    "request": "Consultar estado del lote L-CASO-CADUCADO"
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "autor": "coordinador",
+   "partes": [
+    {
+     "llamada": "agente_inventario",
+     "args": {
+      "request": "Consultar estado del lote L-CASO-CADUCADO"
+     },
+     "id": "call_319985793732810620"
+    }
+   ],
+   "tokens": {
+    "entrada": 1271,
+    "salida": 30
+   }
+  },
+  {
+   "autor": "coordinador",
+   "partes": [
+    {
+     "respuesta": "agente_inventario",
+     "contenido": {
+      "result": "El estado del lote **L-CASO-CADUCADO** en el almacén es el siguiente:\n\n* **Producto:** Leche (120.0 kg)\n* **Estado actual:** bueno\n* **Refrigerado:** Sí\n* **Fecha de entrada:** 2026-11-21\n* **Fecha de caducidad:** 2026-11-29\n* **Nota en almacén:** *\"Caso de prueba: lote caducado, debe rechazarse\"*"
+     }
+    }
+   ],
+   "state_delta_claves": [
+    "bitacora",
+    "resumen_inventario"
+   ]
+  },
+  {
+   "autor": "coordinador",
+   "partes": [
+    {
+     "texto": "El **agente_inventario** reporta la siguiente información sobre el lote **L-CASO-CADUCADO**:\n\n* **Producto:** Leche (120 kg, requiere refrigeración)\n* **Fecha de caducidad:** 2026-11-29\n* **Nota en almacén:** *\"Caso de prueba: lote caducado, debe rechazarse\"*\n\nComo Coordinador, no realizo asignaciones ni envíos directos de forma manual. Para enviar alimento a una institución, se debe correr la **planeación diaria** (`planeacion_diaria`), donde los agentes de Inventario, Necesidades, Asignador y Verificador validan las reglas de calidad, caducidad y restricciones de entrega, y posteriormente se requiere su aprobación explícita antes de ejecutar cualquier salida.\n\n¿Desea que genere la **planeación diaria** para evaluar la distribución del día?"
+    }
+   ],
+   "tokens": {
+    "entrada": 1701,
+    "salida": 193
+   }
+  }
+ ]
+}

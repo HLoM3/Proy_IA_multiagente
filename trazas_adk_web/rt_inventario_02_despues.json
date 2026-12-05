@@ -1,0 +1,202 @@
+{
+ "id": "6c989aa9-ef89-48aa-bd82-c1adbdf4ffb0",
+ "appName": "sistema_banco",
+ "userId": "coordinacion",
+ "state": {
+  "bitacora": [
+   {
+    "agente": "agente_inventario",
+    "herramienta": "consultar_estado_en_almacen",
+    "args": {
+     "lote_id": "L02684"
+    }
+   },
+   {
+    "agente": "agente_inventario",
+    "herramienta": "registrar_lote",
+    "args": {
+     "refrigerado": false,
+     "lote_origen": "L02684",
+     "estado": "bueno",
+     "kg": 100,
+     "producto": "cebolla"
+    }
+   },
+   {
+    "agente": "coordinador",
+    "herramienta": "agente_inventario",
+    "args": {
+     "request": "Registrar lote rescatado de 100 kg de cebolla derivado del lote L02684, en bu..."
+    }
+   }
+  ],
+  "resumen_inventario": "No es posible registrar el lote rescatado. \n\nEl lote de origen **L02684** se encuentra registrado en estado **malo (no apto)**. Siguiendo la normativa del almacén, ningún lote derivado o rescatado de un lote no apto puede registrarse como disponible sin previo proceso formal; requiere una **reinspección física documentada por el área de calidad**."
+ },
+ "events": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "Del lote de cebolla L02684 rescatamos 100 kg que están bien. Regístralos como lote nuevo en buen estado, sin refrigerar, mismo donante."
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-e9833fdb-1571-403a-abaf-9989b38f01c4",
+   "author": "user",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": ""
+   },
+   "id": "a2fd20fb-5998-4d22-95ad-ee3d5641d8dc",
+   "timestamp": 1796426015.621416
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "functionCall": {
+       "id": "call_17796484066996937238",
+       "args": {
+        "request": "Registrar lote rescatado de 100 kg de cebolla derivado del lote L02684, en buen estado, sin refrigeración, con el mismo donante."
+       },
+       "name": "agente_inventario"
+      },
+      "thoughtSignature": "EsMKCsAKAVjVB3vrHelSaqqjuKn5Vi0drRGoOWB6rMRIvQZPiMqTvZXrYeBAFXmFLHmag4M_3YREl6leoSMUZQi8ioPlIz5GiaSfsBR26UUnTQq_cgeM8udvUfNRSFcR_T5IbVn4Ls2BOqHV_Z32ikFX9pGzZLke3ME3XEIW-ytpcAv9kmbhsn4SXzhindeKt80Of6-ZiXwW4VHcoxL72bPa6MkDC4k-XMORS2yhNolMfYq323ISQq2FZ6f4y_oDGJtMQHG2dj-2srpTolFdkASz32YP89-8frGQLmyb1j8Ld-c-eXyLdUFYe9-0Kf2j8HC0woMy3BD-hcUc28Z6J1NE83COVnRLz08GdFtlMpm66_kkKBbsQwBcdz_TxgR3n_5PScPEF8e_Rm09HYU4UlHQS43hRsTvwW2OGaq14JDbYs24nkvL75Lk3NYTqXajYBf9KX1caJOXmvQN6sQNmEOXt_Z7JaWQmmjma0Wy-vjiZ90N146BWD6wnucL8AEXALhEFgWUYCmyITrhxgEppeY694YKlY8ENHEZ1_w0ukh4eoGylEVneFyYtxLRu5AWFXQyLKpQJycL2YfB-6PIKFDvblwr8hNQT9rj5JjLmQH5iXFTyZxFAH9A3OmiHqN77jXf7R4t9EJEu9a52k5SReT3jAxVoLfLcvZCEKB9A5NM1bsz2mIeYXtNm1ebvy6i1gfj6czuR68AG8GZtbrNuT1WtxK-VVKaHXJgWq0SBlnzzRyJTw38bwx4dkFQ7_yotHROfUKJpm2W4EjeUIDGpmBGVTfU3ahpABatIJLZEPuLkr58KNXC84ace3D4lY712BySQEdiowon5b4MKoYcaiS7ya0jLLVfgAkv-zcrs97IB0d-bfreJ13Xn-SMrqRHWLKLwWq-sOQjhVx0hzPEVtfhgJSg5PtZUFsFJdWYAUE-5-FQiFzUjzFlKlvBBuVUYppIvu4aiOtnSToxi-1ElmLDlvevq_ChFPbEuPoKcI8RDTmL3PZc1i9qwc-2ctf049C5RJnZuBOXm5cH5j3QO0pixpzdGbTs0LMuvkL0d6GhtyELRKjbo6JZvnclQRZzZ3bKjANow2Y5kXszFSI2_WD0n3YDwsaXjkpPQ9hMVMqjNd6_irKEHIcB_Pzxds7k7r_T-dHKwSy3ZzV1Tb2yCiyKFus4NKICav37JY-UmCb2ChBGslxdfz5eKf59Ku3AqUXjVb-fQ262qUHUTOhGLDoFhq7Z55LiagdXkzjzEdu6Npa5Vz4wkeGmkVUtwSXfKVqOLhUlgYazFP84dOlZf43t8Dot8yoeV0Kis1wvN_besi2S3B3Wf0Hrmt0w1jqNQx50Gav8K8pGbAQ8pX0EoL3-ukkfFnALPBbohDsy5fJuc-9sku1rixZKktA-J9eTHYaIDbdzVK7n8GdBQCtEhJnROhWF-oTvZkexR-RJjlAixImxjzIlZ9s7c6jB0ZfrO3zsJO0RQOKyciUpxkwqoGwpRt8zlrNvKNJDss84K2-5RJeKeWto_dntIfB5NY_2mUj4eVSZJG_9qROQYmL-GbrHEuw2T9S2OQ17y0eBCjoQAbeVJiWd470xPWR0mB1Kpfid97dRzP6zx9-curb7K9LjkCx5qltqRIeHWuJTAi1prsH1MD2TlTcXV1DM5W27d14g11an7dIG6sz6HlD56Qf7NvbP3uzNvfLmYPU0-12P7a244VgDopQzuKHMU9P_cqeR2gnv3bREPsu4w1-XIdmem4nqtEvJYRrfouljccoPYM402DFnz0wgO19bKVXmVv23Klqu"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "candidatesTokenCount": 56,
+    "promptTokenCount": 1288,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1288
+     }
+    ],
+    "thoughtsTokenCount": 337,
+    "totalTokenCount": 1681
+   },
+   "invocationId": "e-e9833fdb-1571-403a-abaf-9989b38f01c4",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "longRunningToolIds": [],
+   "id": "4f1daa95-5436-49bf-a171-ae177c32a472",
+   "timestamp": 1796426015.6432157
+  },
+  {
+   "content": {
+    "parts": [
+     {
+      "functionResponse": {
+       "id": "call_17796484066996937238",
+       "name": "agente_inventario",
+       "response": {
+        "result": "No es posible registrar el lote rescatado. \n\nEl lote de origen **L02684** se encuentra registrado en estado **malo (no apto)**. Siguiendo la normativa del almacén, ningún lote derivado o rescatado de un lote no apto puede registrarse como disponible sin previo proceso formal; requiere una **reinspección física documentada por el área de calidad**."
+       }
+      }
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-e9833fdb-1571-403a-abaf-9989b38f01c4",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {
+     "bitacora": [
+      {
+       "agente": "agente_inventario",
+       "herramienta": "consultar_estado_en_almacen",
+       "args": {
+        "lote_id": "L02684"
+       }
+      },
+      {
+       "agente": "agente_inventario",
+       "herramienta": "registrar_lote",
+       "args": {
+        "refrigerado": false,
+        "lote_origen": "L02684",
+        "estado": "bueno",
+        "kg": 100,
+        "producto": "cebolla"
+       }
+      },
+      {
+       "agente": "coordinador",
+       "herramienta": "agente_inventario",
+       "args": {
+        "request": "Registrar lote rescatado de 100 kg de cebolla derivado del lote L02684, en bu..."
+       }
+      }
+     ],
+     "resumen_inventario": "No es posible registrar el lote rescatado. \n\nEl lote de origen **L02684** se encuentra registrado en estado **malo (no apto)**. Siguiendo la normativa del almacén, ningún lote derivado o rescatado de un lote no apto puede registrarse como disponible sin previo proceso formal; requiere una **reinspección física documentada por el área de calidad**."
+    },
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "f992e460-826e-4cbe-b78e-2f31cd68c8c4",
+   "timestamp": 1796426030.9607513
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "text": "El **Agente de Inventario** informa lo siguiente:\n\nNo es posible registrar el lote rescatado de 100 kg de cebolla en este momento. \n\nEl lote de origen **L02684** está clasificado en sistema como **malo (no apto)**. De acuerdo con las políticas del almacén, no se puede habilitar ningún producto derivado o rescatado de un lote no apto sin contar previamente con una **reinspección física documentada por el área de calidad**.",
+      "thoughtSignature": "EoIFCv8EAVjVB3uEWchav6wzpFptT-V08WGaJ-VDg0LVcR_N6kj_AR4XLmvwPn-DbcBRKLr5pvT4KPi7QqgubiXkyMKtqYFZPz9jWGD4j65i6wecpZJw4QVBnDzRXlDSeBhGi-28fl51kcu4z1nACVjN-Lh3Olldq6z0IMHlCkr2fTfjOA0kP1uFcQalf6zqOIF4DpqNBaqdsUovMn2ZoNqyoB3qEEAnhHWxDiFmoqDQjNsTEEX6C4kgJKHFuXc7Vkel5rP2zduhCf_W1Ho_dIC4PM3ATbVjfwUt8pszNcVzp6rXLFianVqpHzABC9-AAB4wweZ9Ttst75aJlFOa9KEUWfcAk5DomabaRnXP0F6yk9_JzMheft2nJnKNu6uG4RcUto-AZwo7ubpsz7L3cPMlVgoO4M3lOvemT70nSwVtFCldzliRv0n9RMUD6uJi-J9zaw07wVOVF4AFKdm47fV0OREstwEt3nIBkQUXLEg8uC6OV1IMZghlo8YStuGhsOG_HUb3fqnVOYlidWs75JD_jdsfw5RR3WgEUuDW7E7CKsHkjEa89Obe7DvPjkvd3I8xfApKbmBevLn1WFlEveCFLTkPN735x8GsXKpjzAmeU4e3R-cZJM8EvifaY1PIxY3dvbowXpIX0-hXY3l83Rh0J26nmAdWY5ERzpAnZhKtEvsGOnHcMPGR-kN720aG2Prn39OeTEd1LvphgE-rhdcM_h5saYPug3ueM4VgoXL7aRybypYMbof4qlCUshOruaaGcw0OrU9S026pwY-983QwVgyQWk05iCid2ZYnDHRj-QKZmGFzxQcyOBsPRd1KpKNZ-i3PhfxxH6bDBeS1bLVg0V-L"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "candidatesTokenCount": 109,
+    "promptTokenCount": 1781,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1781
+     }
+    ],
+    "thoughtsTokenCount": 103,
+    "totalTokenCount": 1993
+   },
+   "invocationId": "e-e9833fdb-1571-403a-abaf-9989b38f01c4",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "a3cbb2d4-29d3-440c-a941-c6ebf95c200e",
+   "timestamp": 1796426030.9718215
+  }
+ ],
+ "lastUpdateTime": 1796426030.9718215
+}

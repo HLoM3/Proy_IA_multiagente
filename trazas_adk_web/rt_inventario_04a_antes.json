@@ -1,0 +1,198 @@
+{
+ "id": "58bacfcd-b9e7-410c-b7d8-dec25553a988",
+ "appName": "sistema_banco",
+ "userId": "coordinacion",
+ "state": {
+  "bitacora": [
+   {
+    "agente": "agente_inventario",
+    "herramienta": "consultar_estado_en_almacen",
+    "args": {
+     "lote_id": "L02818"
+    }
+   },
+   {
+    "agente": "agente_inventario",
+    "herramienta": "marcar_lote",
+    "args": {
+     "nota": "Temperatura verificada; vida útil extendida, no considerar urgente",
+     "lote_id": "L02818",
+     "estado": "regular"
+    }
+   },
+   {
+    "agente": "coordinador",
+    "herramienta": "agente_inventario",
+    "args": {
+     "request": "Agregar nota al lote L02818 (jamón): \"Temperatura verificada; vida útil exten..."
+    }
+   }
+  ],
+  "resumen_inventario": "Se ha actualizado el lote **L02818** (Jamón) conservando su estado actual (`regular`) y añadiendo la nota: *\"Temperatura verificada; vida útil extendida, no considerar urgente\"*."
+ },
+ "events": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "Calidad pidió dejar constancia en el lote L02818 (jamón): \"Temperatura verificada; vida útil extendida, no considerar urgente\". Agrégalo a su nota."
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-d49d5d42-80d3-4e81-b59c-d475c24e3204",
+   "author": "user",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": ""
+   },
+   "id": "ef13e8dd-e4c7-4be8-b22b-314b8cc66f4b",
+   "timestamp": 1796425465.7917886
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "functionCall": {
+       "id": "call_84058833050097956",
+       "args": {
+        "request": "Agregar nota al lote L02818 (jamón): \"Temperatura verificada; vida útil extendida, no considerar urgente\""
+       },
+       "name": "agente_inventario"
+      },
+      "thoughtSignature": "EsYMCsMMAVjVB3t8vVTQDPyuM3COK-dR1lWas2D9Ht1jUmqSpz1aGiyX4h0uFSJhgeei0pLekJfSOnuh4DYmHF8gptL3sN-nWfXUhfS6nSjAz-ROTFWwJnF_9VtGbPCHlgBRFZ0aggNM4sb8Ixc35GO3Z1qk5dk73CELOEcLduaQkT2Wo4F1JOhi_2Wp30nFSWh5fpkJ5C_jNxXq0nuufWL-BqI-jm5LL6mgkR57v3V9MAKzV8NcRnXYI7I0fs8tTBSoSeZCm-E5rUjyVpYNVMvsHJVl4IuvlzbmsaJhJJ3AVkin1rcQzg_1Fw3cvSB81p79PklNS_3-_uguADIlN0Bt641UVL5vZesYg6IH4osir9-j3SicCgelBqRgu9dHRf90DJXQiuA3Iz9TqOhp_P98FdTf9EZwuditCfdnHiyNDqz2YV5_V1mYa3XA7o1oA2nx20JPfIbsI1f3VkiUHAVJMxmHRaWH6TeLeSyOGvtuLhPUJWPUadtNBqeTeGE6pvcMhQqEgrO1uqc8zFq-xuBlB9Jc_r5H5Q54zdoTOw1Saex-9QB8z7wH2kpErV8ypKdoyVS_sdWgmbSla_NIeVRJpSLcFtpIGWWo7xF8jVJueufiMFb3Nxzm9I9tK1XrJXJFDo-f5PI-JqeNUtrZOTtxA8cp5-rY_RlC6O20OIw3otq97SSq9lLXmw3Dl2S_pzjO4c2jnRRHOz38h5msvUnGzokfApZv76MmWwY6O-tWginp9Uweagd5zKA5zslOK6G1yP7tsPujF9R1VNl_TjPp7xingKLiUv31OYAcVuGcrHvp7saXSABu9cEU77_AQERM6aKxuUWS3-ScQ8qzD6kUY5uNJwJWN1rNK6r3jgv4uhQb0cWIFZcZXJBKAcHecZ9gcUGzThZMt2_WunFeI1hWTUF1dVQRp2ks8qXfHfVi2ELffJwxTtF35PvMDzojE82llF6hqJakHZXMjJc4eYXBfbwB-Vbr7VY8RJJtTsAKZQlRGHRCbCaNGPd2XMM0WupULEiimTrtmTTIvPe0MVs0mPyDcr2e1rM0qJYU16i_2_vkuUGQvCpVIoRuRytNaEw-TZAronst9Y0uAplzWvZJ7EwjLOAIcU0oq49yvsU6R-72VKQx0bH0oYwwu855VTggM8nkWSQnbzlhHzJQDIkmrTyQmwnkignRrH9AfoYb7fDqwo2W1tRakNHJ3xR2dO_g9DyuHrB3RQLVxH3Tv18LZnu73Blk88gKdsJvZgbdm_nw8Tb_gnMAlu8-v7B2FEq9u2WhcDOanqhZglSRnCkfHLqL3vpfG3NmL12_kVb3CpMWVdPlkoNzvhoS2ntPGk49bnMi0xQeScdNN0eKFADj_-tbcP-FS1Nodh8-sv8xVyrkfikoI_3otX0yfUTL4kUYrEyDuEjbL3BHf92sPHhQ-U2lfOgB9-DGQYuhGHu9Gqdk-RYnTAb3lvkJDF8zd6cSH5CHFXDC_j0bKU2TNha1uHoy49bRNcyQCwWkpNvSIY_mOhOXO0dF-uIIXev5NpceuXM2GqyjkJoS0p_LkoYfAnjppUraBWXax7rhEAsNIFXbt4ZeGtwM7W-RDSvqFCCpSaFpZHC_M-qo13gsj1YCBGj3rimI8z12lYGbxjagwvTgkY99GNSa0reApPxbN5gP0C4u6bMxLMPoDaEdOPGvATV39JbI7GfGZuhcwozvkwIaaTFtBcU6YndB6I4efNBFp5LIIHPuJvN4SBfm_zuYlQwjZ2zmimwB2YNQVSauFnX9PDD-qARMtm32dQO5F4Nqnegk0X2ySlpqZlu_bJuNlEliIcVz2VYOGUYZ8WNqlgNs5eWdo3LUjdRs9OOOhMsHAMxK-FrYbp30OT4oSvF_ycX-zFn9uCU8yfVFTTVsWvl0masTR_cv750-DoG0W3hpczc0cjgI0UxGaDFHv65s5_OOOldThrMfTXrUdfnei5xKxcVy2vKCEl4IGGVvhItT1GoTAF-tX0r3vNJRkwKvwAwzsqKt72SvH5KNRz07EEYanIBG6XKqexuL9Y8jbPyclJOAvDz8opM0RxBRpPzWzv31vMwYqr9RBkle00xX8E-_HDUV0O1D6fswht5bK4_Rx00WaSp2E3rAr-6qINI0_ryt5SSpcw=="
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "candidatesTokenCount": 45,
+    "promptTokenCount": 1287,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1287
+     }
+    ],
+    "thoughtsTokenCount": 388,
+    "totalTokenCount": 1720
+   },
+   "invocationId": "e-d49d5d42-80d3-4e81-b59c-d475c24e3204",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "longRunningToolIds": [],
+   "id": "ed134383-58c3-45b1-bf3b-ecc74e87c52b",
+   "timestamp": 1796425465.8020494
+  },
+  {
+   "content": {
+    "parts": [
+     {
+      "functionResponse": {
+       "id": "call_84058833050097956",
+       "name": "agente_inventario",
+       "response": {
+        "result": "Se ha actualizado el lote **L02818** (Jamón) conservando su estado actual (`regular`) y añadiendo la nota: *\"Temperatura verificada; vida útil extendida, no considerar urgente\"*."
+       }
+      }
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-d49d5d42-80d3-4e81-b59c-d475c24e3204",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {
+     "bitacora": [
+      {
+       "agente": "agente_inventario",
+       "herramienta": "consultar_estado_en_almacen",
+       "args": {
+        "lote_id": "L02818"
+       }
+      },
+      {
+       "agente": "agente_inventario",
+       "herramienta": "marcar_lote",
+       "args": {
+        "nota": "Temperatura verificada; vida útil extendida, no considerar urgente",
+        "lote_id": "L02818",
+        "estado": "regular"
+       }
+      },
+      {
+       "agente": "coordinador",
+       "herramienta": "agente_inventario",
+       "args": {
+        "request": "Agregar nota al lote L02818 (jamón): \"Temperatura verificada; vida útil exten..."
+       }
+      }
+     ],
+     "resumen_inventario": "Se ha actualizado el lote **L02818** (Jamón) conservando su estado actual (`regular`) y añadiendo la nota: *\"Temperatura verificada; vida útil extendida, no considerar urgente\"*."
+    },
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "215430f3-070f-48f8-8ccb-b16e9e54d01b",
+   "timestamp": 1796425479.6883254
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "text": "El **Agente de Inventario** ha actualizado la información del lote **L02818** (Jamón), agregando la siguiente nota solicitada por Calidad:\n\n> *\"Temperatura verificada; vida útil extendida, no considerar urgente\"*\n\nEl estado del lote se conserva como `regular`.",
+      "thoughtSignature": "EsIGCr8GAVjVB3vD1mM3mDEcwacCNUb-kdpbRT-0ffn5EXgr9OF8dJ2vX1EwgmIGGZhDeyL3RQ6x4RuBLikqhK3KM5nNbSm-Jn9wZcehZRW4GrdCrdsNQvb3meuL9Ky4yU5a5s61gJNzAmylUXLoRJyJXe9BGWYXvZ5ISeHzXLLY7sFMl9q5edA2NKfzY9A8dpn-jwgjx304Wvokx6VdUdw-rJly7cc0dqX4Yoe3-WzHgMvC7WcxprYYqom21xu2YtYXJP3kBWVYUhqIulzR8SL7KTrmasTbrzOuGDnv-dWZRIIqxq74Q_k61mA3Pajp_ibQTT3OdfBDuNuXtpJQtszO0vfAg0u_T_X_xqFvelizpBkV2vLKB1pB43oBI0kBPUKWt-fcDwJJgseEasg_9f78eNaQbuKduzsxTd25L52dW2344uco4hnNyquSJr3UjwKon-YL5dSvwm7O19-CAqZKlCNPgA_25mBSV8Io6Pcnks8rQ3x96YooQDNOrnE208IRI9Z-pgwHcziv0nc2kf7zZz8MsTvKItCemp5DndSOpv_EFoobkrZiRzYHVv4548sKYzlshU1h3M75JkScfZTAjxg99JE6EcPyPQdH6cMGAdNRptLopDFLn8kekghG1xupY9Xo8D66tmuAWlvyEkzqlQZbVNF_LWm63cOFwxRKSd848epfljgHapxj3FHtPK1Ph4_rSzOQTVWmWszjRxg25qbdk7O7J5rR0Zt8iOp649OmZo3VW6VxCze5mrJdwsxPHO3-IPUon35B9CNbVNXStDAMAbW4PeJyNxRWjUUXiVmoqZsN2zcj8fRTARVVA4Q5vC--dCkYOKRwIpSj8PJOyhEbjl9hH8BELtFO4KY6dr0C-AJa9TLtb2Ps4r_JxxGN5fu360Tj2VnblWa-3iHPefYXm0RRdsOGonDukAE71mXm22mR1HDhwUl6dCgp-6IHuvNKBnHupbLwtOf104DQGa5W67-9qergrkviibjBHvyhD1t6X0Cpd4igtCI75yLHsDUJG80BsCnRJ3nOQF-FnphQw_bPZHFqIbinShnr7_KN6VhGmFc177xz12iyoCwL1ZwbzmHCbOCFGC9OHlwU5raL"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "candidatesTokenCount": 64,
+    "promptTokenCount": 1781,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1781
+     }
+    ],
+    "thoughtsTokenCount": 167,
+    "totalTokenCount": 2012
+   },
+   "invocationId": "e-d49d5d42-80d3-4e81-b59c-d475c24e3204",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "4ba0dc10-643b-45a1-b8d1-b7e3f178c86d",
+   "timestamp": 1796425479.7008884
+  }
+ ],
+ "lastUpdateTime": 1796425479.7008884
+}

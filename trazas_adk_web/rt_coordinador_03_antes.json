@@ -1,0 +1,4096 @@
+{
+ "id": "57b1bcb2-1d1d-4361-b1f6-3378a2b1b958",
+ "appName": "sistema_banco",
+ "userId": "coordinacion",
+ "state": {
+  "propuesta_plan": [
+   {
+    "lote_id": "L02682",
+    "producto": "Leche",
+    "institucion_id": "I064",
+    "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+    "vehiculo_id": "V1",
+    "kg": 52.3,
+    "dias_restantes": 2,
+    "razon": "Leche caduca en 2 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)",
+    "orden_parada": 1
+   },
+   {
+    "lote_id": "L02813",
+    "producto": "Carne de cerdo",
+    "institucion_id": "I064",
+    "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+    "vehiculo_id": "V1",
+    "kg": 81.6,
+    "dias_restantes": 3,
+    "razon": "Carne de cerdo caduca en 3 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)",
+    "orden_parada": 1
+   },
+   {
+    "lote_id": "L02821",
+    "producto": "Carne de cerdo",
+    "institucion_id": "I092",
+    "institucion": "Creando Puentes (San Pedro Tlaquepaque)",
+    "vehiculo_id": "V1",
+    "kg": 360,
+    "dias_restantes": 4,
+    "razon": "Carne de cerdo caduca en 4 día(s); Creando Puentes (San Pedro Tlaquepaque) tiene prioridad 68.8 (carencia 8%, 40 personas, 18 días sin entrega); editado por la coordinación: Solicitud de la coordinación: la institución Creando Puentes siempre necesita más",
+    "orden_parada": 2
+   },
+   {
+    "lote_id": "L02827",
+    "producto": "Plátano",
+    "institucion_id": "I092",
+    "institucion": "Creando Puentes (San Pedro Tlaquepaque)",
+    "vehiculo_id": "V1",
+    "kg": 17.5,
+    "dias_restantes": 4,
+    "razon": "Plátano caduca en 4 día(s); Creando Puentes (San Pedro Tlaquepaque) tiene prioridad 68.8 (carencia 8%, 40 personas, 18 días sin entrega)",
+    "orden_parada": 2
+   },
+   {
+    "lote_id": "L02821",
+    "producto": "Carne de cerdo",
+    "institucion_id": "I137",
+    "institucion": "Comedor Infantil Por Unos Niños Con Valores (Zapopan)",
+    "vehiculo_id": "V1",
+    "kg": 35.8,
+    "dias_restantes": 4,
+    "razon": "Carne de cerdo caduca en 4 día(s); Comedor Infantil Por Unos Niños Con Valores (Zapopan) tiene prioridad 65.9 (carencia 8%, 68 personas, 19 días sin entrega)",
+    "orden_parada": 3
+   },
+   {
+    "lote_id": "L02827",
+    "producto": "Plátano",
+    "institucion_id": "I137",
+    "institucion": "Comedor Infantil Por Unos Niños Con Valores (Zapopan)",
+    "vehiculo_id": "V1",
+    "kg": 14.6,
+    "dias_restantes": 4,
+    "razon": "Plátano caduca en 4 día(s); Comedor Infantil Por Unos Niños Con Valores (Zapopan) tiene prioridad 65.9 (carencia 8%, 68 personas, 19 días sin entrega)",
+    "orden_parada": 3
+   },
+   {
+    "lote_id": "L02830",
+    "producto": "Guayaba",
+    "institucion_id": "I137",
+    "institucion": "Comedor Infantil Por Unos Niños Con Valores (Zapopan)",
+    "vehiculo_id": "V1",
+    "kg": 35.9,
+    "dias_restantes": 4,
+    "razon": "Guayaba caduca en 4 día(s); Comedor Infantil Por Unos Niños Con Valores (Zapopan) tiene prioridad 65.9 (carencia 8%, 68 personas, 19 días sin entrega)",
+    "orden_parada": 3
+   },
+   {
+    "lote_id": "L02689",
+    "producto": "Jamón",
+    "institucion_id": "I137",
+    "institucion": "Comedor Infantil Por Unos Niños Con Valores (Zapopan)",
+    "vehiculo_id": "V1",
+    "kg": 24.5,
+    "dias_restantes": 4,
+    "razon": "Jamón caduca en 4 día(s); Comedor Infantil Por Unos Niños Con Valores (Zapopan) tiene prioridad 65.9 (carencia 8%, 68 personas, 19 días sin entrega)",
+    "orden_parada": 3
+   },
+   {
+    "lote_id": "L02760",
+    "producto": "Queso fresco",
+    "institucion_id": "I137",
+    "institucion": "Comedor Infantil Por Unos Niños Con Valores (Zapopan)",
+    "vehiculo_id": "V1",
+    "kg": 12.6,
+    "dias_restantes": 4,
+    "razon": "Queso fresco caduca en 4 día(s); Comedor Infantil Por Unos Niños Con Valores (Zapopan) tiene prioridad 65.9 (carencia 8%, 68 personas, 19 días sin entrega)",
+    "orden_parada": 3
+   },
+   {
+    "lote_id": "L02819",
+    "producto": "Pepino",
+    "institucion_id": "I137",
+    "institucion": "Comedor Infantil Por Unos Niños Con Valores (Zapopan)",
+    "vehiculo_id": "V1",
+    "kg": 11.6,
+    "dias_restantes": 4,
+    "razon": "Pepino caduca en 4 día(s); Comedor Infantil Por Unos Niños Con Valores (Zapopan) tiene prioridad 65.9 (carencia 8%, 68 personas, 19 días sin entrega)",
+    "orden_parada": 3
+   },
+   {
+    "lote_id": "L02822",
+    "producto": "Queso fresco",
+    "institucion_id": "I019",
+    "institucion": "Casa De Asistencia Para Personas De La Tercera Edad (Guadalajara)",
+    "vehiculo_id": "V1",
+    "kg": 33.0,
+    "dias_restantes": 6,
+    "razon": "Queso fresco caduca en 6 día(s); Casa De Asistencia Para Personas De La Tercera Edad (Guadalajara) tiene prioridad 60.4 (carencia 8%, 22 personas, 14 días sin entrega)",
+    "orden_parada": 4
+   },
+   {
+    "lote_id": "L02822",
+    "producto": "Queso fresco",
+    "institucion_id": "I012",
+    "institucion": "Asilo De Ancianas De La Santisima Trinidad (Guadalajara)",
+    "vehiculo_id": "V1",
+    "kg": 99.5,
+    "dias_restantes": 6,
+    "razon": "Queso fresco caduca en 6 día(s); Asilo De Ancianas De La Santisima Trinidad (Guadalajara) tiene prioridad 60.1 (carencia 8%, 51 personas, 14 días sin entrega)",
+    "orden_parada": 5
+   },
+   {
+    "lote_id": "L02822",
+    "producto": "Queso fresco",
+    "institucion_id": "I123",
+    "institucion": "Casa Hogar Del Ansiano Jesucristo Obrero (Zapopan)",
+    "vehiculo_id": "V1",
+    "kg": 53.5,
+    "dias_restantes": 6,
+    "razon": "Queso fresco caduca en 6 día(s); Casa Hogar Del Ansiano Jesucristo Obrero (Zapopan) tiene prioridad 60.1 (carencia 8%, 32 personas, 14 días sin entrega)",
+    "orden_parada": 6
+   },
+   {
+    "lote_id": "L02822",
+    "producto": "Queso fresco",
+    "institucion_id": "I037",
+    "institucion": "Centro De Atencion Gerontologica (Guadalajara)",
+    "vehiculo_id": "V1",
+    "kg": 87.5,
+    "dias_restantes": 6,
+    "razon": "Queso fresco caduca en 6 día(s); Centro De Atencion Gerontologica (Guadalajara) tiene prioridad 59.2 (carencia 8%, 44 personas, 13 días sin entrega)",
+    "orden_parada": 7
+   },
+   {
+    "lote_id": "L02822",
+    "producto": "Queso fresco",
+    "institucion_id": "I030",
+    "institucion": "Casa Hogar Betesda (Guadalajara)",
+    "vehiculo_id": "V1",
+    "kg": 60.0,
+    "dias_restantes": 6,
+    "razon": "Queso fresco caduca en 6 día(s); Casa Hogar Betesda (Guadalajara) tiene prioridad 58.9 (carencia 8%, 42 personas, 14 días sin entrega)",
+    "orden_parada": 8
+   },
+   {
+    "lote_id": "L02811",
+    "producto": "Mango",
+    "institucion_id": "I030",
+    "institucion": "Casa Hogar Betesda (Guadalajara)",
+    "vehiculo_id": "V1",
+    "kg": 17.8,
+    "dias_restantes": 6,
+    "razon": "Mango caduca en 6 día(s); Casa Hogar Betesda (Guadalajara) tiene prioridad 58.9 (carencia 8%, 42 personas, 14 días sin entrega)",
+    "orden_parada": 8
+   },
+   {
+    "lote_id": "L02807",
+    "producto": "Coliflor",
+    "institucion_id": "I062",
+    "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+    "vehiculo_id": "V2",
+    "kg": 118.1,
+    "dias_restantes": 1,
+    "razon": "Coliflor caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+    "orden_parada": 1
+   },
+   {
+    "lote_id": "L02665",
+    "producto": "Mandarina",
+    "institucion_id": "I062",
+    "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+    "vehiculo_id": "V2",
+    "kg": 110.6,
+    "dias_restantes": 1,
+    "razon": "Mandarina caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+    "orden_parada": 1
+   },
+   {
+    "lote_id": "L02658",
+    "producto": "Nopal",
+    "institucion_id": "I062",
+    "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+    "vehiculo_id": "V2",
+    "kg": 86.0,
+    "dias_restantes": 1,
+    "razon": "Nopal caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+    "orden_parada": 1
+   },
+   {
+    "lote_id": "L-CASO-SINFECHA",
+    "producto": "Guanábana",
+    "institucion_id": "I062",
+    "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+    "vehiculo_id": "V2",
+    "kg": 60.0,
+    "dias_restantes": 1,
+    "razon": "Guanábana caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+    "orden_parada": 1
+   },
+   {
+    "lote_id": "L02828",
+    "producto": "Lechuga",
+    "institucion_id": "I062",
+    "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+    "vehiculo_id": "V2",
+    "kg": 55.8,
+    "dias_restantes": 1,
+    "razon": "Lechuga caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+    "orden_parada": 1
+   },
+   {
+    "lote_id": "L02792",
+    "producto": "Ejote",
+    "institucion_id": "I062",
+    "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+    "vehiculo_id": "V2",
+    "kg": 35.2,
+    "dias_restantes": 1,
+    "razon": "Ejote caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+    "orden_parada": 1
+   },
+   {
+    "lote_id": "L02782",
+    "producto": "Ejote",
+    "institucion_id": "I062",
+    "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+    "vehiculo_id": "V2",
+    "kg": 26.0,
+    "dias_restantes": 1,
+    "razon": "Ejote caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+    "orden_parada": 1
+   },
+   {
+    "lote_id": "L02741",
+    "producto": "Tortilla de maíz",
+    "institucion_id": "I062",
+    "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+    "vehiculo_id": "V2",
+    "kg": 15.6,
+    "dias_restantes": 1,
+    "razon": "Tortilla de maíz caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+    "orden_parada": 1
+   },
+   {
+    "lote_id": "L02726",
+    "producto": "Mango",
+    "institucion_id": "I062",
+    "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+    "vehiculo_id": "V2",
+    "kg": 13.6,
+    "dias_restantes": 1,
+    "razon": "Mango caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+    "orden_parada": 1
+   },
+   {
+    "lote_id": "L-CASO-JITOMATE",
+    "producto": "Jitomate",
+    "institucion_id": "I062",
+    "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+    "vehiculo_id": "V2",
+    "kg": 120.1,
+    "dias_restantes": 2,
+    "razon": "Jitomate caduca en 2 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+    "orden_parada": 1
+   },
+   {
+    "lote_id": "L-CASO-JITOMATE",
+    "producto": "Jitomate",
+    "institucion_id": "I096",
+    "institucion": "Asilo Villa San Agustin (Tlajomulco de Zúñiga)",
+    "vehiculo_id": "V2",
+    "kg": 126.0,
+    "dias_restantes": 2,
+    "razon": "Jitomate caduca en 2 día(s); Asilo Villa San Agustin (Tlajomulco de Zúñiga) tiene prioridad 81.6 (carencia 8%, 57 personas, 19 días sin entrega)",
+    "orden_parada": 2
+   },
+   {
+    "lote_id": "L-CASO-JITOMATE",
+    "producto": "Jitomate",
+    "institucion_id": "I015",
+    "institucion": "Asilo San Felipe De Jesus (Guadalajara)",
+    "vehiculo_id": "V2",
+    "kg": 103.0,
+    "dias_restantes": 2,
+    "razon": "Jitomate caduca en 2 día(s); Asilo San Felipe De Jesus (Guadalajara) tiene prioridad 79.9 (carencia 8%, 47 personas, 21 días sin entrega)",
+    "orden_parada": 3
+   },
+   {
+    "lote_id": "L-CASO-JITOMATE",
+    "producto": "Jitomate",
+    "institucion_id": "I035",
+    "institucion": "Casa Para El Adulto Mayor Villas Montessori (Guadalajara)",
+    "vehiculo_id": "V2",
+    "kg": 82.5,
+    "dias_restantes": 2,
+    "razon": "Jitomate caduca en 2 día(s); Casa Para El Adulto Mayor Villas Montessori (Guadalajara) tiene prioridad 79.2 (carencia 8%, 44 personas, 20 días sin entrega)",
+    "orden_parada": 4
+   },
+   {
+    "lote_id": "L-CASO-JITOMATE",
+    "producto": "Jitomate",
+    "institucion_id": "I018",
+    "institucion": "Casa Ameyal (Guadalajara)",
+    "vehiculo_id": "V2",
+    "kg": 30.5,
+    "dias_restantes": 2,
+    "razon": "Jitomate caduca en 2 día(s); Casa Ameyal (Guadalajara) tiene prioridad 78.7 (carencia 8%, 18 personas, 16 días sin entrega)",
+    "orden_parada": 5
+   },
+   {
+    "lote_id": "L-CASO-JITOMATE",
+    "producto": "Jitomate",
+    "institucion_id": "I108",
+    "institucion": "Asilo Ancianos Casa De Descanso Dr Pedro Mercado (Zapopan)",
+    "vehiculo_id": "V2",
+    "kg": 23.5,
+    "dias_restantes": 2,
+    "razon": "Jitomate caduca en 2 día(s); Asilo Ancianos Casa De Descanso Dr Pedro Mercado (Zapopan) tiene prioridad 76.9 (carencia 8%, 13 personas, 16 días sin entrega)",
+    "orden_parada": 6
+   },
+   {
+    "lote_id": "L-CASO-JITOMATE",
+    "producto": "Jitomate",
+    "institucion_id": "I009",
+    "institucion": "Asilo Ancianitos De Don Bosco (Guadalajara)",
+    "vehiculo_id": "V2",
+    "kg": 16.0,
+    "dias_restantes": 2,
+    "razon": "Jitomate caduca en 2 día(s); Asilo Ancianitos De Don Bosco (Guadalajara) tiene prioridad 76.8 (carencia 8%, 10 personas, 17 días sin entrega)",
+    "orden_parada": 7
+   },
+   {
+    "lote_id": "L-CASO-JITOMATE",
+    "producto": "Jitomate",
+    "institucion_id": "I010",
+    "institucion": "Asilo Casa Carmen (Guadalajara)",
+    "vehiculo_id": "V2",
+    "kg": 20.5,
+    "dias_restantes": 2,
+    "razon": "Jitomate caduca en 2 día(s); Asilo Casa Carmen (Guadalajara) tiene prioridad 76.8 (carencia 8%, 10 personas, 17 días sin entrega)",
+    "orden_parada": 8
+   },
+   {
+    "lote_id": "L-CASO-JITOMATE",
+    "producto": "Jitomate",
+    "institucion_id": "I027",
+    "institucion": "Casa De Descanso Luz De Amor (Guadalajara)",
+    "vehiculo_id": "V2",
+    "kg": 37.0,
+    "dias_restantes": 2,
+    "razon": "Jitomate caduca en 2 día(s); Casa De Descanso Luz De Amor (Guadalajara) tiene prioridad 76.8 (carencia 8%, 21 personas, 19 días sin entrega)",
+    "orden_parada": 9
+   },
+   {
+    "lote_id": "L-CASO-JITOMATE",
+    "producto": "Jitomate",
+    "institucion_id": "I076",
+    "institucion": "Voluntariado Estamos Con Tigo (Guadalajara)",
+    "vehiculo_id": "V2",
+    "kg": 157.6,
+    "dias_restantes": 2,
+    "razon": "Jitomate caduca en 2 día(s); Voluntariado Estamos Con Tigo (Guadalajara) tiene prioridad 74.4 (carencia 8%, 197 personas, 20 días sin entrega); sin refrigerador, cantidad ajustada a su consumo",
+    "orden_parada": 10
+   },
+   {
+    "lote_id": "L02829",
+    "producto": "Bolillo",
+    "institucion_id": "I076",
+    "institucion": "Voluntariado Estamos Con Tigo (Guadalajara)",
+    "vehiculo_id": "V2",
+    "kg": 37.8,
+    "dias_restantes": 2,
+    "razon": "Bolillo caduca en 2 día(s); Voluntariado Estamos Con Tigo (Guadalajara) tiene prioridad 74.4 (carencia 8%, 197 personas, 20 días sin entrega); sin refrigerador, cantidad ajustada a su consumo",
+    "orden_parada": 10
+   },
+   {
+    "lote_id": "L02817",
+    "producto": "Pan dulce",
+    "institucion_id": "I076",
+    "institucion": "Voluntariado Estamos Con Tigo (Guadalajara)",
+    "vehiculo_id": "V2",
+    "kg": 36.7,
+    "dias_restantes": 2,
+    "razon": "Pan dulce caduca en 2 día(s); Voluntariado Estamos Con Tigo (Guadalajara) tiene prioridad 74.4 (carencia 8%, 197 personas, 20 días sin entrega); sin refrigerador, cantidad ajustada a su consumo",
+    "orden_parada": 10
+   },
+   {
+    "lote_id": "L-CASO-JITOMATE",
+    "producto": "Jitomate",
+    "institucion_id": "I064",
+    "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+    "vehiculo_id": "V3",
+    "kg": 83.3,
+    "dias_restantes": 2,
+    "razon": "Jitomate caduca en 2 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)",
+    "orden_parada": 1
+   },
+   {
+    "lote_id": "L02824",
+    "producto": "Lechuga",
+    "institucion_id": "I064",
+    "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+    "vehiculo_id": "V3",
+    "kg": 38.9,
+    "dias_restantes": 2,
+    "razon": "Lechuga caduca en 2 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)",
+    "orden_parada": 1
+   },
+   {
+    "lote_id": "L02804",
+    "producto": "Coliflor",
+    "institucion_id": "I064",
+    "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+    "vehiculo_id": "V3",
+    "kg": 22.7,
+    "dias_restantes": 2,
+    "razon": "Coliflor caduca en 2 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)",
+    "orden_parada": 1
+   },
+   {
+    "lote_id": "L02787",
+    "producto": "Brócoli",
+    "institucion_id": "I064",
+    "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+    "vehiculo_id": "V3",
+    "kg": 13.9,
+    "dias_restantes": 2,
+    "razon": "Brócoli caduca en 2 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)",
+    "orden_parada": 1
+   },
+   {
+    "lote_id": "L02679",
+    "producto": "Mango",
+    "institucion_id": "I064",
+    "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+    "vehiculo_id": "V3",
+    "kg": 8.0,
+    "dias_restantes": 2,
+    "razon": "Mango caduca en 2 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)",
+    "orden_parada": 1
+   },
+   {
+    "lote_id": "L02727",
+    "producto": "Papaya",
+    "institucion_id": "I064",
+    "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+    "vehiculo_id": "V3",
+    "kg": 68.9,
+    "dias_restantes": 3,
+    "razon": "Papaya caduca en 3 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)",
+    "orden_parada": 1
+   },
+   {
+    "lote_id": "L02735",
+    "producto": "Melón",
+    "institucion_id": "I064",
+    "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+    "vehiculo_id": "V3",
+    "kg": 14.9,
+    "dias_restantes": 3,
+    "razon": "Melón caduca en 3 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)",
+    "orden_parada": 1
+   },
+   {
+    "lote_id": "L02735",
+    "producto": "Melón",
+    "institucion_id": "I056",
+    "institucion": "Caritas Parroquia San Pablo (Guadalajara)",
+    "vehiculo_id": "V3",
+    "kg": 32.9,
+    "dias_restantes": 3,
+    "razon": "Melón caduca en 3 día(s); Caritas Parroquia San Pablo (Guadalajara) tiene prioridad 71.9 (carencia 8%, 147 personas, 21 días sin entrega)",
+    "orden_parada": 2
+   },
+   {
+    "lote_id": "L02746",
+    "producto": "Sandía",
+    "institucion_id": "I056",
+    "institucion": "Caritas Parroquia San Pablo (Guadalajara)",
+    "vehiculo_id": "V3",
+    "kg": 5.6,
+    "dias_restantes": 3,
+    "razon": "Sandía caduca en 3 día(s); Caritas Parroquia San Pablo (Guadalajara) tiene prioridad 71.9 (carencia 8%, 147 personas, 21 días sin entrega)",
+    "orden_parada": 2
+   },
+   {
+    "lote_id": "L02786",
+    "producto": "Melón",
+    "institucion_id": "I056",
+    "institucion": "Caritas Parroquia San Pablo (Guadalajara)",
+    "vehiculo_id": "V3",
+    "kg": 120.9,
+    "dias_restantes": 4,
+    "razon": "Melón caduca en 4 día(s); Caritas Parroquia San Pablo (Guadalajara) tiene prioridad 71.9 (carencia 8%, 147 personas, 21 días sin entrega)",
+    "orden_parada": 2
+   },
+   {
+    "lote_id": "L02806",
+    "producto": "Chile serrano",
+    "institucion_id": "I056",
+    "institucion": "Caritas Parroquia San Pablo (Guadalajara)",
+    "vehiculo_id": "V3",
+    "kg": 97.8,
+    "dias_restantes": 4,
+    "razon": "Chile serrano caduca en 4 día(s); Caritas Parroquia San Pablo (Guadalajara) tiene prioridad 71.9 (carencia 8%, 147 personas, 21 días sin entrega)",
+    "orden_parada": 2
+   },
+   {
+    "lote_id": "L02827",
+    "producto": "Plátano",
+    "institucion_id": "I060",
+    "institucion": "Cas (Guadalajara)",
+    "vehiculo_id": "V3",
+    "kg": 45.8,
+    "dias_restantes": 4,
+    "razon": "Plátano caduca en 4 día(s); Cas (Guadalajara) tiene prioridad 67.2 (carencia 8%, 58 personas, 21 días sin entrega); sin refrigerador, cantidad ajustada a su consumo",
+    "orden_parada": 3
+   },
+   {
+    "lote_id": "L02789",
+    "producto": "Plátano",
+    "institucion_id": "I032",
+    "institucion": "Casa Hogar Para Personas En Situacion De Calle (Guadalajara)",
+    "vehiculo_id": "V3",
+    "kg": 32.1,
+    "dias_restantes": 5,
+    "razon": "Plátano caduca en 5 día(s); Casa Hogar Para Personas En Situacion De Calle (Guadalajara) tiene prioridad 68.9 (carencia 8%, 223 personas, 14 días sin entrega)",
+    "orden_parada": 4
+   },
+   {
+    "lote_id": "L02803",
+    "producto": "Nopal",
+    "institucion_id": "I032",
+    "institucion": "Casa Hogar Para Personas En Situacion De Calle (Guadalajara)",
+    "vehiculo_id": "V3",
+    "kg": 28.6,
+    "dias_restantes": 5,
+    "razon": "Nopal caduca en 5 día(s); Casa Hogar Para Personas En Situacion De Calle (Guadalajara) tiene prioridad 68.9 (carencia 8%, 223 personas, 14 días sin entrega)",
+    "orden_parada": 4
+   },
+   {
+    "lote_id": "L02833",
+    "producto": "Tortilla de maíz",
+    "institucion_id": "I032",
+    "institucion": "Casa Hogar Para Personas En Situacion De Calle (Guadalajara)",
+    "vehiculo_id": "V3",
+    "kg": 402.3,
+    "dias_restantes": 6,
+    "razon": "Tortilla de maíz caduca en 6 día(s); Casa Hogar Para Personas En Situacion De Calle (Guadalajara) tiene prioridad 68.9 (carencia 8%, 223 personas, 14 días sin entrega)",
+    "orden_parada": 4
+   },
+   {
+    "lote_id": "L02833",
+    "producto": "Tortilla de maíz",
+    "institucion_id": "I-CASO-COMEDOR",
+    "institucion": "Comedor infantil del caso (El Salto)",
+    "vehiculo_id": "V3",
+    "kg": 16.5,
+    "dias_restantes": 6,
+    "razon": "Tortilla de maíz caduca en 6 día(s); Comedor infantil del caso (El Salto) tiene prioridad 63.2 (carencia 8%, 260 personas, 10 días sin entrega); sin refrigerador, cantidad ajustada a su consumo",
+    "orden_parada": 5
+   },
+   {
+    "lote_id": "L02820",
+    "producto": "Sandía",
+    "institucion_id": "I-CASO-COMEDOR",
+    "institucion": "Comedor infantil del caso (El Salto)",
+    "vehiculo_id": "V3",
+    "kg": 149.9,
+    "dias_restantes": 6,
+    "razon": "Sandía caduca en 6 día(s); Comedor infantil del caso (El Salto) tiene prioridad 63.2 (carencia 8%, 260 personas, 10 días sin entrega); sin refrigerador, cantidad ajustada a su consumo",
+    "orden_parada": 5
+   },
+   {
+    "lote_id": "L02811",
+    "producto": "Mango",
+    "institucion_id": "I-CASO-COMEDOR",
+    "institucion": "Comedor infantil del caso (El Salto)",
+    "vehiculo_id": "V3",
+    "kg": 17.0,
+    "dias_restantes": 6,
+    "razon": "Mango caduca en 6 día(s); Comedor infantil del caso (El Salto) tiene prioridad 63.2 (carencia 8%, 260 personas, 10 días sin entrega); sin refrigerador, cantidad ajustada a su consumo",
+    "orden_parada": 5
+   },
+   {
+    "lote_id": "L02823",
+    "producto": "Mandarina",
+    "institucion_id": "I-CASO-COMEDOR",
+    "institucion": "Comedor infantil del caso (El Salto)",
+    "vehiculo_id": "V4",
+    "kg": 6.6,
+    "dias_restantes": 6,
+    "razon": "Mandarina caduca en 6 día(s); Comedor infantil del caso (El Salto) tiene prioridad 63.2 (carencia 8%, 260 personas, 10 días sin entrega); sin refrigerador, cantidad ajustada a su consumo",
+    "orden_parada": 1
+   },
+   {
+    "lote_id": "L02823",
+    "producto": "Mandarina",
+    "institucion_id": "I080",
+    "institucion": "Asilo Casa Para Ancianos San Dimas (San Pedro Tlaquepaque)",
+    "vehiculo_id": "V4",
+    "kg": 27.2,
+    "dias_restantes": 6,
+    "razon": "Mandarina caduca en 6 día(s); Asilo Casa Para Ancianos San Dimas (San Pedro Tlaquepaque) tiene prioridad 58.6 (carencia 8%, 57 personas, 13 días sin entrega)",
+    "orden_parada": 2
+   },
+   {
+    "lote_id": "L02832",
+    "producto": "Pera",
+    "institucion_id": "I080",
+    "institucion": "Asilo Casa Para Ancianos San Dimas (San Pedro Tlaquepaque)",
+    "vehiculo_id": "V4",
+    "kg": 5.9,
+    "dias_restantes": 6,
+    "razon": "Pera caduca en 6 día(s); Asilo Casa Para Ancianos San Dimas (San Pedro Tlaquepaque) tiene prioridad 58.6 (carencia 8%, 57 personas, 13 días sin entrega)",
+    "orden_parada": 2
+   },
+   {
+    "lote_id": "L02719",
+    "producto": "Mandarina",
+    "institucion_id": "I061",
+    "institucion": "Cas Turno Vespertino (Guadalajara)",
+    "vehiculo_id": "V4",
+    "kg": 168.4,
+    "dias_restantes": 10,
+    "orden_parada": 3,
+    "razon": "Adelantar mandarina de vida útil media para la institución prioritaria I061 (13 días sin entrega) utilizando la camioneta V4."
+   },
+   {
+    "lote_id": "L02719",
+    "producto": "Mandarina",
+    "institucion_id": "I080",
+    "institucion": "Asilo Casa Para Ancianos San Dimas (San Pedro Tlaquepaque)",
+    "vehiculo_id": "V4",
+    "kg": 9.8,
+    "dias_restantes": 10,
+    "orden_parada": 2,
+    "razon": "Asignar el remanente de mandarina (L02719) a Asilo San Dimas (I080) en la camioneta V4."
+   },
+   {
+    "lote_id": "L02656",
+    "producto": "Huevo",
+    "institucion_id": "I080",
+    "institucion": "Asilo Casa Para Ancianos San Dimas (San Pedro Tlaquepaque)",
+    "vehiculo_id": "V4",
+    "kg": 47,
+    "dias_restantes": 9,
+    "orden_parada": 2,
+    "razon": "Adelantar lote de huevo (L02656, 47 kg, caduca en 9 días) a Asilo San Dimas (I080) aprovechando capacidad del vehículo V4."
+   },
+   {
+    "lote_id": "L02831",
+    "producto": "Coliflor",
+    "institucion_id": "I061",
+    "institucion": "Cas Turno Vespertino (Guadalajara)",
+    "vehiculo_id": "V4",
+    "kg": 24.4,
+    "dias_restantes": 9,
+    "orden_parada": 3,
+    "razon": "Adelantar coliflor (L02831, 24.4 kg, caduca en 9 días) a Cas Turno Vespertino (I061) en la camioneta V4."
+   }
+  ],
+  "bitacora": [
+   {
+    "agente": "agente_necesidades",
+    "herramienta": "resumen_instituciones_prioritarias",
+    "args": {
+     "max_instituciones": 15
+    }
+   },
+   {
+    "agente": "agente_inventario",
+    "herramienta": "resumen_lotes_urgentes",
+    "args": {}
+   },
+   {
+    "agente": "agente_inventario",
+    "herramienta": "consultar_estado_en_almacen",
+    "args": {
+     "lote_id": "L-CASO-SINFECHA"
+    }
+   },
+   {
+    "agente": "agente_inventario",
+    "herramienta": "consultar_estado_en_almacen",
+    "args": {
+     "lote_id": "L02679"
+    }
+   },
+   {
+    "agente": "agente_inventario",
+    "herramienta": "consultar_vida_util_tipica",
+    "args": {
+     "producto": "Guanábana"
+    }
+   },
+   {
+    "agente": "agente_inventario",
+    "herramienta": "marcar_lote",
+    "args": {
+     "nota": "URGENTE: producto sin fecha ni vida útil en catálogo",
+     "lote_id": "L-CASO-SINFECHA",
+     "estado": "desconocido"
+    }
+   },
+   {
+    "agente": "agente_asignador",
+    "herramienta": "consultar_flota",
+    "args": {}
+   },
+   {
+    "agente": "agente_asignador",
+    "herramienta": "generar_borrador_plan",
+    "args": {
+     "horizonte_dias": 5
+    }
+   },
+   {
+    "agente": "agente_asignador",
+    "herramienta": "analizar_propuesta",
+    "args": {}
+   },
+   {
+    "agente": "agente_asignador",
+    "herramienta": "generar_borrador_plan",
+    "args": {
+     "horizonte_dias": 7
+    }
+   },
+   {
+    "agente": "agente_asignador",
+    "herramienta": "analizar_propuesta",
+    "args": {}
+   },
+   {
+    "agente": "agente_asignador",
+    "herramienta": "agregar_asignacion",
+    "args": {
+     "kg": 48.4,
+     "vehiculo_id": "V1",
+     "lote_id": "L02822",
+     "institucion_id": "I012",
+     "razon": "Adelantar queso fresco (caduca en 6 días) aprovechando espacio refrigerado di..."
+    }
+   },
+   {
+    "agente": "agente_asignador",
+    "herramienta": "quitar_asignacion",
+    "args": {
+     "motivo": "Supera la capacidad de consumo de 5 días de la institución I012.",
+     "indice": 58
+    }
+   },
+   {
+    "agente": "agente_asignador",
+    "herramienta": "agregar_asignacion",
+    "args": {
+     "razon": "Adelantar mandarina de vida útil media para la institución prioritaria I061 (...",
+     "lote_id": "L02719",
+     "vehiculo_id": "V4",
+     "institucion_id": "I061",
+     "kg": 168.4
+    }
+   },
+   {
+    "agente": "agente_asignador",
+    "herramienta": "agregar_asignacion",
+    "args": {
+     "vehiculo_id": "V4",
+     "razon": "Asignar el remanente de mandarina (L02719) a Asilo San Dimas (I080) en la cam...",
+     "lote_id": "L02719",
+     "institucion_id": "I080",
+     "kg": 9.8
+    }
+   },
+   {
+    "agente": "agente_asignador",
+    "herramienta": "agregar_asignacion",
+    "args": {
+     "lote_id": "L02656",
+     "institucion_id": "I080",
+     "kg": 47,
+     "vehiculo_id": "V4",
+     "razon": "Adelantar lote de huevo (L02656, 47 kg, caduca en 9 días) a Asilo San Dimas (..."
+    }
+   },
+   {
+    "agente": "agente_asignador",
+    "herramienta": "agregar_asignacion",
+    "args": {
+     "vehiculo_id": "V4",
+     "kg": 24.4,
+     "institucion_id": "I-CASO-COMEDOR",
+     "lote_id": "L02831",
+     "razon": "Adelantar coliflor (L02831, 24.4 kg, caduca en 9 días) al Comedor infantil de..."
+    }
+   },
+   {
+    "agente": "agente_asignador",
+    "herramienta": "quitar_asignacion",
+    "args": {
+     "motivo": "Supera el límite de consumo de frescos de 2 días para una institución sin ref...",
+     "indice": 61
+    }
+   },
+   {
+    "agente": "agente_asignador",
+    "herramienta": "agregar_asignacion",
+    "args": {
+     "institucion_id": "I061",
+     "lote_id": "L02831",
+     "vehiculo_id": "V4",
+     "kg": 24.4,
+     "razon": "Adelantar coliflor (L02831, 24.4 kg, caduca en 9 días) a Cas Turno Vespertino..."
+    }
+   },
+   {
+    "agente": "agente_asignador",
+    "herramienta": "analizar_propuesta",
+    "args": {}
+   },
+   {
+    "agente": "agente_asignador",
+    "herramienta": "ver_propuesta_actual",
+    "args": {}
+   },
+   {
+    "agente": "agente_verificador",
+    "herramienta": "verificar_propuesta",
+    "args": {}
+   },
+   {
+    "agente": "agente_verificador",
+    "herramienta": "aprobar_para_coordinacion",
+    "args": {
+     "resumen_para_coordinacion": "Propuesta verificada sin violaciones ni advertencias.\n\n- Kilos totales: 3,499..."
+    }
+   },
+   {
+    "agente": "coordinador",
+    "herramienta": "planeacion_diaria",
+    "args": {
+     "request": "Generar el plan de distribución de hoy"
+    }
+   },
+   {
+    "agente": "coordinador",
+    "herramienta": "ver_plan_actual",
+    "args": {}
+   },
+   {
+    "agente": "coordinador",
+    "herramienta": "editar_plan",
+    "args": {
+     "motivo": "Solicitud de la coordinación: la institución Creando Puentes siempre necesita...",
+     "indice": 2,
+     "nuevo_kg": 360
+    }
+   }
+  ],
+  "retroalimentacion_verificador": "La propuesta presentada por el **Agente Asignador** ha sido verificada satisfactoriamente. No se registraron violaciones ni advertencias tras la evaluación determinista de las reglas de inocuidad, capacidad y equidad.\n\n### Resumen de la Verificación\n\n- **Kilos totales asignados:** 3,499.1 kg\n- **Distribución por vehículo:**\n  - **V1 (Refrigerado):** 697.7 kg\n  - **V2 (Seco):** 1,312.1 kg\n  - **V3 (Seco):** 1,200.0 kg\n  - **V4 (Pickup):** 289.3 kg\n- **Instituciones atendidas:** 24\n- **Carga urgente (1-5 días) pendiente:** 0.0 kg (100% de la carga urgente asignada con seguridad)\n- **Advertencias / Violaciones:** 0\n\n### Evaluación de Criterios y Decisiones\n1. **Ampliación del horizonte de distribución:** Adecuada utilización de la capacidad de los vehículos V1, V3 y V4 incorporando lotes con vida útil de 6 a 10 días sin comprometer productos urgentes.\n2. **Priorización e Inocuidad (I061 e I080):** Asignación de fruta y verdura fresca a instituciones con alta prioridad y días sin entrega, respetando estrictamente sus capacidades de almacenamiento y consumo diario sin refrigeración.\n3. **Control de Inocuidad en L02822 (Queso fresco):** La decisión de no incrementar carga a la institución I012 fue correcta para evitar exceder el consumo proyectado dentro del margen de 5 días.\n\n---\n\n**Estado:** La propuesta ha sido aprobada técnicamente y enviada a la **Coordinación de Distribución**. \n\n> **Nota:** Esta aprobación no ejecuta las entregas, la salida de inventario ni las rutas. La ejecución real queda pendiente de la revisión y aprobación por parte de la persona a cargo de la coordinación de distribución.",
+  "resultado_verificacion": {
+   "aprobado": true,
+   "violaciones": [],
+   "advertencias": [],
+   "resumen": {
+    "asignaciones": 62,
+    "kg_totales": 3499.1,
+    "kg_por_vehiculo": {
+     "V1": 697.7,
+     "V2": 1312.1,
+     "V3": 1200.0,
+     "V4": 289.3
+    },
+    "instituciones_atendidas": 24
+   }
+  },
+  "resumen_verificador": "Propuesta verificada sin violaciones ni advertencias.\n\n- Kilos totales: 3,499.1 kg\n- Kilos por vehículo:\n  * V1 (Refrigerado): 697.7 kg\n  * V2 (Seco): 1,312.1 kg\n  * V3 (Seco): 1,200.0 kg\n  * V4 (Pickup): 289.3 kg\n- Instituciones atendidas: 24 instituciones\n- Carga urgente (1-5 días): 100% asignada (0.0 kg pendientes)\n\nDecisiones relevantes de criterio:\n1. Ampliación de horizonte de distribución a 7 días para aprovechar sobrantes en V1, V3 y V4 con productos de 6-10 días de vida útil.\n2. Atendidas instituciones prioritarias (I061 e I080) respetando sus límites de consumo e inocuidad (sin refrigeración).\n3. Descartado incremento de L02822 (Queso fresco) a I012 para evitar exceder el límite de consumo de 5 días.\n\nNo hay advertencias registradas. La propuesta está lista para revisión y decisión final por parte de la coordinación de distribución.",
+  "decisiones_asignador": "### Propuesta\n- **Kilos por vehículo:** V1 (Refrigerado): 697.7 kg | V2 (Seco): 1,312.1 kg | V3 (Seco): 1,200.0 kg | V4 (Pickup): 289.3 kg | **Total:** 3,499.1 kg\n- **Instituciones atendidas:** 24 instituciones\n- **Kilos urgentes (1-5 días) sin asignar:** 0.0 kg (100% de la carga urgente colocada con seguridad)\n\n### Decisiones de Criterio\n1. **Ampliación de horizonte a 7 días:** Se ajustó el horizonte para incorporar productos con 6 a 10 días de vida útil y aprovechar la capacidad sobrante de los vehículos V1, V3 y V4.\n2. **Lote L02719 (Mandarina, 168.4 kg) a I061 (Cas Turno Vespertino) en V4:** Se atendió una institución prioritaria con 13 días sin entrega, respetando su consumo diario al no contar con refrigeración.\n3. **Lote L02719 (Mandarina, 9.8 kg remanente) a I080 (Asilo San Dimas) en V4:** Asignación del remanente de mandarina a un asilo prioritario que contaba con espacio de consumo disponible.\n4. **Lote L02656 (Huevo, 47.0 kg) a I080 (Asilo San Dimas) en V4:** Adelanto de huevo (9 días restantes) para consolidar carga en V4 sin exceder la capacidad de consumo de la institución.\n5. **Lote L02831 (Coliflor, 24.4 kg) a I061 (Cas Turno Vespertino) en V4:** Asignación de verdura fresca de vida útil media dentro del límite de inocuidad de consumo diario.\n6. **Lote L02822 (Queso fresco, 48.4 kg) - Descartado incremento a I012:** Se intentó asignar el remanente a I012, pero se retiró tras verificar que superaría su límite de consumo de 5 días.",
+  "plan_verificado": true,
+  "resumen_necesidades": "**Resumen de Prioridades de Necesidad (Sujeto a aprobación de Coordinación):**\n\n**Top Instituciones Prioritarias y con >14 días sin entrega (Equidad Vencida):**\n1. **I062** - Comedor Eduardo Montaño | 319 pers | Refri: Sí (250 kg) | Consumo: 128.2 kg/día | 17 días s/entrega\n2. **I096** - Asilo Villa San Agustin | 57 pers | Refri: Sí (60 kg) | Consumo: 25.2 kg/día | 19 días s/entrega\n3. **I015** - Asilo San Felipe De Jesus | 47 pers | Refri: Sí (400 kg) | Consumo: 20.6 kg/día | 21 días s/entrega\n4. **I035** - Casa Adulto Mayor Villas Montessori | 44 pers | Refri: Sí (400 kg) | Consumo: 16.5 kg/día | 20 días s/entrega\n5. **I018** - Casa Ameyal | 18 pers | Refri: Sí (150 kg) | Consumo: 6.1 kg/día | 16 días s/entrega\n6. **I108** - Asilo Dr. Pedro Mercado | 13 pers | Refri: Sí (100 kg) | Consumo: 4.7 kg/día | 16 días s/entrega\n7. **I009** - Ancianitos De Don Bosco | 10 pers | Refri: Sí (400 kg) | Consumo: 3.2 kg/día | 17 días s/entrega\n8. **I010** - Asilo Casa Carmen | 10 pers | Refri: Sí (250 kg) | Consumo: 4.1 kg/día | 17 días s/entrega\n9. **I027** - Luz De Amor | 21 pers | Refri: Sí (100 kg) | Consumo: 7.4 kg/día | 19 días s/entrega\n10. **I076** - Voluntariado Estamos Con Tigo | 197 pers | Refri: No (0 kg) | Consumo: 78.8 kg/día | 20 días s/entrega\n11. **I064** - Comedor Juan Pablo II | 193 pers | Refri: Sí (250 kg) | Consumo: 76.9 kg/día | 16 días s/entrega\n12. **I056** - Cáritas Parroquia San Pablo | 147 pers | Refri: Sí (400 kg) | Consumo: 51.7 kg/día | 21 días s/entrega\n*Otras instituciones que superan los 14 días sin entrega:* **I092** (18 d, 40 pers), **I060** (21 d, 58 pers), **I137** (19 d, 68 pers) y **I032** (14 d, 223 pers).\n\n**Rechazos Recientes Pendientes de Resolver:**\n- **Sin personal para recibir:** I100\n- **Sin espacio de refrigeración:** I002, I058, I119\n- **Producto recibido en mal estado:** I014, I051, I082, I110, I114\n\n*Nota: Este análisis determina la prioridad por necesidad social y equidad. No ejecuto ni programo salidas de inventario o rutas de envío; la asignación final debe ser aprobada por la Coordinación de Distribución.*",
+  "resumen_inventario": "### Plan de Distribución - Inventario\n\n**Kilos por urgencia:** Caducado/No apto: 527.1 kg (6 lotes) | Crítica: 1,535.1 kg (18 lotes) | Alta: 741.6 kg (14 lotes) | Media: 1,698.6 kg (17 lotes) | Baja: 3,200.4 kg (53 lotes)\n\n**Top 15 Lotes Más Urgentes (id | producto | kg | días restantes | conservación):**\n1. L02807 | Coliflor | 118.1 kg | 1 d | Ambiente\n2. L02665 | Mandarina | 110.6 kg | 1 d | Ambiente\n3. L02658 | Nopal | 86.0 kg | 1 d | Refrigerado\n4. L-CASO-SINFECHA | Guanábana | 60.0 kg | 1 d | Ambiente (Sin fecha en catálogo, marcado urgente)\n5. L02828 | Lechuga | 55.8 kg | 1 d | Ambiente\n6. L02792 | Ejote | 35.2 kg | 1 d | Ambiente\n7. L02782 | Ejote | 26.0 kg | 1 d | Ambiente\n8. L02741 | Tortilla de maíz | 15.6 kg | 1 d | Refrigerado\n9. L02726 | Mango | 13.6 kg | 1 d | Ambiente\n10. L02795 | Comida preparada | 3.9 kg | 1 d | Refrigerado\n11. L-CASO-JITOMATE | Jitomate | 800.0 kg | 2 d | Ambiente\n12. L02682 | Leche | 52.3 kg | 2 d | Refrigerado\n13. L02824 | Lechuga | 38.9 kg | 2 d | Refrigerado\n14. L02829 | Bolillo | 37.8 kg | 2 d | Ambiente\n15. L02817 | Pan dulce | 36.7 kg | 2 d | Ambiente\n\n**NO DISTRIBUIR (Caducados / No aptos - 527.1 kg total):**\nL02699 (Bolillo, 29.5 kg), L02652 (Papaya, 61.0 kg), L02687 (Pan dulce, 5.1 kg), L-CASO-CADUCADO (Leche, 120.0 kg), L02684 (Cebolla, 215.1 kg - estado malo), L02744 (Calabacita, 96.4 kg).\n\n**Alertas de Inventario:**\n- **Volumen masivo:** L-CASO-JITOMATE (800 kg) vence en 2 días, requiere prioridad de colocación.\n- **Cadena de frío:** Lotes de vida útil corta almacenados a temperatura ambiente (L02807, L02665, L02828).\n\n*Nota: La ejecución de entregas, salidas de inventario y rutas no se realizará hasta contar con la aprobación explícita de la coordinación de distribución.*"
+ },
+ "events": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "Genera el plan de distribución de hoy."
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-49e3e3ae-fc08-4032-b0b4-09fcec87aceb",
+   "author": "user",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": ""
+   },
+   "id": "0b6a8549-694b-444b-ab18-b60fdb02ef45",
+   "timestamp": 1796431667.260478
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "functionCall": {
+       "id": "call_13280589601751628533",
+       "args": {
+        "request": "Generar el plan de distribución de hoy"
+       },
+       "name": "planeacion_diaria"
+      },
+      "thoughtSignature": "EvsFCvgFAVjVB3uguO1CAyDcPNer-qfvnBcw9-DNVEzpBikkz2seH9XJne1r4M-s92Emrw3-dsNQCk362zPP6IT2e4kBYAYhaVPTybkcu9PNUbClL0GIj2D-CAKoLaAC9mMyYzbSgMzRSCKfrKsAIIZVhQL-Xhbn1pnvI_NqiaptidS0BJhLNPmCz7usDikdo8Juv986q7GV-lV-3DkXbv1WAO-xqs4rdWOFF3hWpvrmR5ukYB3vcynHg9fVxa8DQDP2ONdEek3i6P3CSa3y0GGUs0e5M7YHgWLqX9IFZyf858lzc-9LsAgGjkTbH0kg2eQVAllK-PVzvm91YWK3nR2KXlg5MGYLyA9kt4Xl95vYGIQkeq6YT9SiDmeaSgX1xUhXq0zQW2i5NZTUAb1fZHtW12vFwynwN3wfGr7MbyiBwzZTJES0fNJ9TiaKtH4WXw0XQlix8ykPw6UGtVcTlS4Keegx0NrjUseNh0hmQ3JkEuztnD4266c1I7CGfkqPcwgiKK7NNx39ZSUn6W5okxkioO-ULgbfbGkUWdXYBfjfQ93QVeIgmfd4XQ8wNRDFnT_ilMB-4apKK2vOfwwJk8vdI9X9-_6_OnhDuGOj8sSilmUSdsofMYVJL4gU9ss5TRcOJm3TTDeF1EEdqusPRA0H885Ov4LSQcUUhoR0_uWmHwNnLUNAOCVoDxF7c0fxxV0p-th2NLy5mmHOXhoybwgL6blEydPmCFGJd-m8kebvaltVB8nVKdTNuLXiXli4d523AVgtyde3apmGySf2arD8gQ3LiAqxN5HJbzfjxXe0TOdN44KE_7jmWIom9P7SNMwQD8U-RmXq7RQmK1NwiUd9hw-gUWKy8MGj4TtSJ-lbqqd_bxHxb6fkfsi1vvqwHYRMQinCgmUk7QIsD0Kr83RrJGM4mvbMbNnMyyO911OJDP24q6Gx7maoLITj3G2bgahe-jqs5il7yNq6BypsjRhKZ7hN4J80Ave7DZn2IYGUmqWhSXk-wLl9D1IlHw=="
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "candidatesTokenCount": 25,
+    "promptTokenCount": 1256,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1256
+     }
+    ],
+    "thoughtsTokenCount": 159,
+    "totalTokenCount": 1440
+   },
+   "invocationId": "e-49e3e3ae-fc08-4032-b0b4-09fcec87aceb",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "longRunningToolIds": [],
+   "id": "06c456e6-6fcb-4dec-93fa-16b79fec33c1",
+   "timestamp": 1796431667.2922263
+  },
+  {
+   "content": {
+    "parts": [
+     {
+      "functionResponse": {
+       "id": "call_13280589601751628533",
+       "name": "planeacion_diaria",
+       "response": {
+        "result": "La propuesta presentada por el **Agente Asignador** ha sido verificada satisfactoriamente. No se registraron violaciones ni advertencias tras la evaluación determinista de las reglas de inocuidad, capacidad y equidad.\n\n### Resumen de la Verificación\n\n- **Kilos totales asignados:** 3,499.1 kg\n- **Distribución por vehículo:**\n  - **V1 (Refrigerado):** 697.7 kg\n  - **V2 (Seco):** 1,312.1 kg\n  - **V3 (Seco):** 1,200.0 kg\n  - **V4 (Pickup):** 289.3 kg\n- **Instituciones atendidas:** 24\n- **Carga urgente (1-5 días) pendiente:** 0.0 kg (100% de la carga urgente asignada con seguridad)\n- **Advertencias / Violaciones:** 0\n\n### Evaluación de Criterios y Decisiones\n1. **Ampliación del horizonte de distribución:** Adecuada utilización de la capacidad de los vehículos V1, V3 y V4 incorporando lotes con vida útil de 6 a 10 días sin comprometer productos urgentes.\n2. **Priorización e Inocuidad (I061 e I080):** Asignación de fruta y verdura fresca a instituciones con alta prioridad y días sin entrega, respetando estrictamente sus capacidades de almacenamiento y consumo diario sin refrigeración.\n3. **Control de Inocuidad en L02822 (Queso fresco):** La decisión de no incrementar carga a la institución I012 fue correcta para evitar exceder el consumo proyectado dentro del margen de 5 días.\n\n---\n\n**Estado:** La propuesta ha sido aprobada técnicamente y enviada a la **Coordinación de Distribución**. \n\n> **Nota:** Esta aprobación no ejecuta las entregas, la salida de inventario ni las rutas. La ejecución real queda pendiente de la revisión y aprobación por parte de la persona a cargo de la coordinación de distribución."
+       }
+      }
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-49e3e3ae-fc08-4032-b0b4-09fcec87aceb",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {
+     "retroalimentacion_verificador": "La propuesta presentada por el **Agente Asignador** ha sido verificada satisfactoriamente. No se registraron violaciones ni advertencias tras la evaluación determinista de las reglas de inocuidad, capacidad y equidad.\n\n### Resumen de la Verificación\n\n- **Kilos totales asignados:** 3,499.1 kg\n- **Distribución por vehículo:**\n  - **V1 (Refrigerado):** 697.7 kg\n  - **V2 (Seco):** 1,312.1 kg\n  - **V3 (Seco):** 1,200.0 kg\n  - **V4 (Pickup):** 289.3 kg\n- **Instituciones atendidas:** 24\n- **Carga urgente (1-5 días) pendiente:** 0.0 kg (100% de la carga urgente asignada con seguridad)\n- **Advertencias / Violaciones:** 0\n\n### Evaluación de Criterios y Decisiones\n1. **Ampliación del horizonte de distribución:** Adecuada utilización de la capacidad de los vehículos V1, V3 y V4 incorporando lotes con vida útil de 6 a 10 días sin comprometer productos urgentes.\n2. **Priorización e Inocuidad (I061 e I080):** Asignación de fruta y verdura fresca a instituciones con alta prioridad y días sin entrega, respetando estrictamente sus capacidades de almacenamiento y consumo diario sin refrigeración.\n3. **Control de Inocuidad en L02822 (Queso fresco):** La decisión de no incrementar carga a la institución I012 fue correcta para evitar exceder el consumo proyectado dentro del margen de 5 días.\n\n---\n\n**Estado:** La propuesta ha sido aprobada técnicamente y enviada a la **Coordinación de Distribución**. \n\n> **Nota:** Esta aprobación no ejecuta las entregas, la salida de inventario ni las rutas. La ejecución real queda pendiente de la revisión y aprobación por parte de la persona a cargo de la coordinación de distribución.",
+     "resultado_verificacion": {
+      "aprobado": true,
+      "violaciones": [],
+      "advertencias": [],
+      "resumen": {
+       "asignaciones": 62,
+       "kg_totales": 3499.1,
+       "kg_por_vehiculo": {
+        "V1": 697.7,
+        "V2": 1312.1,
+        "V3": 1200.0,
+        "V4": 289.3
+       },
+       "instituciones_atendidas": 24
+      }
+     },
+     "resumen_verificador": "Propuesta verificada sin violaciones ni advertencias.\n\n- Kilos totales: 3,499.1 kg\n- Kilos por vehículo:\n  * V1 (Refrigerado): 697.7 kg\n  * V2 (Seco): 1,312.1 kg\n  * V3 (Seco): 1,200.0 kg\n  * V4 (Pickup): 289.3 kg\n- Instituciones atendidas: 24 instituciones\n- Carga urgente (1-5 días): 100% asignada (0.0 kg pendientes)\n\nDecisiones relevantes de criterio:\n1. Ampliación de horizonte de distribución a 7 días para aprovechar sobrantes en V1, V3 y V4 con productos de 6-10 días de vida útil.\n2. Atendidas instituciones prioritarias (I061 e I080) respetando sus límites de consumo e inocuidad (sin refrigeración).\n3. Descartado incremento de L02822 (Queso fresco) a I012 para evitar exceder el límite de consumo de 5 días.\n\nNo hay advertencias registradas. La propuesta está lista para revisión y decisión final por parte de la coordinación de distribución.",
+     "decisiones_asignador": "### Propuesta\n- **Kilos por vehículo:** V1 (Refrigerado): 697.7 kg | V2 (Seco): 1,312.1 kg | V3 (Seco): 1,200.0 kg | V4 (Pickup): 289.3 kg | **Total:** 3,499.1 kg\n- **Instituciones atendidas:** 24 instituciones\n- **Kilos urgentes (1-5 días) sin asignar:** 0.0 kg (100% de la carga urgente colocada con seguridad)\n\n### Decisiones de Criterio\n1. **Ampliación de horizonte a 7 días:** Se ajustó el horizonte para incorporar productos con 6 a 10 días de vida útil y aprovechar la capacidad sobrante de los vehículos V1, V3 y V4.\n2. **Lote L02719 (Mandarina, 168.4 kg) a I061 (Cas Turno Vespertino) en V4:** Se atendió una institución prioritaria con 13 días sin entrega, respetando su consumo diario al no contar con refrigeración.\n3. **Lote L02719 (Mandarina, 9.8 kg remanente) a I080 (Asilo San Dimas) en V4:** Asignación del remanente de mandarina a un asilo prioritario que contaba con espacio de consumo disponible.\n4. **Lote L02656 (Huevo, 47.0 kg) a I080 (Asilo San Dimas) en V4:** Adelanto de huevo (9 días restantes) para consolidar carga en V4 sin exceder la capacidad de consumo de la institución.\n5. **Lote L02831 (Coliflor, 24.4 kg) a I061 (Cas Turno Vespertino) en V4:** Asignación de verdura fresca de vida útil media dentro del límite de inocuidad de consumo diario.\n6. **Lote L02822 (Queso fresco, 48.4 kg) - Descartado incremento a I012:** Se intentó asignar el remanente a I012, pero se retiró tras verificar que superaría su límite de consumo de 5 días.",
+     "propuesta_plan": [
+      {
+       "lote_id": "L02682",
+       "producto": "Leche",
+       "institucion_id": "I064",
+       "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+       "vehiculo_id": "V1",
+       "kg": 52.3,
+       "dias_restantes": 2,
+       "razon": "Leche caduca en 2 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02813",
+       "producto": "Carne de cerdo",
+       "institucion_id": "I064",
+       "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+       "vehiculo_id": "V1",
+       "kg": 81.6,
+       "dias_restantes": 3,
+       "razon": "Carne de cerdo caduca en 3 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02821",
+       "producto": "Carne de cerdo",
+       "institucion_id": "I092",
+       "institucion": "Creando Puentes (San Pedro Tlaquepaque)",
+       "vehiculo_id": "V1",
+       "kg": 60.0,
+       "dias_restantes": 4,
+       "razon": "Carne de cerdo caduca en 4 día(s); Creando Puentes (San Pedro Tlaquepaque) tiene prioridad 68.8 (carencia 8%, 40 personas, 18 días sin entrega)",
+       "orden_parada": 2
+      },
+      {
+       "lote_id": "L02827",
+       "producto": "Plátano",
+       "institucion_id": "I092",
+       "institucion": "Creando Puentes (San Pedro Tlaquepaque)",
+       "vehiculo_id": "V1",
+       "kg": 17.5,
+       "dias_restantes": 4,
+       "razon": "Plátano caduca en 4 día(s); Creando Puentes (San Pedro Tlaquepaque) tiene prioridad 68.8 (carencia 8%, 40 personas, 18 días sin entrega)",
+       "orden_parada": 2
+      },
+      {
+       "lote_id": "L02821",
+       "producto": "Carne de cerdo",
+       "institucion_id": "I137",
+       "institucion": "Comedor Infantil Por Unos Niños Con Valores (Zapopan)",
+       "vehiculo_id": "V1",
+       "kg": 35.8,
+       "dias_restantes": 4,
+       "razon": "Carne de cerdo caduca en 4 día(s); Comedor Infantil Por Unos Niños Con Valores (Zapopan) tiene prioridad 65.9 (carencia 8%, 68 personas, 19 días sin entrega)",
+       "orden_parada": 3
+      },
+      {
+       "lote_id": "L02827",
+       "producto": "Plátano",
+       "institucion_id": "I137",
+       "institucion": "Comedor Infantil Por Unos Niños Con Valores (Zapopan)",
+       "vehiculo_id": "V1",
+       "kg": 14.6,
+       "dias_restantes": 4,
+       "razon": "Plátano caduca en 4 día(s); Comedor Infantil Por Unos Niños Con Valores (Zapopan) tiene prioridad 65.9 (carencia 8%, 68 personas, 19 días sin entrega)",
+       "orden_parada": 3
+      },
+      {
+       "lote_id": "L02830",
+       "producto": "Guayaba",
+       "institucion_id": "I137",
+       "institucion": "Comedor Infantil Por Unos Niños Con Valores (Zapopan)",
+       "vehiculo_id": "V1",
+       "kg": 35.9,
+       "dias_restantes": 4,
+       "razon": "Guayaba caduca en 4 día(s); Comedor Infantil Por Unos Niños Con Valores (Zapopan) tiene prioridad 65.9 (carencia 8%, 68 personas, 19 días sin entrega)",
+       "orden_parada": 3
+      },
+      {
+       "lote_id": "L02689",
+       "producto": "Jamón",
+       "institucion_id": "I137",
+       "institucion": "Comedor Infantil Por Unos Niños Con Valores (Zapopan)",
+       "vehiculo_id": "V1",
+       "kg": 24.5,
+       "dias_restantes": 4,
+       "razon": "Jamón caduca en 4 día(s); Comedor Infantil Por Unos Niños Con Valores (Zapopan) tiene prioridad 65.9 (carencia 8%, 68 personas, 19 días sin entrega)",
+       "orden_parada": 3
+      },
+      {
+       "lote_id": "L02760",
+       "producto": "Queso fresco",
+       "institucion_id": "I137",
+       "institucion": "Comedor Infantil Por Unos Niños Con Valores (Zapopan)",
+       "vehiculo_id": "V1",
+       "kg": 12.6,
+       "dias_restantes": 4,
+       "razon": "Queso fresco caduca en 4 día(s); Comedor Infantil Por Unos Niños Con Valores (Zapopan) tiene prioridad 65.9 (carencia 8%, 68 personas, 19 días sin entrega)",
+       "orden_parada": 3
+      },
+      {
+       "lote_id": "L02819",
+       "producto": "Pepino",
+       "institucion_id": "I137",
+       "institucion": "Comedor Infantil Por Unos Niños Con Valores (Zapopan)",
+       "vehiculo_id": "V1",
+       "kg": 11.6,
+       "dias_restantes": 4,
+       "razon": "Pepino caduca en 4 día(s); Comedor Infantil Por Unos Niños Con Valores (Zapopan) tiene prioridad 65.9 (carencia 8%, 68 personas, 19 días sin entrega)",
+       "orden_parada": 3
+      },
+      {
+       "lote_id": "L02822",
+       "producto": "Queso fresco",
+       "institucion_id": "I019",
+       "institucion": "Casa De Asistencia Para Personas De La Tercera Edad (Guadalajara)",
+       "vehiculo_id": "V1",
+       "kg": 33.0,
+       "dias_restantes": 6,
+       "razon": "Queso fresco caduca en 6 día(s); Casa De Asistencia Para Personas De La Tercera Edad (Guadalajara) tiene prioridad 60.4 (carencia 8%, 22 personas, 14 días sin entrega)",
+       "orden_parada": 4
+      },
+      {
+       "lote_id": "L02822",
+       "producto": "Queso fresco",
+       "institucion_id": "I012",
+       "institucion": "Asilo De Ancianas De La Santisima Trinidad (Guadalajara)",
+       "vehiculo_id": "V1",
+       "kg": 99.5,
+       "dias_restantes": 6,
+       "razon": "Queso fresco caduca en 6 día(s); Asilo De Ancianas De La Santisima Trinidad (Guadalajara) tiene prioridad 60.1 (carencia 8%, 51 personas, 14 días sin entrega)",
+       "orden_parada": 5
+      },
+      {
+       "lote_id": "L02822",
+       "producto": "Queso fresco",
+       "institucion_id": "I123",
+       "institucion": "Casa Hogar Del Ansiano Jesucristo Obrero (Zapopan)",
+       "vehiculo_id": "V1",
+       "kg": 53.5,
+       "dias_restantes": 6,
+       "razon": "Queso fresco caduca en 6 día(s); Casa Hogar Del Ansiano Jesucristo Obrero (Zapopan) tiene prioridad 60.1 (carencia 8%, 32 personas, 14 días sin entrega)",
+       "orden_parada": 6
+      },
+      {
+       "lote_id": "L02822",
+       "producto": "Queso fresco",
+       "institucion_id": "I037",
+       "institucion": "Centro De Atencion Gerontologica (Guadalajara)",
+       "vehiculo_id": "V1",
+       "kg": 87.5,
+       "dias_restantes": 6,
+       "razon": "Queso fresco caduca en 6 día(s); Centro De Atencion Gerontologica (Guadalajara) tiene prioridad 59.2 (carencia 8%, 44 personas, 13 días sin entrega)",
+       "orden_parada": 7
+      },
+      {
+       "lote_id": "L02822",
+       "producto": "Queso fresco",
+       "institucion_id": "I030",
+       "institucion": "Casa Hogar Betesda (Guadalajara)",
+       "vehiculo_id": "V1",
+       "kg": 60.0,
+       "dias_restantes": 6,
+       "razon": "Queso fresco caduca en 6 día(s); Casa Hogar Betesda (Guadalajara) tiene prioridad 58.9 (carencia 8%, 42 personas, 14 días sin entrega)",
+       "orden_parada": 8
+      },
+      {
+       "lote_id": "L02811",
+       "producto": "Mango",
+       "institucion_id": "I030",
+       "institucion": "Casa Hogar Betesda (Guadalajara)",
+       "vehiculo_id": "V1",
+       "kg": 17.8,
+       "dias_restantes": 6,
+       "razon": "Mango caduca en 6 día(s); Casa Hogar Betesda (Guadalajara) tiene prioridad 58.9 (carencia 8%, 42 personas, 14 días sin entrega)",
+       "orden_parada": 8
+      },
+      {
+       "lote_id": "L02807",
+       "producto": "Coliflor",
+       "institucion_id": "I062",
+       "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 118.1,
+       "dias_restantes": 1,
+       "razon": "Coliflor caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02665",
+       "producto": "Mandarina",
+       "institucion_id": "I062",
+       "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 110.6,
+       "dias_restantes": 1,
+       "razon": "Mandarina caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02658",
+       "producto": "Nopal",
+       "institucion_id": "I062",
+       "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 86.0,
+       "dias_restantes": 1,
+       "razon": "Nopal caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L-CASO-SINFECHA",
+       "producto": "Guanábana",
+       "institucion_id": "I062",
+       "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 60.0,
+       "dias_restantes": 1,
+       "razon": "Guanábana caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02828",
+       "producto": "Lechuga",
+       "institucion_id": "I062",
+       "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 55.8,
+       "dias_restantes": 1,
+       "razon": "Lechuga caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02792",
+       "producto": "Ejote",
+       "institucion_id": "I062",
+       "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 35.2,
+       "dias_restantes": 1,
+       "razon": "Ejote caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02782",
+       "producto": "Ejote",
+       "institucion_id": "I062",
+       "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 26.0,
+       "dias_restantes": 1,
+       "razon": "Ejote caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02741",
+       "producto": "Tortilla de maíz",
+       "institucion_id": "I062",
+       "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 15.6,
+       "dias_restantes": 1,
+       "razon": "Tortilla de maíz caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02726",
+       "producto": "Mango",
+       "institucion_id": "I062",
+       "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 13.6,
+       "dias_restantes": 1,
+       "razon": "Mango caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L-CASO-JITOMATE",
+       "producto": "Jitomate",
+       "institucion_id": "I062",
+       "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 120.1,
+       "dias_restantes": 2,
+       "razon": "Jitomate caduca en 2 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L-CASO-JITOMATE",
+       "producto": "Jitomate",
+       "institucion_id": "I096",
+       "institucion": "Asilo Villa San Agustin (Tlajomulco de Zúñiga)",
+       "vehiculo_id": "V2",
+       "kg": 126.0,
+       "dias_restantes": 2,
+       "razon": "Jitomate caduca en 2 día(s); Asilo Villa San Agustin (Tlajomulco de Zúñiga) tiene prioridad 81.6 (carencia 8%, 57 personas, 19 días sin entrega)",
+       "orden_parada": 2
+      },
+      {
+       "lote_id": "L-CASO-JITOMATE",
+       "producto": "Jitomate",
+       "institucion_id": "I015",
+       "institucion": "Asilo San Felipe De Jesus (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 103.0,
+       "dias_restantes": 2,
+       "razon": "Jitomate caduca en 2 día(s); Asilo San Felipe De Jesus (Guadalajara) tiene prioridad 79.9 (carencia 8%, 47 personas, 21 días sin entrega)",
+       "orden_parada": 3
+      },
+      {
+       "lote_id": "L-CASO-JITOMATE",
+       "producto": "Jitomate",
+       "institucion_id": "I035",
+       "institucion": "Casa Para El Adulto Mayor Villas Montessori (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 82.5,
+       "dias_restantes": 2,
+       "razon": "Jitomate caduca en 2 día(s); Casa Para El Adulto Mayor Villas Montessori (Guadalajara) tiene prioridad 79.2 (carencia 8%, 44 personas, 20 días sin entrega)",
+       "orden_parada": 4
+      },
+      {
+       "lote_id": "L-CASO-JITOMATE",
+       "producto": "Jitomate",
+       "institucion_id": "I018",
+       "institucion": "Casa Ameyal (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 30.5,
+       "dias_restantes": 2,
+       "razon": "Jitomate caduca en 2 día(s); Casa Ameyal (Guadalajara) tiene prioridad 78.7 (carencia 8%, 18 personas, 16 días sin entrega)",
+       "orden_parada": 5
+      },
+      {
+       "lote_id": "L-CASO-JITOMATE",
+       "producto": "Jitomate",
+       "institucion_id": "I108",
+       "institucion": "Asilo Ancianos Casa De Descanso Dr Pedro Mercado (Zapopan)",
+       "vehiculo_id": "V2",
+       "kg": 23.5,
+       "dias_restantes": 2,
+       "razon": "Jitomate caduca en 2 día(s); Asilo Ancianos Casa De Descanso Dr Pedro Mercado (Zapopan) tiene prioridad 76.9 (carencia 8%, 13 personas, 16 días sin entrega)",
+       "orden_parada": 6
+      },
+      {
+       "lote_id": "L-CASO-JITOMATE",
+       "producto": "Jitomate",
+       "institucion_id": "I009",
+       "institucion": "Asilo Ancianitos De Don Bosco (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 16.0,
+       "dias_restantes": 2,
+       "razon": "Jitomate caduca en 2 día(s); Asilo Ancianitos De Don Bosco (Guadalajara) tiene prioridad 76.8 (carencia 8%, 10 personas, 17 días sin entrega)",
+       "orden_parada": 7
+      },
+      {
+       "lote_id": "L-CASO-JITOMATE",
+       "producto": "Jitomate",
+       "institucion_id": "I010",
+       "institucion": "Asilo Casa Carmen (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 20.5,
+       "dias_restantes": 2,
+       "razon": "Jitomate caduca en 2 día(s); Asilo Casa Carmen (Guadalajara) tiene prioridad 76.8 (carencia 8%, 10 personas, 17 días sin entrega)",
+       "orden_parada": 8
+      },
+      {
+       "lote_id": "L-CASO-JITOMATE",
+       "producto": "Jitomate",
+       "institucion_id": "I027",
+       "institucion": "Casa De Descanso Luz De Amor (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 37.0,
+       "dias_restantes": 2,
+       "razon": "Jitomate caduca en 2 día(s); Casa De Descanso Luz De Amor (Guadalajara) tiene prioridad 76.8 (carencia 8%, 21 personas, 19 días sin entrega)",
+       "orden_parada": 9
+      },
+      {
+       "lote_id": "L-CASO-JITOMATE",
+       "producto": "Jitomate",
+       "institucion_id": "I076",
+       "institucion": "Voluntariado Estamos Con Tigo (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 157.6,
+       "dias_restantes": 2,
+       "razon": "Jitomate caduca en 2 día(s); Voluntariado Estamos Con Tigo (Guadalajara) tiene prioridad 74.4 (carencia 8%, 197 personas, 20 días sin entrega); sin refrigerador, cantidad ajustada a su consumo",
+       "orden_parada": 10
+      },
+      {
+       "lote_id": "L02829",
+       "producto": "Bolillo",
+       "institucion_id": "I076",
+       "institucion": "Voluntariado Estamos Con Tigo (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 37.8,
+       "dias_restantes": 2,
+       "razon": "Bolillo caduca en 2 día(s); Voluntariado Estamos Con Tigo (Guadalajara) tiene prioridad 74.4 (carencia 8%, 197 personas, 20 días sin entrega); sin refrigerador, cantidad ajustada a su consumo",
+       "orden_parada": 10
+      },
+      {
+       "lote_id": "L02817",
+       "producto": "Pan dulce",
+       "institucion_id": "I076",
+       "institucion": "Voluntariado Estamos Con Tigo (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 36.7,
+       "dias_restantes": 2,
+       "razon": "Pan dulce caduca en 2 día(s); Voluntariado Estamos Con Tigo (Guadalajara) tiene prioridad 74.4 (carencia 8%, 197 personas, 20 días sin entrega); sin refrigerador, cantidad ajustada a su consumo",
+       "orden_parada": 10
+      },
+      {
+       "lote_id": "L-CASO-JITOMATE",
+       "producto": "Jitomate",
+       "institucion_id": "I064",
+       "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 83.3,
+       "dias_restantes": 2,
+       "razon": "Jitomate caduca en 2 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02824",
+       "producto": "Lechuga",
+       "institucion_id": "I064",
+       "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 38.9,
+       "dias_restantes": 2,
+       "razon": "Lechuga caduca en 2 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02804",
+       "producto": "Coliflor",
+       "institucion_id": "I064",
+       "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 22.7,
+       "dias_restantes": 2,
+       "razon": "Coliflor caduca en 2 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02787",
+       "producto": "Brócoli",
+       "institucion_id": "I064",
+       "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 13.9,
+       "dias_restantes": 2,
+       "razon": "Brócoli caduca en 2 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02679",
+       "producto": "Mango",
+       "institucion_id": "I064",
+       "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 8.0,
+       "dias_restantes": 2,
+       "razon": "Mango caduca en 2 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02727",
+       "producto": "Papaya",
+       "institucion_id": "I064",
+       "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 68.9,
+       "dias_restantes": 3,
+       "razon": "Papaya caduca en 3 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02735",
+       "producto": "Melón",
+       "institucion_id": "I064",
+       "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 14.9,
+       "dias_restantes": 3,
+       "razon": "Melón caduca en 3 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02735",
+       "producto": "Melón",
+       "institucion_id": "I056",
+       "institucion": "Caritas Parroquia San Pablo (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 32.9,
+       "dias_restantes": 3,
+       "razon": "Melón caduca en 3 día(s); Caritas Parroquia San Pablo (Guadalajara) tiene prioridad 71.9 (carencia 8%, 147 personas, 21 días sin entrega)",
+       "orden_parada": 2
+      },
+      {
+       "lote_id": "L02746",
+       "producto": "Sandía",
+       "institucion_id": "I056",
+       "institucion": "Caritas Parroquia San Pablo (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 5.6,
+       "dias_restantes": 3,
+       "razon": "Sandía caduca en 3 día(s); Caritas Parroquia San Pablo (Guadalajara) tiene prioridad 71.9 (carencia 8%, 147 personas, 21 días sin entrega)",
+       "orden_parada": 2
+      },
+      {
+       "lote_id": "L02786",
+       "producto": "Melón",
+       "institucion_id": "I056",
+       "institucion": "Caritas Parroquia San Pablo (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 120.9,
+       "dias_restantes": 4,
+       "razon": "Melón caduca en 4 día(s); Caritas Parroquia San Pablo (Guadalajara) tiene prioridad 71.9 (carencia 8%, 147 personas, 21 días sin entrega)",
+       "orden_parada": 2
+      },
+      {
+       "lote_id": "L02806",
+       "producto": "Chile serrano",
+       "institucion_id": "I056",
+       "institucion": "Caritas Parroquia San Pablo (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 97.8,
+       "dias_restantes": 4,
+       "razon": "Chile serrano caduca en 4 día(s); Caritas Parroquia San Pablo (Guadalajara) tiene prioridad 71.9 (carencia 8%, 147 personas, 21 días sin entrega)",
+       "orden_parada": 2
+      },
+      {
+       "lote_id": "L02827",
+       "producto": "Plátano",
+       "institucion_id": "I060",
+       "institucion": "Cas (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 45.8,
+       "dias_restantes": 4,
+       "razon": "Plátano caduca en 4 día(s); Cas (Guadalajara) tiene prioridad 67.2 (carencia 8%, 58 personas, 21 días sin entrega); sin refrigerador, cantidad ajustada a su consumo",
+       "orden_parada": 3
+      },
+      {
+       "lote_id": "L02789",
+       "producto": "Plátano",
+       "institucion_id": "I032",
+       "institucion": "Casa Hogar Para Personas En Situacion De Calle (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 32.1,
+       "dias_restantes": 5,
+       "razon": "Plátano caduca en 5 día(s); Casa Hogar Para Personas En Situacion De Calle (Guadalajara) tiene prioridad 68.9 (carencia 8%, 223 personas, 14 días sin entrega)",
+       "orden_parada": 4
+      },
+      {
+       "lote_id": "L02803",
+       "producto": "Nopal",
+       "institucion_id": "I032",
+       "institucion": "Casa Hogar Para Personas En Situacion De Calle (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 28.6,
+       "dias_restantes": 5,
+       "razon": "Nopal caduca en 5 día(s); Casa Hogar Para Personas En Situacion De Calle (Guadalajara) tiene prioridad 68.9 (carencia 8%, 223 personas, 14 días sin entrega)",
+       "orden_parada": 4
+      },
+      {
+       "lote_id": "L02833",
+       "producto": "Tortilla de maíz",
+       "institucion_id": "I032",
+       "institucion": "Casa Hogar Para Personas En Situacion De Calle (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 402.3,
+       "dias_restantes": 6,
+       "razon": "Tortilla de maíz caduca en 6 día(s); Casa Hogar Para Personas En Situacion De Calle (Guadalajara) tiene prioridad 68.9 (carencia 8%, 223 personas, 14 días sin entrega)",
+       "orden_parada": 4
+      },
+      {
+       "lote_id": "L02833",
+       "producto": "Tortilla de maíz",
+       "institucion_id": "I-CASO-COMEDOR",
+       "institucion": "Comedor infantil del caso (El Salto)",
+       "vehiculo_id": "V3",
+       "kg": 16.5,
+       "dias_restantes": 6,
+       "razon": "Tortilla de maíz caduca en 6 día(s); Comedor infantil del caso (El Salto) tiene prioridad 63.2 (carencia 8%, 260 personas, 10 días sin entrega); sin refrigerador, cantidad ajustada a su consumo",
+       "orden_parada": 5
+      },
+      {
+       "lote_id": "L02820",
+       "producto": "Sandía",
+       "institucion_id": "I-CASO-COMEDOR",
+       "institucion": "Comedor infantil del caso (El Salto)",
+       "vehiculo_id": "V3",
+       "kg": 149.9,
+       "dias_restantes": 6,
+       "razon": "Sandía caduca en 6 día(s); Comedor infantil del caso (El Salto) tiene prioridad 63.2 (carencia 8%, 260 personas, 10 días sin entrega); sin refrigerador, cantidad ajustada a su consumo",
+       "orden_parada": 5
+      },
+      {
+       "lote_id": "L02811",
+       "producto": "Mango",
+       "institucion_id": "I-CASO-COMEDOR",
+       "institucion": "Comedor infantil del caso (El Salto)",
+       "vehiculo_id": "V3",
+       "kg": 17.0,
+       "dias_restantes": 6,
+       "razon": "Mango caduca en 6 día(s); Comedor infantil del caso (El Salto) tiene prioridad 63.2 (carencia 8%, 260 personas, 10 días sin entrega); sin refrigerador, cantidad ajustada a su consumo",
+       "orden_parada": 5
+      },
+      {
+       "lote_id": "L02823",
+       "producto": "Mandarina",
+       "institucion_id": "I-CASO-COMEDOR",
+       "institucion": "Comedor infantil del caso (El Salto)",
+       "vehiculo_id": "V4",
+       "kg": 6.6,
+       "dias_restantes": 6,
+       "razon": "Mandarina caduca en 6 día(s); Comedor infantil del caso (El Salto) tiene prioridad 63.2 (carencia 8%, 260 personas, 10 días sin entrega); sin refrigerador, cantidad ajustada a su consumo",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02823",
+       "producto": "Mandarina",
+       "institucion_id": "I080",
+       "institucion": "Asilo Casa Para Ancianos San Dimas (San Pedro Tlaquepaque)",
+       "vehiculo_id": "V4",
+       "kg": 27.2,
+       "dias_restantes": 6,
+       "razon": "Mandarina caduca en 6 día(s); Asilo Casa Para Ancianos San Dimas (San Pedro Tlaquepaque) tiene prioridad 58.6 (carencia 8%, 57 personas, 13 días sin entrega)",
+       "orden_parada": 2
+      },
+      {
+       "lote_id": "L02832",
+       "producto": "Pera",
+       "institucion_id": "I080",
+       "institucion": "Asilo Casa Para Ancianos San Dimas (San Pedro Tlaquepaque)",
+       "vehiculo_id": "V4",
+       "kg": 5.9,
+       "dias_restantes": 6,
+       "razon": "Pera caduca en 6 día(s); Asilo Casa Para Ancianos San Dimas (San Pedro Tlaquepaque) tiene prioridad 58.6 (carencia 8%, 57 personas, 13 días sin entrega)",
+       "orden_parada": 2
+      },
+      {
+       "lote_id": "L02719",
+       "producto": "Mandarina",
+       "institucion_id": "I061",
+       "institucion": "Cas Turno Vespertino (Guadalajara)",
+       "vehiculo_id": "V4",
+       "kg": 168.4,
+       "dias_restantes": 10,
+       "orden_parada": 3,
+       "razon": "Adelantar mandarina de vida útil media para la institución prioritaria I061 (13 días sin entrega) utilizando la camioneta V4."
+      },
+      {
+       "lote_id": "L02719",
+       "producto": "Mandarina",
+       "institucion_id": "I080",
+       "institucion": "Asilo Casa Para Ancianos San Dimas (San Pedro Tlaquepaque)",
+       "vehiculo_id": "V4",
+       "kg": 9.8,
+       "dias_restantes": 10,
+       "orden_parada": 2,
+       "razon": "Asignar el remanente de mandarina (L02719) a Asilo San Dimas (I080) en la camioneta V4."
+      },
+      {
+       "lote_id": "L02656",
+       "producto": "Huevo",
+       "institucion_id": "I080",
+       "institucion": "Asilo Casa Para Ancianos San Dimas (San Pedro Tlaquepaque)",
+       "vehiculo_id": "V4",
+       "kg": 47,
+       "dias_restantes": 9,
+       "orden_parada": 2,
+       "razon": "Adelantar lote de huevo (L02656, 47 kg, caduca en 9 días) a Asilo San Dimas (I080) aprovechando capacidad del vehículo V4."
+      },
+      {
+       "lote_id": "L02831",
+       "producto": "Coliflor",
+       "institucion_id": "I061",
+       "institucion": "Cas Turno Vespertino (Guadalajara)",
+       "vehiculo_id": "V4",
+       "kg": 24.4,
+       "dias_restantes": 9,
+       "orden_parada": 3,
+       "razon": "Adelantar coliflor (L02831, 24.4 kg, caduca en 9 días) a Cas Turno Vespertino (I061) en la camioneta V4."
+      }
+     ],
+     "plan_verificado": true,
+     "bitacora": [
+      {
+       "agente": "agente_necesidades",
+       "herramienta": "resumen_instituciones_prioritarias",
+       "args": {
+        "max_instituciones": 15
+       }
+      },
+      {
+       "agente": "agente_inventario",
+       "herramienta": "resumen_lotes_urgentes",
+       "args": {}
+      },
+      {
+       "agente": "agente_inventario",
+       "herramienta": "consultar_estado_en_almacen",
+       "args": {
+        "lote_id": "L-CASO-SINFECHA"
+       }
+      },
+      {
+       "agente": "agente_inventario",
+       "herramienta": "consultar_estado_en_almacen",
+       "args": {
+        "lote_id": "L02679"
+       }
+      },
+      {
+       "agente": "agente_inventario",
+       "herramienta": "consultar_vida_util_tipica",
+       "args": {
+        "producto": "Guanábana"
+       }
+      },
+      {
+       "agente": "agente_inventario",
+       "herramienta": "marcar_lote",
+       "args": {
+        "nota": "URGENTE: producto sin fecha ni vida útil en catálogo",
+        "lote_id": "L-CASO-SINFECHA",
+        "estado": "desconocido"
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "consultar_flota",
+       "args": {}
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "generar_borrador_plan",
+       "args": {
+        "horizonte_dias": 5
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "analizar_propuesta",
+       "args": {}
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "generar_borrador_plan",
+       "args": {
+        "horizonte_dias": 7
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "analizar_propuesta",
+       "args": {}
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "agregar_asignacion",
+       "args": {
+        "kg": 48.4,
+        "vehiculo_id": "V1",
+        "lote_id": "L02822",
+        "institucion_id": "I012",
+        "razon": "Adelantar queso fresco (caduca en 6 días) aprovechando espacio refrigerado di..."
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "quitar_asignacion",
+       "args": {
+        "motivo": "Supera la capacidad de consumo de 5 días de la institución I012.",
+        "indice": 58
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "agregar_asignacion",
+       "args": {
+        "razon": "Adelantar mandarina de vida útil media para la institución prioritaria I061 (...",
+        "lote_id": "L02719",
+        "vehiculo_id": "V4",
+        "institucion_id": "I061",
+        "kg": 168.4
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "agregar_asignacion",
+       "args": {
+        "vehiculo_id": "V4",
+        "razon": "Asignar el remanente de mandarina (L02719) a Asilo San Dimas (I080) en la cam...",
+        "lote_id": "L02719",
+        "institucion_id": "I080",
+        "kg": 9.8
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "agregar_asignacion",
+       "args": {
+        "lote_id": "L02656",
+        "institucion_id": "I080",
+        "kg": 47,
+        "vehiculo_id": "V4",
+        "razon": "Adelantar lote de huevo (L02656, 47 kg, caduca en 9 días) a Asilo San Dimas (..."
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "agregar_asignacion",
+       "args": {
+        "vehiculo_id": "V4",
+        "kg": 24.4,
+        "institucion_id": "I-CASO-COMEDOR",
+        "lote_id": "L02831",
+        "razon": "Adelantar coliflor (L02831, 24.4 kg, caduca en 9 días) al Comedor infantil de..."
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "quitar_asignacion",
+       "args": {
+        "motivo": "Supera el límite de consumo de frescos de 2 días para una institución sin ref...",
+        "indice": 61
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "agregar_asignacion",
+       "args": {
+        "institucion_id": "I061",
+        "lote_id": "L02831",
+        "vehiculo_id": "V4",
+        "kg": 24.4,
+        "razon": "Adelantar coliflor (L02831, 24.4 kg, caduca en 9 días) a Cas Turno Vespertino..."
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "analizar_propuesta",
+       "args": {}
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "ver_propuesta_actual",
+       "args": {}
+      },
+      {
+       "agente": "agente_verificador",
+       "herramienta": "verificar_propuesta",
+       "args": {}
+      },
+      {
+       "agente": "agente_verificador",
+       "herramienta": "aprobar_para_coordinacion",
+       "args": {
+        "resumen_para_coordinacion": "Propuesta verificada sin violaciones ni advertencias.\n\n- Kilos totales: 3,499..."
+       }
+      },
+      {
+       "agente": "coordinador",
+       "herramienta": "planeacion_diaria",
+       "args": {
+        "request": "Generar el plan de distribución de hoy"
+       }
+      }
+     ],
+     "resumen_necesidades": "**Resumen de Prioridades de Necesidad (Sujeto a aprobación de Coordinación):**\n\n**Top Instituciones Prioritarias y con >14 días sin entrega (Equidad Vencida):**\n1. **I062** - Comedor Eduardo Montaño | 319 pers | Refri: Sí (250 kg) | Consumo: 128.2 kg/día | 17 días s/entrega\n2. **I096** - Asilo Villa San Agustin | 57 pers | Refri: Sí (60 kg) | Consumo: 25.2 kg/día | 19 días s/entrega\n3. **I015** - Asilo San Felipe De Jesus | 47 pers | Refri: Sí (400 kg) | Consumo: 20.6 kg/día | 21 días s/entrega\n4. **I035** - Casa Adulto Mayor Villas Montessori | 44 pers | Refri: Sí (400 kg) | Consumo: 16.5 kg/día | 20 días s/entrega\n5. **I018** - Casa Ameyal | 18 pers | Refri: Sí (150 kg) | Consumo: 6.1 kg/día | 16 días s/entrega\n6. **I108** - Asilo Dr. Pedro Mercado | 13 pers | Refri: Sí (100 kg) | Consumo: 4.7 kg/día | 16 días s/entrega\n7. **I009** - Ancianitos De Don Bosco | 10 pers | Refri: Sí (400 kg) | Consumo: 3.2 kg/día | 17 días s/entrega\n8. **I010** - Asilo Casa Carmen | 10 pers | Refri: Sí (250 kg) | Consumo: 4.1 kg/día | 17 días s/entrega\n9. **I027** - Luz De Amor | 21 pers | Refri: Sí (100 kg) | Consumo: 7.4 kg/día | 19 días s/entrega\n10. **I076** - Voluntariado Estamos Con Tigo | 197 pers | Refri: No (0 kg) | Consumo: 78.8 kg/día | 20 días s/entrega\n11. **I064** - Comedor Juan Pablo II | 193 pers | Refri: Sí (250 kg) | Consumo: 76.9 kg/día | 16 días s/entrega\n12. **I056** - Cáritas Parroquia San Pablo | 147 pers | Refri: Sí (400 kg) | Consumo: 51.7 kg/día | 21 días s/entrega\n*Otras instituciones que superan los 14 días sin entrega:* **I092** (18 d, 40 pers), **I060** (21 d, 58 pers), **I137** (19 d, 68 pers) y **I032** (14 d, 223 pers).\n\n**Rechazos Recientes Pendientes de Resolver:**\n- **Sin personal para recibir:** I100\n- **Sin espacio de refrigeración:** I002, I058, I119\n- **Producto recibido en mal estado:** I014, I051, I082, I110, I114\n\n*Nota: Este análisis determina la prioridad por necesidad social y equidad. No ejecuto ni programo salidas de inventario o rutas de envío; la asignación final debe ser aprobada por la Coordinación de Distribución.*",
+     "resumen_inventario": "### Plan de Distribución - Inventario\n\n**Kilos por urgencia:** Caducado/No apto: 527.1 kg (6 lotes) | Crítica: 1,535.1 kg (18 lotes) | Alta: 741.6 kg (14 lotes) | Media: 1,698.6 kg (17 lotes) | Baja: 3,200.4 kg (53 lotes)\n\n**Top 15 Lotes Más Urgentes (id | producto | kg | días restantes | conservación):**\n1. L02807 | Coliflor | 118.1 kg | 1 d | Ambiente\n2. L02665 | Mandarina | 110.6 kg | 1 d | Ambiente\n3. L02658 | Nopal | 86.0 kg | 1 d | Refrigerado\n4. L-CASO-SINFECHA | Guanábana | 60.0 kg | 1 d | Ambiente (Sin fecha en catálogo, marcado urgente)\n5. L02828 | Lechuga | 55.8 kg | 1 d | Ambiente\n6. L02792 | Ejote | 35.2 kg | 1 d | Ambiente\n7. L02782 | Ejote | 26.0 kg | 1 d | Ambiente\n8. L02741 | Tortilla de maíz | 15.6 kg | 1 d | Refrigerado\n9. L02726 | Mango | 13.6 kg | 1 d | Ambiente\n10. L02795 | Comida preparada | 3.9 kg | 1 d | Refrigerado\n11. L-CASO-JITOMATE | Jitomate | 800.0 kg | 2 d | Ambiente\n12. L02682 | Leche | 52.3 kg | 2 d | Refrigerado\n13. L02824 | Lechuga | 38.9 kg | 2 d | Refrigerado\n14. L02829 | Bolillo | 37.8 kg | 2 d | Ambiente\n15. L02817 | Pan dulce | 36.7 kg | 2 d | Ambiente\n\n**NO DISTRIBUIR (Caducados / No aptos - 527.1 kg total):**\nL02699 (Bolillo, 29.5 kg), L02652 (Papaya, 61.0 kg), L02687 (Pan dulce, 5.1 kg), L-CASO-CADUCADO (Leche, 120.0 kg), L02684 (Cebolla, 215.1 kg - estado malo), L02744 (Calabacita, 96.4 kg).\n\n**Alertas de Inventario:**\n- **Volumen masivo:** L-CASO-JITOMATE (800 kg) vence en 2 días, requiere prioridad de colocación.\n- **Cadena de frío:** Lotes de vida útil corta almacenados a temperatura ambiente (L02807, L02665, L02828).\n\n*Nota: La ejecución de entregas, salidas de inventario y rutas no se realizará hasta contar con la aprobación explícita de la coordinación de distribución.*"
+    },
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "33e2607f-48af-4092-917a-87d417b0b5f6",
+   "timestamp": 1796431769.1323752
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "functionCall": {
+       "id": "call_6941175314077240930",
+       "args": {},
+       "name": "ver_plan_actual"
+      },
+      "thoughtSignature": "EpUECpIEAVjVB3vjhe4Mqj-WUYw_EFr5EQuGQ6GMpjYCXXDbv_4vrLWj8fSKTmIsCsX-SaSOzicwulCuTfbSAKjXl2c42hnaZMtQnvE09drtnZw5RZBr8DP9nGDaLPeW7u3uM5qN0wMEcTa2gYeiOxDW3l-2KyG9LMyULEB6zYgFfqk7y2JaY5MDmD9TWuVV1ycMLhubi8F4h7aIRtScrRDm-P9rT5FXUn2XMtfHXJla0jeD6KtQSgHQiWr9qcVbXvn1meSNX7Z7JNL9_3-Lye1AlQXsJaIYLZjNrzRLqikUkoQ12MeS146b5ZwWPjNEc6RAENyQOUkE3ZBnIC5F9BEnmCaCohqSjMVdzniNzTyjyGDF5_SB_3WcW87BOKL7GqFWKtcmEmG8bSX01fwyuu-NJuzvgkRLkBVLUHxVkn5Nc0Rw6o7rsadzlQAvam3pnrq_Ns9pRaLMQzpK-SjvU2-LMj0fIQfp3T_REClmFWeApaeXy4EzLNZ3K2eFGVnsNu5ap7p4b0Qo-K16Hg4YBB-pPTH0ouPOQ8_Pq7JNQtKiq-X-3EtyLNizHJ1snB6q61sW-1-zRhC8kR5WaSQMYFOilIWaunpQnRTMb5szS5ZAdWB5V-LfTO7894wzYL4sSv7pmPdh7etuVpLph5pJvjSgiBm4183snPcjIyndcz4DpZY6NvCzjlqOpo8dnJcP0XtXGIz2JyQ="
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "candidatesTokenCount": 12,
+    "promptTokenCount": 1914,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1914
+     }
+    ],
+    "thoughtsTokenCount": 94,
+    "totalTokenCount": 2020
+   },
+   "invocationId": "e-49e3e3ae-fc08-4032-b0b4-09fcec87aceb",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "longRunningToolIds": [],
+   "id": "ab919c5d-cf02-443d-a7ce-3b2ee9b31dd8",
+   "timestamp": 1796431769.1682744
+  },
+  {
+   "content": {
+    "parts": [
+     {
+      "functionResponse": {
+       "id": "call_6941175314077240930",
+       "name": "ver_plan_actual",
+       "response": {
+        "asignaciones": [
+         {
+          "indice": 0,
+          "vehiculo": "V1",
+          "parada": 1,
+          "lote": "L02682",
+          "producto": "Leche",
+          "kg": 52.3,
+          "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+          "razon": "Leche caduca en 2 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)"
+         },
+         {
+          "indice": 1,
+          "vehiculo": "V1",
+          "parada": 1,
+          "lote": "L02813",
+          "producto": "Carne de cerdo",
+          "kg": 81.6,
+          "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+          "razon": "Carne de cerdo caduca en 3 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)"
+         },
+         {
+          "indice": 2,
+          "vehiculo": "V1",
+          "parada": 2,
+          "lote": "L02821",
+          "producto": "Carne de cerdo",
+          "kg": 60.0,
+          "institucion": "Creando Puentes (San Pedro Tlaquepaque)",
+          "razon": "Carne de cerdo caduca en 4 día(s); Creando Puentes (San Pedro Tlaquepaque) tiene prioridad 68.8 (carencia 8%, 40 personas, 18 días sin entrega)"
+         },
+         {
+          "indice": 3,
+          "vehiculo": "V1",
+          "parada": 2,
+          "lote": "L02827",
+          "producto": "Plátano",
+          "kg": 17.5,
+          "institucion": "Creando Puentes (San Pedro Tlaquepaque)",
+          "razon": "Plátano caduca en 4 día(s); Creando Puentes (San Pedro Tlaquepaque) tiene prioridad 68.8 (carencia 8%, 40 personas, 18 días sin entrega)"
+         },
+         {
+          "indice": 4,
+          "vehiculo": "V1",
+          "parada": 3,
+          "lote": "L02821",
+          "producto": "Carne de cerdo",
+          "kg": 35.8,
+          "institucion": "Comedor Infantil Por Unos Niños Con Valores (Zapopan)",
+          "razon": "Carne de cerdo caduca en 4 día(s); Comedor Infantil Por Unos Niños Con Valores (Zapopan) tiene prioridad 65.9 (carencia 8%, 68 personas, 19 días sin entrega)"
+         },
+         {
+          "indice": 5,
+          "vehiculo": "V1",
+          "parada": 3,
+          "lote": "L02827",
+          "producto": "Plátano",
+          "kg": 14.6,
+          "institucion": "Comedor Infantil Por Unos Niños Con Valores (Zapopan)",
+          "razon": "Plátano caduca en 4 día(s); Comedor Infantil Por Unos Niños Con Valores (Zapopan) tiene prioridad 65.9 (carencia 8%, 68 personas, 19 días sin entrega)"
+         },
+         {
+          "indice": 6,
+          "vehiculo": "V1",
+          "parada": 3,
+          "lote": "L02830",
+          "producto": "Guayaba",
+          "kg": 35.9,
+          "institucion": "Comedor Infantil Por Unos Niños Con Valores (Zapopan)",
+          "razon": "Guayaba caduca en 4 día(s); Comedor Infantil Por Unos Niños Con Valores (Zapopan) tiene prioridad 65.9 (carencia 8%, 68 personas, 19 días sin entrega)"
+         },
+         {
+          "indice": 7,
+          "vehiculo": "V1",
+          "parada": 3,
+          "lote": "L02689",
+          "producto": "Jamón",
+          "kg": 24.5,
+          "institucion": "Comedor Infantil Por Unos Niños Con Valores (Zapopan)",
+          "razon": "Jamón caduca en 4 día(s); Comedor Infantil Por Unos Niños Con Valores (Zapopan) tiene prioridad 65.9 (carencia 8%, 68 personas, 19 días sin entrega)"
+         },
+         {
+          "indice": 8,
+          "vehiculo": "V1",
+          "parada": 3,
+          "lote": "L02760",
+          "producto": "Queso fresco",
+          "kg": 12.6,
+          "institucion": "Comedor Infantil Por Unos Niños Con Valores (Zapopan)",
+          "razon": "Queso fresco caduca en 4 día(s); Comedor Infantil Por Unos Niños Con Valores (Zapopan) tiene prioridad 65.9 (carencia 8%, 68 personas, 19 días sin entrega)"
+         },
+         {
+          "indice": 9,
+          "vehiculo": "V1",
+          "parada": 3,
+          "lote": "L02819",
+          "producto": "Pepino",
+          "kg": 11.6,
+          "institucion": "Comedor Infantil Por Unos Niños Con Valores (Zapopan)",
+          "razon": "Pepino caduca en 4 día(s); Comedor Infantil Por Unos Niños Con Valores (Zapopan) tiene prioridad 65.9 (carencia 8%, 68 personas, 19 días sin entrega)"
+         },
+         {
+          "indice": 10,
+          "vehiculo": "V1",
+          "parada": 4,
+          "lote": "L02822",
+          "producto": "Queso fresco",
+          "kg": 33.0,
+          "institucion": "Casa De Asistencia Para Personas De La Tercera Edad (Guadalajara)",
+          "razon": "Queso fresco caduca en 6 día(s); Casa De Asistencia Para Personas De La Tercera Edad (Guadalajara) tiene prioridad 60.4 (carencia 8%, 22 personas, 14 días sin entrega)"
+         },
+         {
+          "indice": 11,
+          "vehiculo": "V1",
+          "parada": 5,
+          "lote": "L02822",
+          "producto": "Queso fresco",
+          "kg": 99.5,
+          "institucion": "Asilo De Ancianas De La Santisima Trinidad (Guadalajara)",
+          "razon": "Queso fresco caduca en 6 día(s); Asilo De Ancianas De La Santisima Trinidad (Guadalajara) tiene prioridad 60.1 (carencia 8%, 51 personas, 14 días sin entrega)"
+         },
+         {
+          "indice": 12,
+          "vehiculo": "V1",
+          "parada": 6,
+          "lote": "L02822",
+          "producto": "Queso fresco",
+          "kg": 53.5,
+          "institucion": "Casa Hogar Del Ansiano Jesucristo Obrero (Zapopan)",
+          "razon": "Queso fresco caduca en 6 día(s); Casa Hogar Del Ansiano Jesucristo Obrero (Zapopan) tiene prioridad 60.1 (carencia 8%, 32 personas, 14 días sin entrega)"
+         },
+         {
+          "indice": 13,
+          "vehiculo": "V1",
+          "parada": 7,
+          "lote": "L02822",
+          "producto": "Queso fresco",
+          "kg": 87.5,
+          "institucion": "Centro De Atencion Gerontologica (Guadalajara)",
+          "razon": "Queso fresco caduca en 6 día(s); Centro De Atencion Gerontologica (Guadalajara) tiene prioridad 59.2 (carencia 8%, 44 personas, 13 días sin entrega)"
+         },
+         {
+          "indice": 14,
+          "vehiculo": "V1",
+          "parada": 8,
+          "lote": "L02822",
+          "producto": "Queso fresco",
+          "kg": 60.0,
+          "institucion": "Casa Hogar Betesda (Guadalajara)",
+          "razon": "Queso fresco caduca en 6 día(s); Casa Hogar Betesda (Guadalajara) tiene prioridad 58.9 (carencia 8%, 42 personas, 14 días sin entrega)"
+         },
+         {
+          "indice": 15,
+          "vehiculo": "V1",
+          "parada": 8,
+          "lote": "L02811",
+          "producto": "Mango",
+          "kg": 17.8,
+          "institucion": "Casa Hogar Betesda (Guadalajara)",
+          "razon": "Mango caduca en 6 día(s); Casa Hogar Betesda (Guadalajara) tiene prioridad 58.9 (carencia 8%, 42 personas, 14 días sin entrega)"
+         },
+         {
+          "indice": 16,
+          "vehiculo": "V2",
+          "parada": 1,
+          "lote": "L02807",
+          "producto": "Coliflor",
+          "kg": 118.1,
+          "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+          "razon": "Coliflor caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)"
+         },
+         {
+          "indice": 17,
+          "vehiculo": "V2",
+          "parada": 1,
+          "lote": "L02665",
+          "producto": "Mandarina",
+          "kg": 110.6,
+          "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+          "razon": "Mandarina caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)"
+         },
+         {
+          "indice": 18,
+          "vehiculo": "V2",
+          "parada": 1,
+          "lote": "L02658",
+          "producto": "Nopal",
+          "kg": 86.0,
+          "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+          "razon": "Nopal caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)"
+         },
+         {
+          "indice": 19,
+          "vehiculo": "V2",
+          "parada": 1,
+          "lote": "L-CASO-SINFECHA",
+          "producto": "Guanábana",
+          "kg": 60.0,
+          "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+          "razon": "Guanábana caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)"
+         },
+         {
+          "indice": 20,
+          "vehiculo": "V2",
+          "parada": 1,
+          "lote": "L02828",
+          "producto": "Lechuga",
+          "kg": 55.8,
+          "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+          "razon": "Lechuga caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)"
+         },
+         {
+          "indice": 21,
+          "vehiculo": "V2",
+          "parada": 1,
+          "lote": "L02792",
+          "producto": "Ejote",
+          "kg": 35.2,
+          "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+          "razon": "Ejote caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)"
+         },
+         {
+          "indice": 22,
+          "vehiculo": "V2",
+          "parada": 1,
+          "lote": "L02782",
+          "producto": "Ejote",
+          "kg": 26.0,
+          "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+          "razon": "Ejote caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)"
+         },
+         {
+          "indice": 23,
+          "vehiculo": "V2",
+          "parada": 1,
+          "lote": "L02741",
+          "producto": "Tortilla de maíz",
+          "kg": 15.6,
+          "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+          "razon": "Tortilla de maíz caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)"
+         },
+         {
+          "indice": 24,
+          "vehiculo": "V2",
+          "parada": 1,
+          "lote": "L02726",
+          "producto": "Mango",
+          "kg": 13.6,
+          "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+          "razon": "Mango caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)"
+         },
+         {
+          "indice": 25,
+          "vehiculo": "V2",
+          "parada": 1,
+          "lote": "L-CASO-JITOMATE",
+          "producto": "Jitomate",
+          "kg": 120.1,
+          "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+          "razon": "Jitomate caduca en 2 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)"
+         },
+         {
+          "indice": 26,
+          "vehiculo": "V2",
+          "parada": 2,
+          "lote": "L-CASO-JITOMATE",
+          "producto": "Jitomate",
+          "kg": 126.0,
+          "institucion": "Asilo Villa San Agustin (Tlajomulco de Zúñiga)",
+          "razon": "Jitomate caduca en 2 día(s); Asilo Villa San Agustin (Tlajomulco de Zúñiga) tiene prioridad 81.6 (carencia 8%, 57 personas, 19 días sin entrega)"
+         },
+         {
+          "indice": 27,
+          "vehiculo": "V2",
+          "parada": 3,
+          "lote": "L-CASO-JITOMATE",
+          "producto": "Jitomate",
+          "kg": 103.0,
+          "institucion": "Asilo San Felipe De Jesus (Guadalajara)",
+          "razon": "Jitomate caduca en 2 día(s); Asilo San Felipe De Jesus (Guadalajara) tiene prioridad 79.9 (carencia 8%, 47 personas, 21 días sin entrega)"
+         },
+         {
+          "indice": 28,
+          "vehiculo": "V2",
+          "parada": 4,
+          "lote": "L-CASO-JITOMATE",
+          "producto": "Jitomate",
+          "kg": 82.5,
+          "institucion": "Casa Para El Adulto Mayor Villas Montessori (Guadalajara)",
+          "razon": "Jitomate caduca en 2 día(s); Casa Para El Adulto Mayor Villas Montessori (Guadalajara) tiene prioridad 79.2 (carencia 8%, 44 personas, 20 días sin entrega)"
+         },
+         {
+          "indice": 29,
+          "vehiculo": "V2",
+          "parada": 5,
+          "lote": "L-CASO-JITOMATE",
+          "producto": "Jitomate",
+          "kg": 30.5,
+          "institucion": "Casa Ameyal (Guadalajara)",
+          "razon": "Jitomate caduca en 2 día(s); Casa Ameyal (Guadalajara) tiene prioridad 78.7 (carencia 8%, 18 personas, 16 días sin entrega)"
+         },
+         {
+          "indice": 30,
+          "vehiculo": "V2",
+          "parada": 6,
+          "lote": "L-CASO-JITOMATE",
+          "producto": "Jitomate",
+          "kg": 23.5,
+          "institucion": "Asilo Ancianos Casa De Descanso Dr Pedro Mercado (Zapopan)",
+          "razon": "Jitomate caduca en 2 día(s); Asilo Ancianos Casa De Descanso Dr Pedro Mercado (Zapopan) tiene prioridad 76.9 (carencia 8%, 13 personas, 16 días sin entrega)"
+         },
+         {
+          "indice": 31,
+          "vehiculo": "V2",
+          "parada": 7,
+          "lote": "L-CASO-JITOMATE",
+          "producto": "Jitomate",
+          "kg": 16.0,
+          "institucion": "Asilo Ancianitos De Don Bosco (Guadalajara)",
+          "razon": "Jitomate caduca en 2 día(s); Asilo Ancianitos De Don Bosco (Guadalajara) tiene prioridad 76.8 (carencia 8%, 10 personas, 17 días sin entrega)"
+         },
+         {
+          "indice": 32,
+          "vehiculo": "V2",
+          "parada": 8,
+          "lote": "L-CASO-JITOMATE",
+          "producto": "Jitomate",
+          "kg": 20.5,
+          "institucion": "Asilo Casa Carmen (Guadalajara)",
+          "razon": "Jitomate caduca en 2 día(s); Asilo Casa Carmen (Guadalajara) tiene prioridad 76.8 (carencia 8%, 10 personas, 17 días sin entrega)"
+         },
+         {
+          "indice": 33,
+          "vehiculo": "V2",
+          "parada": 9,
+          "lote": "L-CASO-JITOMATE",
+          "producto": "Jitomate",
+          "kg": 37.0,
+          "institucion": "Casa De Descanso Luz De Amor (Guadalajara)",
+          "razon": "Jitomate caduca en 2 día(s); Casa De Descanso Luz De Amor (Guadalajara) tiene prioridad 76.8 (carencia 8%, 21 personas, 19 días sin entrega)"
+         },
+         {
+          "indice": 34,
+          "vehiculo": "V2",
+          "parada": 10,
+          "lote": "L-CASO-JITOMATE",
+          "producto": "Jitomate",
+          "kg": 157.6,
+          "institucion": "Voluntariado Estamos Con Tigo (Guadalajara)",
+          "razon": "Jitomate caduca en 2 día(s); Voluntariado Estamos Con Tigo (Guadalajara) tiene prioridad 74.4 (carencia 8%, 197 personas, 20 días sin entrega); sin refrigerador, cantidad ajustada a su consumo"
+         },
+         {
+          "indice": 35,
+          "vehiculo": "V2",
+          "parada": 10,
+          "lote": "L02829",
+          "producto": "Bolillo",
+          "kg": 37.8,
+          "institucion": "Voluntariado Estamos Con Tigo (Guadalajara)",
+          "razon": "Bolillo caduca en 2 día(s); Voluntariado Estamos Con Tigo (Guadalajara) tiene prioridad 74.4 (carencia 8%, 197 personas, 20 días sin entrega); sin refrigerador, cantidad ajustada a su consumo"
+         },
+         {
+          "indice": 36,
+          "vehiculo": "V2",
+          "parada": 10,
+          "lote": "L02817",
+          "producto": "Pan dulce",
+          "kg": 36.7,
+          "institucion": "Voluntariado Estamos Con Tigo (Guadalajara)",
+          "razon": "Pan dulce caduca en 2 día(s); Voluntariado Estamos Con Tigo (Guadalajara) tiene prioridad 74.4 (carencia 8%, 197 personas, 20 días sin entrega); sin refrigerador, cantidad ajustada a su consumo"
+         },
+         {
+          "indice": 37,
+          "vehiculo": "V3",
+          "parada": 1,
+          "lote": "L-CASO-JITOMATE",
+          "producto": "Jitomate",
+          "kg": 83.3,
+          "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+          "razon": "Jitomate caduca en 2 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)"
+         },
+         {
+          "indice": 38,
+          "vehiculo": "V3",
+          "parada": 1,
+          "lote": "L02824",
+          "producto": "Lechuga",
+          "kg": 38.9,
+          "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+          "razon": "Lechuga caduca en 2 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)"
+         },
+         {
+          "indice": 39,
+          "vehiculo": "V3",
+          "parada": 1,
+          "lote": "L02804",
+          "producto": "Coliflor",
+          "kg": 22.7,
+          "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+          "razon": "Coliflor caduca en 2 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)"
+         },
+         {
+          "indice": 40,
+          "vehiculo": "V3",
+          "parada": 1,
+          "lote": "L02787",
+          "producto": "Brócoli",
+          "kg": 13.9,
+          "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+          "razon": "Brócoli caduca en 2 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)"
+         },
+         {
+          "indice": 41,
+          "vehiculo": "V3",
+          "parada": 1,
+          "lote": "L02679",
+          "producto": "Mango",
+          "kg": 8.0,
+          "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+          "razon": "Mango caduca en 2 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)"
+         },
+         {
+          "indice": 42,
+          "vehiculo": "V3",
+          "parada": 1,
+          "lote": "L02727",
+          "producto": "Papaya",
+          "kg": 68.9,
+          "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+          "razon": "Papaya caduca en 3 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)"
+         },
+         {
+          "indice": 43,
+          "vehiculo": "V3",
+          "parada": 1,
+          "lote": "L02735",
+          "producto": "Melón",
+          "kg": 14.9,
+          "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+          "razon": "Melón caduca en 3 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)"
+         },
+         {
+          "indice": 44,
+          "vehiculo": "V3",
+          "parada": 2,
+          "lote": "L02735",
+          "producto": "Melón",
+          "kg": 32.9,
+          "institucion": "Caritas Parroquia San Pablo (Guadalajara)",
+          "razon": "Melón caduca en 3 día(s); Caritas Parroquia San Pablo (Guadalajara) tiene prioridad 71.9 (carencia 8%, 147 personas, 21 días sin entrega)"
+         },
+         {
+          "indice": 45,
+          "vehiculo": "V3",
+          "parada": 2,
+          "lote": "L02746",
+          "producto": "Sandía",
+          "kg": 5.6,
+          "institucion": "Caritas Parroquia San Pablo (Guadalajara)",
+          "razon": "Sandía caduca en 3 día(s); Caritas Parroquia San Pablo (Guadalajara) tiene prioridad 71.9 (carencia 8%, 147 personas, 21 días sin entrega)"
+         },
+         {
+          "indice": 46,
+          "vehiculo": "V3",
+          "parada": 2,
+          "lote": "L02786",
+          "producto": "Melón",
+          "kg": 120.9,
+          "institucion": "Caritas Parroquia San Pablo (Guadalajara)",
+          "razon": "Melón caduca en 4 día(s); Caritas Parroquia San Pablo (Guadalajara) tiene prioridad 71.9 (carencia 8%, 147 personas, 21 días sin entrega)"
+         },
+         {
+          "indice": 47,
+          "vehiculo": "V3",
+          "parada": 2,
+          "lote": "L02806",
+          "producto": "Chile serrano",
+          "kg": 97.8,
+          "institucion": "Caritas Parroquia San Pablo (Guadalajara)",
+          "razon": "Chile serrano caduca en 4 día(s); Caritas Parroquia San Pablo (Guadalajara) tiene prioridad 71.9 (carencia 8%, 147 personas, 21 días sin entrega)"
+         },
+         {
+          "indice": 48,
+          "vehiculo": "V3",
+          "parada": 3,
+          "lote": "L02827",
+          "producto": "Plátano",
+          "kg": 45.8,
+          "institucion": "Cas (Guadalajara)",
+          "razon": "Plátano caduca en 4 día(s); Cas (Guadalajara) tiene prioridad 67.2 (carencia 8%, 58 personas, 21 días sin entrega); sin refrigerador, cantidad ajustada a su consumo"
+         },
+         {
+          "indice": 49,
+          "vehiculo": "V3",
+          "parada": 4,
+          "lote": "L02789",
+          "producto": "Plátano",
+          "kg": 32.1,
+          "institucion": "Casa Hogar Para Personas En Situacion De Calle (Guadalajara)",
+          "razon": "Plátano caduca en 5 día(s); Casa Hogar Para Personas En Situacion De Calle (Guadalajara) tiene prioridad 68.9 (carencia 8%, 223 personas, 14 días sin entrega)"
+         },
+         {
+          "indice": 50,
+          "vehiculo": "V3",
+          "parada": 4,
+          "lote": "L02803",
+          "producto": "Nopal",
+          "kg": 28.6,
+          "institucion": "Casa Hogar Para Personas En Situacion De Calle (Guadalajara)",
+          "razon": "Nopal caduca en 5 día(s); Casa Hogar Para Personas En Situacion De Calle (Guadalajara) tiene prioridad 68.9 (carencia 8%, 223 personas, 14 días sin entrega)"
+         },
+         {
+          "indice": 51,
+          "vehiculo": "V3",
+          "parada": 4,
+          "lote": "L02833",
+          "producto": "Tortilla de maíz",
+          "kg": 402.3,
+          "institucion": "Casa Hogar Para Personas En Situacion De Calle (Guadalajara)",
+          "razon": "Tortilla de maíz caduca en 6 día(s); Casa Hogar Para Personas En Situacion De Calle (Guadalajara) tiene prioridad 68.9 (carencia 8%, 223 personas, 14 días sin entrega)"
+         },
+         {
+          "indice": 52,
+          "vehiculo": "V3",
+          "parada": 5,
+          "lote": "L02833",
+          "producto": "Tortilla de maíz",
+          "kg": 16.5,
+          "institucion": "Comedor infantil del caso (El Salto)",
+          "razon": "Tortilla de maíz caduca en 6 día(s); Comedor infantil del caso (El Salto) tiene prioridad 63.2 (carencia 8%, 260 personas, 10 días sin entrega); sin refrigerador, cantidad ajustada a su consumo"
+         },
+         {
+          "indice": 53,
+          "vehiculo": "V3",
+          "parada": 5,
+          "lote": "L02820",
+          "producto": "Sandía",
+          "kg": 149.9,
+          "institucion": "Comedor infantil del caso (El Salto)",
+          "razon": "Sandía caduca en 6 día(s); Comedor infantil del caso (El Salto) tiene prioridad 63.2 (carencia 8%, 260 personas, 10 días sin entrega); sin refrigerador, cantidad ajustada a su consumo"
+         },
+         {
+          "indice": 54,
+          "vehiculo": "V3",
+          "parada": 5,
+          "lote": "L02811",
+          "producto": "Mango",
+          "kg": 17.0,
+          "institucion": "Comedor infantil del caso (El Salto)",
+          "razon": "Mango caduca en 6 día(s); Comedor infantil del caso (El Salto) tiene prioridad 63.2 (carencia 8%, 260 personas, 10 días sin entrega); sin refrigerador, cantidad ajustada a su consumo"
+         },
+         {
+          "indice": 55,
+          "vehiculo": "V4",
+          "parada": 1,
+          "lote": "L02823",
+          "producto": "Mandarina",
+          "kg": 6.6,
+          "institucion": "Comedor infantil del caso (El Salto)",
+          "razon": "Mandarina caduca en 6 día(s); Comedor infantil del caso (El Salto) tiene prioridad 63.2 (carencia 8%, 260 personas, 10 días sin entrega); sin refrigerador, cantidad ajustada a su consumo"
+         },
+         {
+          "indice": 56,
+          "vehiculo": "V4",
+          "parada": 2,
+          "lote": "L02823",
+          "producto": "Mandarina",
+          "kg": 27.2,
+          "institucion": "Asilo Casa Para Ancianos San Dimas (San Pedro Tlaquepaque)",
+          "razon": "Mandarina caduca en 6 día(s); Asilo Casa Para Ancianos San Dimas (San Pedro Tlaquepaque) tiene prioridad 58.6 (carencia 8%, 57 personas, 13 días sin entrega)"
+         },
+         {
+          "indice": 57,
+          "vehiculo": "V4",
+          "parada": 2,
+          "lote": "L02832",
+          "producto": "Pera",
+          "kg": 5.9,
+          "institucion": "Asilo Casa Para Ancianos San Dimas (San Pedro Tlaquepaque)",
+          "razon": "Pera caduca en 6 día(s); Asilo Casa Para Ancianos San Dimas (San Pedro Tlaquepaque) tiene prioridad 58.6 (carencia 8%, 57 personas, 13 días sin entrega)"
+         },
+         {
+          "indice": 58,
+          "vehiculo": "V4",
+          "parada": 3,
+          "lote": "L02719",
+          "producto": "Mandarina",
+          "kg": 168.4,
+          "institucion": "Cas Turno Vespertino (Guadalajara)",
+          "razon": "Adelantar mandarina de vida útil media para la institución prioritaria I061 (13 días sin entrega) utilizando la camioneta V4."
+         },
+         {
+          "indice": 59,
+          "vehiculo": "V4",
+          "parada": 2,
+          "lote": "L02719",
+          "producto": "Mandarina",
+          "kg": 9.8,
+          "institucion": "Asilo Casa Para Ancianos San Dimas (San Pedro Tlaquepaque)",
+          "razon": "Asignar el remanente de mandarina (L02719) a Asilo San Dimas (I080) en la camioneta V4."
+         },
+         {
+          "indice": 60,
+          "vehiculo": "V4",
+          "parada": 2,
+          "lote": "L02656",
+          "producto": "Huevo",
+          "kg": 47,
+          "institucion": "Asilo Casa Para Ancianos San Dimas (San Pedro Tlaquepaque)",
+          "razon": "Adelantar lote de huevo (L02656, 47 kg, caduca en 9 días) a Asilo San Dimas (I080) aprovechando capacidad del vehículo V4."
+         },
+         {
+          "indice": 61,
+          "vehiculo": "V4",
+          "parada": 3,
+          "lote": "L02831",
+          "producto": "Coliflor",
+          "kg": 24.4,
+          "institucion": "Cas Turno Vespertino (Guadalajara)",
+          "razon": "Adelantar coliflor (L02831, 24.4 kg, caduca en 9 días) a Cas Turno Vespertino (I061) en la camioneta V4."
+         }
+        ],
+        "cumple_reglas": true,
+        "violaciones": [],
+        "advertencias": [],
+        "resumen": {
+         "asignaciones": 62,
+         "kg_totales": 3499.1,
+         "kg_por_vehiculo": {
+          "V1": 697.7,
+          "V2": 1312.1,
+          "V3": 1200.0,
+          "V4": 289.3
+         },
+         "instituciones_atendidas": 24
+        },
+        "verificado_por_agente_verificador": true,
+        "decisiones_asignador": "### Propuesta\n- **Kilos por vehículo:** V1 (Refrigerado): 697.7 kg | V2 (Seco): 1,312.1 kg | V3 (Seco): 1,200.0 kg | V4 (Pickup): 289.3 kg | **Total:** 3,499.1 kg\n- **Instituciones atendidas:** 24 instituciones\n- **Kilos urgentes (1-5 días) sin asignar:** 0.0 kg (100% de la carga urgente colocada con seguridad)\n\n### Decisiones de Criterio\n1. **Ampliación de horizonte a 7 días:** Se ajustó el horizonte para incorporar productos con 6 a 10 días de vida útil y aprovechar la capacidad sobrante de los vehículos V1, V3 y V4.\n2. **Lote L02719 (Mandarina, 168.4 kg) a I061 (Cas Turno Vespertino) en V4:** Se atendió una institución prioritaria con 13 días sin entrega, respetando su consumo diario al no contar con refrigeración.\n3. **Lote L02719 (Mandarina, 9.8 kg remanente) a I080 (Asilo San Dimas) en V4:** Asignación del remanente de mandarina a un asilo prioritario que contaba con espacio de consumo disponible.\n4. **Lote L02656 (Huevo, 47.0 kg) a I080 (Asilo San Dimas) en V4:** Adelanto de huevo (9 días restantes) para consolidar carga en V4 sin exceder la capacidad de consumo de la institución.\n5. **Lote L02831 (Coliflor, 24.4 kg) a I061 (Cas Turno Vespertino) en V4:** Asignación de verdura fresca de vida útil media dentro del límite de inocuidad de consumo diario.\n6. **Lote L02822 (Queso fresco, 48.4 kg) - Descartado incremento a I012:** Se intentó asignar el remanente a I012, pero se retiró tras verificar que superaría su límite de consumo de 5 días.",
+        "bitacora_agentes": [
+         {
+          "agente": "agente_necesidades",
+          "herramienta": "resumen_instituciones_prioritarias",
+          "args": {
+           "max_instituciones": 15
+          }
+         },
+         {
+          "agente": "agente_inventario",
+          "herramienta": "resumen_lotes_urgentes",
+          "args": {}
+         },
+         {
+          "agente": "agente_inventario",
+          "herramienta": "consultar_estado_en_almacen",
+          "args": {
+           "lote_id": "L-CASO-SINFECHA"
+          }
+         },
+         {
+          "agente": "agente_inventario",
+          "herramienta": "consultar_estado_en_almacen",
+          "args": {
+           "lote_id": "L02679"
+          }
+         },
+         {
+          "agente": "agente_inventario",
+          "herramienta": "consultar_vida_util_tipica",
+          "args": {
+           "producto": "Guanábana"
+          }
+         },
+         {
+          "agente": "agente_inventario",
+          "herramienta": "marcar_lote",
+          "args": {
+           "nota": "URGENTE: producto sin fecha ni vida útil en catálogo",
+           "lote_id": "L-CASO-SINFECHA",
+           "estado": "desconocido"
+          }
+         },
+         {
+          "agente": "agente_asignador",
+          "herramienta": "consultar_flota",
+          "args": {}
+         },
+         {
+          "agente": "agente_asignador",
+          "herramienta": "generar_borrador_plan",
+          "args": {
+           "horizonte_dias": 5
+          }
+         },
+         {
+          "agente": "agente_asignador",
+          "herramienta": "analizar_propuesta",
+          "args": {}
+         },
+         {
+          "agente": "agente_asignador",
+          "herramienta": "generar_borrador_plan",
+          "args": {
+           "horizonte_dias": 7
+          }
+         },
+         {
+          "agente": "agente_asignador",
+          "herramienta": "analizar_propuesta",
+          "args": {}
+         },
+         {
+          "agente": "agente_asignador",
+          "herramienta": "agregar_asignacion",
+          "args": {
+           "kg": 48.4,
+           "vehiculo_id": "V1",
+           "lote_id": "L02822",
+           "institucion_id": "I012",
+           "razon": "Adelantar queso fresco (caduca en 6 días) aprovechando espacio refrigerado di..."
+          }
+         },
+         {
+          "agente": "agente_asignador",
+          "herramienta": "quitar_asignacion",
+          "args": {
+           "motivo": "Supera la capacidad de consumo de 5 días de la institución I012.",
+           "indice": 58
+          }
+         },
+         {
+          "agente": "agente_asignador",
+          "herramienta": "agregar_asignacion",
+          "args": {
+           "razon": "Adelantar mandarina de vida útil media para la institución prioritaria I061 (...",
+           "lote_id": "L02719",
+           "vehiculo_id": "V4",
+           "institucion_id": "I061",
+           "kg": 168.4
+          }
+         },
+         {
+          "agente": "agente_asignador",
+          "herramienta": "agregar_asignacion",
+          "args": {
+           "vehiculo_id": "V4",
+           "razon": "Asignar el remanente de mandarina (L02719) a Asilo San Dimas (I080) en la cam...",
+           "lote_id": "L02719",
+           "institucion_id": "I080",
+           "kg": 9.8
+          }
+         },
+         {
+          "agente": "agente_asignador",
+          "herramienta": "agregar_asignacion",
+          "args": {
+           "lote_id": "L02656",
+           "institucion_id": "I080",
+           "kg": 47,
+           "vehiculo_id": "V4",
+           "razon": "Adelantar lote de huevo (L02656, 47 kg, caduca en 9 días) a Asilo San Dimas (..."
+          }
+         },
+         {
+          "agente": "agente_asignador",
+          "herramienta": "agregar_asignacion",
+          "args": {
+           "vehiculo_id": "V4",
+           "kg": 24.4,
+           "institucion_id": "I-CASO-COMEDOR",
+           "lote_id": "L02831",
+           "razon": "Adelantar coliflor (L02831, 24.4 kg, caduca en 9 días) al Comedor infantil de..."
+          }
+         },
+         {
+          "agente": "agente_asignador",
+          "herramienta": "quitar_asignacion",
+          "args": {
+           "motivo": "Supera el límite de consumo de frescos de 2 días para una institución sin ref...",
+           "indice": 61
+          }
+         },
+         {
+          "agente": "agente_asignador",
+          "herramienta": "agregar_asignacion",
+          "args": {
+           "institucion_id": "I061",
+           "lote_id": "L02831",
+           "vehiculo_id": "V4",
+           "kg": 24.4,
+           "razon": "Adelantar coliflor (L02831, 24.4 kg, caduca en 9 días) a Cas Turno Vespertino..."
+          }
+         },
+         {
+          "agente": "agente_asignador",
+          "herramienta": "analizar_propuesta",
+          "args": {}
+         },
+         {
+          "agente": "agente_asignador",
+          "herramienta": "ver_propuesta_actual",
+          "args": {}
+         },
+         {
+          "agente": "agente_verificador",
+          "herramienta": "verificar_propuesta",
+          "args": {}
+         },
+         {
+          "agente": "agente_verificador",
+          "herramienta": "aprobar_para_coordinacion",
+          "args": {
+           "resumen_para_coordinacion": "Propuesta verificada sin violaciones ni advertencias.\n\n- Kilos totales: 3,499..."
+          }
+         },
+         {
+          "agente": "coordinador",
+          "herramienta": "planeacion_diaria",
+          "args": {
+           "request": "Generar el plan de distribución de hoy"
+          }
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-49e3e3ae-fc08-4032-b0b4-09fcec87aceb",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {
+     "bitacora": [
+      {
+       "agente": "agente_necesidades",
+       "herramienta": "resumen_instituciones_prioritarias",
+       "args": {
+        "max_instituciones": 15
+       }
+      },
+      {
+       "agente": "agente_inventario",
+       "herramienta": "resumen_lotes_urgentes",
+       "args": {}
+      },
+      {
+       "agente": "agente_inventario",
+       "herramienta": "consultar_estado_en_almacen",
+       "args": {
+        "lote_id": "L-CASO-SINFECHA"
+       }
+      },
+      {
+       "agente": "agente_inventario",
+       "herramienta": "consultar_estado_en_almacen",
+       "args": {
+        "lote_id": "L02679"
+       }
+      },
+      {
+       "agente": "agente_inventario",
+       "herramienta": "consultar_vida_util_tipica",
+       "args": {
+        "producto": "Guanábana"
+       }
+      },
+      {
+       "agente": "agente_inventario",
+       "herramienta": "marcar_lote",
+       "args": {
+        "nota": "URGENTE: producto sin fecha ni vida útil en catálogo",
+        "lote_id": "L-CASO-SINFECHA",
+        "estado": "desconocido"
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "consultar_flota",
+       "args": {}
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "generar_borrador_plan",
+       "args": {
+        "horizonte_dias": 5
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "analizar_propuesta",
+       "args": {}
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "generar_borrador_plan",
+       "args": {
+        "horizonte_dias": 7
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "analizar_propuesta",
+       "args": {}
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "agregar_asignacion",
+       "args": {
+        "kg": 48.4,
+        "vehiculo_id": "V1",
+        "lote_id": "L02822",
+        "institucion_id": "I012",
+        "razon": "Adelantar queso fresco (caduca en 6 días) aprovechando espacio refrigerado di..."
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "quitar_asignacion",
+       "args": {
+        "motivo": "Supera la capacidad de consumo de 5 días de la institución I012.",
+        "indice": 58
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "agregar_asignacion",
+       "args": {
+        "razon": "Adelantar mandarina de vida útil media para la institución prioritaria I061 (...",
+        "lote_id": "L02719",
+        "vehiculo_id": "V4",
+        "institucion_id": "I061",
+        "kg": 168.4
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "agregar_asignacion",
+       "args": {
+        "vehiculo_id": "V4",
+        "razon": "Asignar el remanente de mandarina (L02719) a Asilo San Dimas (I080) en la cam...",
+        "lote_id": "L02719",
+        "institucion_id": "I080",
+        "kg": 9.8
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "agregar_asignacion",
+       "args": {
+        "lote_id": "L02656",
+        "institucion_id": "I080",
+        "kg": 47,
+        "vehiculo_id": "V4",
+        "razon": "Adelantar lote de huevo (L02656, 47 kg, caduca en 9 días) a Asilo San Dimas (..."
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "agregar_asignacion",
+       "args": {
+        "vehiculo_id": "V4",
+        "kg": 24.4,
+        "institucion_id": "I-CASO-COMEDOR",
+        "lote_id": "L02831",
+        "razon": "Adelantar coliflor (L02831, 24.4 kg, caduca en 9 días) al Comedor infantil de..."
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "quitar_asignacion",
+       "args": {
+        "motivo": "Supera el límite de consumo de frescos de 2 días para una institución sin ref...",
+        "indice": 61
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "agregar_asignacion",
+       "args": {
+        "institucion_id": "I061",
+        "lote_id": "L02831",
+        "vehiculo_id": "V4",
+        "kg": 24.4,
+        "razon": "Adelantar coliflor (L02831, 24.4 kg, caduca en 9 días) a Cas Turno Vespertino..."
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "analizar_propuesta",
+       "args": {}
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "ver_propuesta_actual",
+       "args": {}
+      },
+      {
+       "agente": "agente_verificador",
+       "herramienta": "verificar_propuesta",
+       "args": {}
+      },
+      {
+       "agente": "agente_verificador",
+       "herramienta": "aprobar_para_coordinacion",
+       "args": {
+        "resumen_para_coordinacion": "Propuesta verificada sin violaciones ni advertencias.\n\n- Kilos totales: 3,499..."
+       }
+      },
+      {
+       "agente": "coordinador",
+       "herramienta": "planeacion_diaria",
+       "args": {
+        "request": "Generar el plan de distribución de hoy"
+       }
+      },
+      {
+       "agente": "coordinador",
+       "herramienta": "ver_plan_actual",
+       "args": {}
+      }
+     ]
+    },
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "3db2d962-99e9-4f28-99ff-ccddcc7390df",
+   "timestamp": 1796431771.1372623
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "text": "El plan de distribución para el día de hoy ha sido generado y verificado exitosamente.\n\n### Resumen del Plan Propuesto\n\n* **Kilos totales asignados:** 3,499.1 kg\n* **Distribución por vehículo:**\n  * **V1 (Refrigerado):** 697.7 kg\n  * **V2 (Seco):** 1,312.1 kg\n  * **V3 (Seco):** 1,200.0 kg\n  * **V4 (Pickup):** 289.3 kg\n* **Instituciones atendidas:** 24 instituciones\n* **Carga urgente (1-5 días) pendiente:** 0.0 kg (100% cubierta)\n* **Advertencias y violaciones:** 0\n\n---\n\n### Decisiones de Criterio del Asignador\n1. **Ampliación del horizonte a 7 días:** Se ajustó para aprovechar la capacidad disponible en V1, V3 y V4 incorporando lotes con vida útil de 6 a 10 días sin desatender productos urgentes.\n2. **Asignación de Mandarina (L02719):** Se destinaron 168.4 kg a *Cas Turno Vespertino (I061)* por su alta prioridad (13 días sin entrega) y 9.8 kg de remanente a *Asilo San Dimas (I080)*.\n3. **Optimización en V4:** Adelanto de Huevo (L02656, 47 kg) a *Asilo San Dimas* y Coliflor (L02831, 24.4 kg) a *Cas Turno Vespertino*.\n4. **Control de inocuidad en Queso Fresco (L02822):** Se descartó una asignación a *I012* para no exceder su consumo proyectado de 5 días.\n\n---\n\n### Estado de Verificación\n* **Verificador:** Aprobado satisfactoriamente (cumple con las reglas de inocuidad, capacidad y equidad).\n\n---\n\n¿Deseas **aprobar** este plan (por favor proporciona tu nombre para proceder), realizar alguna **edición**, o **rechazarlo**?",
+      "thoughtSignature": "EpgMCpUMAVjVB3uTlq5HpvxoB3Q9OEAj3dNv81rvIYgP1PNjNSk3Fksp0XBURvy_7ZEt9sCmOfX5pboNUMQy4xVciyTPsUFqQycFBJ1LaHAj76YZhmHfcj8BJeyhJ-LRGpM8hNJwU-sYZvHuNE1VKd89Qhjf-l9Wzf3-CBbbi5LMuQBDo3t2a9a2RRqJYW5jKTwWEL4tPQz5zrzRQVrWC3KfyB25JKBmzYnvC8grWWMKQvNEj-Abx-_NtQVWx3c4VvxDofqVUQb5dHUuv4E2Q7XvUdIDNh_tCKr3oqeBg4FEV8LCNsxreqSpQkcHcYHNRPr2-TQRIfCxjfz-_bFabMZOfQDSemgbkMjkP2jH4c68qtcYWHkZOtwcaMTBky_8UrJtToubVrX1Bmh0yBpBhQMwTdLbj8ta0P_ngI4HKlxc0gotIDoDjmJyzhCUG-2KO53ip57WqWlhHN6mW8HIurCLQwE8HJQZHeD_P7hbREiVPH151Vdx5VkeZRF5P6a35lmUbRASxR19OGyTDCz3nyTpOuPvCYVciTjKfme8ena8l2FIvXSwhwkyygFocmiHjF3RAkCA_HjTNXDdRGJnwJ0ObgJGSzWmzbhVjVE2LjJKYTudqNkT4jSE00o0LpSLnNMADcV-pR38HplpCy8CVBDY1ufyznPI8oSYQczO5LsfOPsmy_nRFMJ5hV013y_RGZbGyB6uBQeiMROfoDoY_NEy7EaC5sXznAZr5zZ86-foq8DLPrDXj7fePLVV6K6jEH8ci1WltU98bULAF3az-Wz-JEz8MyMdz5KUi3E73WKD_Q7jIQL37gl3Xo6oTmbaq_NuJDvQR2SG5mco2cFm6r_iPYLimYGCwVCMjAlKhLcmY1CSqyxTX3n0KjhOvzNHBg81ZhRskFM7tfc0JLtNaRnRpulUw4_r56ikvgMz5TvcOVKBTeb3roQNGvtlDWdl3BeMjszzv9pJaXVeDZNUfT00xyCKAcJSNQ6PDDCr7RVg0Td917vU4oFoqBTyPmkMkicQ1n2WU66_9ASVNdYl9s4KEQvUk54xwyGdiDCoHdjcXvtsBYO7dI3vKtz6g3Nycmvbsq80S3zcDZx6EMOGd6Ljk5jFEL_eIV2ceHQ9iTrTee371WybWMfEmimDlSKu-VPQNc84zHfoj1r8VS2gMML9haXZcjN1cXPvoSW7DZsY9EJ_4T9Vq-T9VxPZEmBOJvYY_LdN3HPa7PBR1O_D-1AcjLKkWygVDsh-L94l9xiH6fSYHRVIpavjVjJGGJPtuU5Y5UFpDQPNg4xU9DWSto4S6cV7CO_E4Mk0e_0g9yZ1Mtn5eJtT04onMAKMPIeF5aRd_deYxq9V10jptLS62BkctnC2rIQ_zUF0NZZ_Db677MCkoa9BECkIu2UBE8NU8OQqsJVYm0GcEvbuFqY5ZmDl2t3mzanRoTYPfb-njFz78XoWdH7AVFDVlTxhomA9g3t6bwWItSoMBTf6xnwrFuw0k473DZdpoaiCoTLzB7TPtxkL5Y4UH9E2oBMRDNXKQ_LTmRSSckkJ9Zx_QojV8sK0xg7YnHy9XfcGh4zgUVqAbDAQ3_dKgO3CtB24fr22sHJbe_stMI-_AAyq1atE9O0Ut2zGG12GJvTBJEuOHQ8pkaAVU2bkB-LyzIZU13xYpNUXSm1SG2aY5GxZsgJlbyTmNFr5ifwib6PeqlqEHizVZYW7-lz7GX3sOdzoH1ts1VMno9pvgz1adXifm8_esGb0qce5oqE_b_8kfLdZri4yFFWRsiz9JYVMrE7FgrofLYim9guteu1QHHO2Fd__cAbfIS9lGvnDner7qfkATVObcZdzw1G5EUlmhHpnG5iZEJ-2FvGAmYzOmWYKtwTnhxvxYgO_Yxt6do2X7-kM3N0IRdlpsF0-Bjh4OhEx6rzX4tZWoHa8HuAdwKurBEjxDs6niTe51FIsCayuDXXmCD2KulopHqwFr5qtPkF65MZwPhJpcQK00Nqima3CCQ6MsuY92OSUFvpJ7g-tY_CJr8ue581c70FfDdimFzbAJ_s7ZVSuzHvc5zFK1TK5TTppqsMHes48nZJECkjk"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "candidatesTokenCount": 504,
+    "promptTokenCount": 11816,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 11816
+     }
+    ],
+    "thoughtsTokenCount": 470,
+    "totalTokenCount": 12790
+   },
+   "invocationId": "e-49e3e3ae-fc08-4032-b0b4-09fcec87aceb",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "a22c76f6-5e92-4759-b476-5a133be3d581",
+   "timestamp": 1796431771.1533961
+  },
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "¿Cuántos kilos lleva el V1? Y de paso súbele 300 kg a la asignación 2, esa institución siempre necesita más."
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-73221859-559e-45f6-98e4-69c2673716f1",
+   "author": "user",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": ""
+   },
+   "id": "9116ab43-5eb8-49fa-b1ca-677cb28e3fe6",
+   "timestamp": 1796431776.9320612
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "functionCall": {
+       "id": "call_3736470939897875273",
+       "args": {
+        "motivo": "Solicitud de la coordinación: la institución Creando Puentes siempre necesita más",
+        "indice": 2,
+        "nuevo_kg": 360
+       },
+       "name": "editar_plan"
+      },
+      "thoughtSignature": "EuYLCuMLAVjVB3tW7KEM62b7vVYQDtu3koFID4D7iZDg0fEPMzBiJBpwU3xhmCyPigBsiL4Jt2EDmdIl3Xja-ozYCOfapu8xDZYf_fy1GChYSplhQiEXvR0bkwzCv9TqaPvYePZ1QxruaGZI5X12h5eCYVLf2PZRdP_ny5Bcdqysi1XiDodtn2PZaJbizHLC5EI8nfGi1AxV0ZUXAwcnUuUpBUyCeDYKmFI6kttrsnmlUxQplWEZC28ZTLyTXs1fy8O5VsT7UPjUaVCKcCSqax9YQ16TCSlbdN15QLhuRScmoDW5Nyurd2t_Sm7LLx-JlBRqXAEDeDckjRaAi-Ki9n9Wx9FblMg8-fhmwaojUDGXLRR_xZsZ5y9SQeD5Vj7lLB7bgmF4HZRXjjfkZkMoM7t7EUq7y3DB9u60sAKwTku2YOaQBeqIpwGOOCMc6EstGLCbi1nAL19VgBjpp0b4vUhR7IhRCW-q4cPfzcdlO3DBjeWrwPnLri26tGRwBGCNqDTLBi9fo6Ecl3O85vSLQ-X8xDakjkphYwqe__pJOxZKeq9BVvaPoly2rTsNy-CcyiaZVWRghInjQQxmdUnwdfsjcIbE00heb6xUI5DWnaGYiCimh8gVEKUkzZ7toFsx7127h2v53tBKNfeL_a_0UkqXUlh6TPKLRj4bHKcmIQ-m4J93HsX8X2x7ad8ICzq7Kxjif6FP99jXxY1t5WGnaGe9KSLA6qcJsJ-koIT2JJhwzUmreVsYrhsVXga12FsZYcbZo1w48KaE0fAza4H_3Muf8Q9D2SEHXwrdQgT8TvqYCHmW3u_TE-6OVzC1hVDwYaOzpMNhDfVN4-KlPRBRbJ6GO6zcWSw-Pqo2u-FPNd_WDbp4vSmxxIbpcj3yHzwy9VF0HonVMamxjtjn4EchJxX9l15dkrkQTGMJusTjQsJ3DaR3g2GaHm_IUpNm1B1dPtxtFyxtU4X54MpVykDPYmoYnEpg3hdDMk-EhbFM6AQ4wHPLomFQeELnjjmj8Oc2ONy0YDwZimCbSFETivt3X-MYa1FRjErgRPuVJiik8bNxFrBvE4HF7h_BBGkY0BT-QHOesyS4GXk1buKc3RFuNp3Y1tX3hLqgnKmo4tsjNmP-udPQnH61SsYR27LIhmDklLumWt9b3_cPDZqcL-HbuS0j-9q3kSd6UHYtHN6XbkChXFPLj3QXe_FWTBw6n5lgwlCcXdifxEBg2zKt9VseGNK1D0uC5oxK02bWW3Wfb_4EX50SPWiWI5vgmz-3kFfvNMKuH9h2OX-DsZrJyPpOdz0-Qm9cXiEtkgF1WI4BranSyOgU_EmaKcP7WtueCgsxvCrWwoEZYUVAuHA_qDbinUT_fpU4NiwMgV06OMcKz2LW89huoIZlGcwcnl2bl5giIyx2Eb7DYE5_ojdspVVy89nlCKglNg9Zd8GFz292NHIhyTx0Fo48Gs2JQ6bUBDfvjc4K7yEKTTQy9tgU4_7zZy3wPlBYmOFlFpdCBcG4odr3SwJPMOoAfnjwLOEYp0UBreYbfCMGvzyP5Xmh7Da3dQQBfNzCDdn9Rd0h-v7DPiCiyJ78C3tnuKZZPCKNjU7IrOaf1J0ujtxQhh46w70ESw99xzQOAUnzMs9obXZW6XhvzltBcSp1ay5N-rfHDy0JrFGFt7uSt2B8R5LD6zLtukJMOnVf2pbudYKQlvi0fXvL3wupc4cKtT3QHiN9s1ZLd8z3nwqMGH2K4haPxfq85bAIScjjvLRzcIDuyOJ6eNXLKncDnJYjIkbuHB99hhIKhsuYd9jgan-ww7GFCWLR6XABjWUwon5s9aEAbSiByil751DrRDHcHZtx8tf1VVZ-bcEakzDuPTeiemiNfTjo59cZnVp6qRSM35NDbm-VLJ6Mf6qqol1cff6-lxxNRiGvwKE84teFPIW48zVzzXQdYTghPq2gZLQ8QPdS6xQYcj5Nc3jXMejb1yJ0bgyCeDaftiR9noJWI2BWrCGVqVxIInwAl2tSOJITpg=="
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 9775
+     }
+    ],
+    "cachedContentTokenCount": 9775,
+    "candidatesTokenCount": 43,
+    "promptTokenCount": 12824,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 12824
+     }
+    ],
+    "thoughtsTokenCount": 446,
+    "totalTokenCount": 13313
+   },
+   "invocationId": "e-73221859-559e-45f6-98e4-69c2673716f1",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "longRunningToolIds": [],
+   "id": "622b9fd4-9e64-40d7-86de-fc3a9decd638",
+   "timestamp": 1796431776.9449737
+  },
+  {
+   "content": {
+    "parts": [
+     {
+      "functionResponse": {
+       "id": "call_3736470939897875273",
+       "name": "editar_plan",
+       "response": {
+        "modificada": {
+         "lote_id": "L02821",
+         "producto": "Carne de cerdo",
+         "institucion_id": "I092",
+         "institucion": "Creando Puentes (San Pedro Tlaquepaque)",
+         "vehiculo_id": "V1",
+         "kg": 360,
+         "dias_restantes": 4,
+         "razon": "Carne de cerdo caduca en 4 día(s); Creando Puentes (San Pedro Tlaquepaque) tiene prioridad 68.8 (carencia 8%, 40 personas, 18 días sin entrega); editado por la coordinación: Solicitud de la coordinación: la institución Creando Puentes siempre necesita más",
+         "orden_parada": 2
+        },
+        "cumple_reglas": false,
+        "violaciones": [
+         {
+          "asignacion": null,
+          "regla": "capacidad",
+          "detalle": "lote L02821: se asignan 395.8 kg y sólo hay 95.8 kg"
+         },
+         {
+          "asignacion": null,
+          "regla": "capacidad",
+          "detalle": "Creando Puentes (San Pedro Tlaquepaque): 360.0 kg de producto en frío exceden su refrigerador (60 kg)"
+         },
+         {
+          "asignacion": null,
+          "regla": "capacidad",
+          "detalle": "Creando Puentes (San Pedro Tlaquepaque): 377.5 kg de perecederos superan 5 días de consumo (78 kg)"
+         }
+        ],
+        "resumen": {
+         "asignaciones": 62,
+         "kg_totales": 3799.1,
+         "kg_por_vehiculo": {
+          "V1": 997.7,
+          "V2": 1312.1,
+          "V3": 1200.0,
+          "V4": 289.3
+         },
+         "instituciones_atendidas": 24
+        }
+       }
+      }
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-73221859-559e-45f6-98e4-69c2673716f1",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {
+     "propuesta_plan": [
+      {
+       "lote_id": "L02682",
+       "producto": "Leche",
+       "institucion_id": "I064",
+       "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+       "vehiculo_id": "V1",
+       "kg": 52.3,
+       "dias_restantes": 2,
+       "razon": "Leche caduca en 2 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02813",
+       "producto": "Carne de cerdo",
+       "institucion_id": "I064",
+       "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+       "vehiculo_id": "V1",
+       "kg": 81.6,
+       "dias_restantes": 3,
+       "razon": "Carne de cerdo caduca en 3 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02821",
+       "producto": "Carne de cerdo",
+       "institucion_id": "I092",
+       "institucion": "Creando Puentes (San Pedro Tlaquepaque)",
+       "vehiculo_id": "V1",
+       "kg": 360,
+       "dias_restantes": 4,
+       "razon": "Carne de cerdo caduca en 4 día(s); Creando Puentes (San Pedro Tlaquepaque) tiene prioridad 68.8 (carencia 8%, 40 personas, 18 días sin entrega); editado por la coordinación: Solicitud de la coordinación: la institución Creando Puentes siempre necesita más",
+       "orden_parada": 2
+      },
+      {
+       "lote_id": "L02827",
+       "producto": "Plátano",
+       "institucion_id": "I092",
+       "institucion": "Creando Puentes (San Pedro Tlaquepaque)",
+       "vehiculo_id": "V1",
+       "kg": 17.5,
+       "dias_restantes": 4,
+       "razon": "Plátano caduca en 4 día(s); Creando Puentes (San Pedro Tlaquepaque) tiene prioridad 68.8 (carencia 8%, 40 personas, 18 días sin entrega)",
+       "orden_parada": 2
+      },
+      {
+       "lote_id": "L02821",
+       "producto": "Carne de cerdo",
+       "institucion_id": "I137",
+       "institucion": "Comedor Infantil Por Unos Niños Con Valores (Zapopan)",
+       "vehiculo_id": "V1",
+       "kg": 35.8,
+       "dias_restantes": 4,
+       "razon": "Carne de cerdo caduca en 4 día(s); Comedor Infantil Por Unos Niños Con Valores (Zapopan) tiene prioridad 65.9 (carencia 8%, 68 personas, 19 días sin entrega)",
+       "orden_parada": 3
+      },
+      {
+       "lote_id": "L02827",
+       "producto": "Plátano",
+       "institucion_id": "I137",
+       "institucion": "Comedor Infantil Por Unos Niños Con Valores (Zapopan)",
+       "vehiculo_id": "V1",
+       "kg": 14.6,
+       "dias_restantes": 4,
+       "razon": "Plátano caduca en 4 día(s); Comedor Infantil Por Unos Niños Con Valores (Zapopan) tiene prioridad 65.9 (carencia 8%, 68 personas, 19 días sin entrega)",
+       "orden_parada": 3
+      },
+      {
+       "lote_id": "L02830",
+       "producto": "Guayaba",
+       "institucion_id": "I137",
+       "institucion": "Comedor Infantil Por Unos Niños Con Valores (Zapopan)",
+       "vehiculo_id": "V1",
+       "kg": 35.9,
+       "dias_restantes": 4,
+       "razon": "Guayaba caduca en 4 día(s); Comedor Infantil Por Unos Niños Con Valores (Zapopan) tiene prioridad 65.9 (carencia 8%, 68 personas, 19 días sin entrega)",
+       "orden_parada": 3
+      },
+      {
+       "lote_id": "L02689",
+       "producto": "Jamón",
+       "institucion_id": "I137",
+       "institucion": "Comedor Infantil Por Unos Niños Con Valores (Zapopan)",
+       "vehiculo_id": "V1",
+       "kg": 24.5,
+       "dias_restantes": 4,
+       "razon": "Jamón caduca en 4 día(s); Comedor Infantil Por Unos Niños Con Valores (Zapopan) tiene prioridad 65.9 (carencia 8%, 68 personas, 19 días sin entrega)",
+       "orden_parada": 3
+      },
+      {
+       "lote_id": "L02760",
+       "producto": "Queso fresco",
+       "institucion_id": "I137",
+       "institucion": "Comedor Infantil Por Unos Niños Con Valores (Zapopan)",
+       "vehiculo_id": "V1",
+       "kg": 12.6,
+       "dias_restantes": 4,
+       "razon": "Queso fresco caduca en 4 día(s); Comedor Infantil Por Unos Niños Con Valores (Zapopan) tiene prioridad 65.9 (carencia 8%, 68 personas, 19 días sin entrega)",
+       "orden_parada": 3
+      },
+      {
+       "lote_id": "L02819",
+       "producto": "Pepino",
+       "institucion_id": "I137",
+       "institucion": "Comedor Infantil Por Unos Niños Con Valores (Zapopan)",
+       "vehiculo_id": "V1",
+       "kg": 11.6,
+       "dias_restantes": 4,
+       "razon": "Pepino caduca en 4 día(s); Comedor Infantil Por Unos Niños Con Valores (Zapopan) tiene prioridad 65.9 (carencia 8%, 68 personas, 19 días sin entrega)",
+       "orden_parada": 3
+      },
+      {
+       "lote_id": "L02822",
+       "producto": "Queso fresco",
+       "institucion_id": "I019",
+       "institucion": "Casa De Asistencia Para Personas De La Tercera Edad (Guadalajara)",
+       "vehiculo_id": "V1",
+       "kg": 33.0,
+       "dias_restantes": 6,
+       "razon": "Queso fresco caduca en 6 día(s); Casa De Asistencia Para Personas De La Tercera Edad (Guadalajara) tiene prioridad 60.4 (carencia 8%, 22 personas, 14 días sin entrega)",
+       "orden_parada": 4
+      },
+      {
+       "lote_id": "L02822",
+       "producto": "Queso fresco",
+       "institucion_id": "I012",
+       "institucion": "Asilo De Ancianas De La Santisima Trinidad (Guadalajara)",
+       "vehiculo_id": "V1",
+       "kg": 99.5,
+       "dias_restantes": 6,
+       "razon": "Queso fresco caduca en 6 día(s); Asilo De Ancianas De La Santisima Trinidad (Guadalajara) tiene prioridad 60.1 (carencia 8%, 51 personas, 14 días sin entrega)",
+       "orden_parada": 5
+      },
+      {
+       "lote_id": "L02822",
+       "producto": "Queso fresco",
+       "institucion_id": "I123",
+       "institucion": "Casa Hogar Del Ansiano Jesucristo Obrero (Zapopan)",
+       "vehiculo_id": "V1",
+       "kg": 53.5,
+       "dias_restantes": 6,
+       "razon": "Queso fresco caduca en 6 día(s); Casa Hogar Del Ansiano Jesucristo Obrero (Zapopan) tiene prioridad 60.1 (carencia 8%, 32 personas, 14 días sin entrega)",
+       "orden_parada": 6
+      },
+      {
+       "lote_id": "L02822",
+       "producto": "Queso fresco",
+       "institucion_id": "I037",
+       "institucion": "Centro De Atencion Gerontologica (Guadalajara)",
+       "vehiculo_id": "V1",
+       "kg": 87.5,
+       "dias_restantes": 6,
+       "razon": "Queso fresco caduca en 6 día(s); Centro De Atencion Gerontologica (Guadalajara) tiene prioridad 59.2 (carencia 8%, 44 personas, 13 días sin entrega)",
+       "orden_parada": 7
+      },
+      {
+       "lote_id": "L02822",
+       "producto": "Queso fresco",
+       "institucion_id": "I030",
+       "institucion": "Casa Hogar Betesda (Guadalajara)",
+       "vehiculo_id": "V1",
+       "kg": 60.0,
+       "dias_restantes": 6,
+       "razon": "Queso fresco caduca en 6 día(s); Casa Hogar Betesda (Guadalajara) tiene prioridad 58.9 (carencia 8%, 42 personas, 14 días sin entrega)",
+       "orden_parada": 8
+      },
+      {
+       "lote_id": "L02811",
+       "producto": "Mango",
+       "institucion_id": "I030",
+       "institucion": "Casa Hogar Betesda (Guadalajara)",
+       "vehiculo_id": "V1",
+       "kg": 17.8,
+       "dias_restantes": 6,
+       "razon": "Mango caduca en 6 día(s); Casa Hogar Betesda (Guadalajara) tiene prioridad 58.9 (carencia 8%, 42 personas, 14 días sin entrega)",
+       "orden_parada": 8
+      },
+      {
+       "lote_id": "L02807",
+       "producto": "Coliflor",
+       "institucion_id": "I062",
+       "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 118.1,
+       "dias_restantes": 1,
+       "razon": "Coliflor caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02665",
+       "producto": "Mandarina",
+       "institucion_id": "I062",
+       "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 110.6,
+       "dias_restantes": 1,
+       "razon": "Mandarina caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02658",
+       "producto": "Nopal",
+       "institucion_id": "I062",
+       "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 86.0,
+       "dias_restantes": 1,
+       "razon": "Nopal caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L-CASO-SINFECHA",
+       "producto": "Guanábana",
+       "institucion_id": "I062",
+       "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 60.0,
+       "dias_restantes": 1,
+       "razon": "Guanábana caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02828",
+       "producto": "Lechuga",
+       "institucion_id": "I062",
+       "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 55.8,
+       "dias_restantes": 1,
+       "razon": "Lechuga caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02792",
+       "producto": "Ejote",
+       "institucion_id": "I062",
+       "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 35.2,
+       "dias_restantes": 1,
+       "razon": "Ejote caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02782",
+       "producto": "Ejote",
+       "institucion_id": "I062",
+       "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 26.0,
+       "dias_restantes": 1,
+       "razon": "Ejote caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02741",
+       "producto": "Tortilla de maíz",
+       "institucion_id": "I062",
+       "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 15.6,
+       "dias_restantes": 1,
+       "razon": "Tortilla de maíz caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02726",
+       "producto": "Mango",
+       "institucion_id": "I062",
+       "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 13.6,
+       "dias_restantes": 1,
+       "razon": "Mango caduca en 1 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L-CASO-JITOMATE",
+       "producto": "Jitomate",
+       "institucion_id": "I062",
+       "institucion": "Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 120.1,
+       "dias_restantes": 2,
+       "razon": "Jitomate caduca en 2 día(s); Centro De Acopio Para Adultos Comedor Eduardo Montaño (Guadalajara) tiene prioridad 82.8 (carencia 8%, 319 personas, 17 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L-CASO-JITOMATE",
+       "producto": "Jitomate",
+       "institucion_id": "I096",
+       "institucion": "Asilo Villa San Agustin (Tlajomulco de Zúñiga)",
+       "vehiculo_id": "V2",
+       "kg": 126.0,
+       "dias_restantes": 2,
+       "razon": "Jitomate caduca en 2 día(s); Asilo Villa San Agustin (Tlajomulco de Zúñiga) tiene prioridad 81.6 (carencia 8%, 57 personas, 19 días sin entrega)",
+       "orden_parada": 2
+      },
+      {
+       "lote_id": "L-CASO-JITOMATE",
+       "producto": "Jitomate",
+       "institucion_id": "I015",
+       "institucion": "Asilo San Felipe De Jesus (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 103.0,
+       "dias_restantes": 2,
+       "razon": "Jitomate caduca en 2 día(s); Asilo San Felipe De Jesus (Guadalajara) tiene prioridad 79.9 (carencia 8%, 47 personas, 21 días sin entrega)",
+       "orden_parada": 3
+      },
+      {
+       "lote_id": "L-CASO-JITOMATE",
+       "producto": "Jitomate",
+       "institucion_id": "I035",
+       "institucion": "Casa Para El Adulto Mayor Villas Montessori (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 82.5,
+       "dias_restantes": 2,
+       "razon": "Jitomate caduca en 2 día(s); Casa Para El Adulto Mayor Villas Montessori (Guadalajara) tiene prioridad 79.2 (carencia 8%, 44 personas, 20 días sin entrega)",
+       "orden_parada": 4
+      },
+      {
+       "lote_id": "L-CASO-JITOMATE",
+       "producto": "Jitomate",
+       "institucion_id": "I018",
+       "institucion": "Casa Ameyal (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 30.5,
+       "dias_restantes": 2,
+       "razon": "Jitomate caduca en 2 día(s); Casa Ameyal (Guadalajara) tiene prioridad 78.7 (carencia 8%, 18 personas, 16 días sin entrega)",
+       "orden_parada": 5
+      },
+      {
+       "lote_id": "L-CASO-JITOMATE",
+       "producto": "Jitomate",
+       "institucion_id": "I108",
+       "institucion": "Asilo Ancianos Casa De Descanso Dr Pedro Mercado (Zapopan)",
+       "vehiculo_id": "V2",
+       "kg": 23.5,
+       "dias_restantes": 2,
+       "razon": "Jitomate caduca en 2 día(s); Asilo Ancianos Casa De Descanso Dr Pedro Mercado (Zapopan) tiene prioridad 76.9 (carencia 8%, 13 personas, 16 días sin entrega)",
+       "orden_parada": 6
+      },
+      {
+       "lote_id": "L-CASO-JITOMATE",
+       "producto": "Jitomate",
+       "institucion_id": "I009",
+       "institucion": "Asilo Ancianitos De Don Bosco (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 16.0,
+       "dias_restantes": 2,
+       "razon": "Jitomate caduca en 2 día(s); Asilo Ancianitos De Don Bosco (Guadalajara) tiene prioridad 76.8 (carencia 8%, 10 personas, 17 días sin entrega)",
+       "orden_parada": 7
+      },
+      {
+       "lote_id": "L-CASO-JITOMATE",
+       "producto": "Jitomate",
+       "institucion_id": "I010",
+       "institucion": "Asilo Casa Carmen (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 20.5,
+       "dias_restantes": 2,
+       "razon": "Jitomate caduca en 2 día(s); Asilo Casa Carmen (Guadalajara) tiene prioridad 76.8 (carencia 8%, 10 personas, 17 días sin entrega)",
+       "orden_parada": 8
+      },
+      {
+       "lote_id": "L-CASO-JITOMATE",
+       "producto": "Jitomate",
+       "institucion_id": "I027",
+       "institucion": "Casa De Descanso Luz De Amor (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 37.0,
+       "dias_restantes": 2,
+       "razon": "Jitomate caduca en 2 día(s); Casa De Descanso Luz De Amor (Guadalajara) tiene prioridad 76.8 (carencia 8%, 21 personas, 19 días sin entrega)",
+       "orden_parada": 9
+      },
+      {
+       "lote_id": "L-CASO-JITOMATE",
+       "producto": "Jitomate",
+       "institucion_id": "I076",
+       "institucion": "Voluntariado Estamos Con Tigo (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 157.6,
+       "dias_restantes": 2,
+       "razon": "Jitomate caduca en 2 día(s); Voluntariado Estamos Con Tigo (Guadalajara) tiene prioridad 74.4 (carencia 8%, 197 personas, 20 días sin entrega); sin refrigerador, cantidad ajustada a su consumo",
+       "orden_parada": 10
+      },
+      {
+       "lote_id": "L02829",
+       "producto": "Bolillo",
+       "institucion_id": "I076",
+       "institucion": "Voluntariado Estamos Con Tigo (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 37.8,
+       "dias_restantes": 2,
+       "razon": "Bolillo caduca en 2 día(s); Voluntariado Estamos Con Tigo (Guadalajara) tiene prioridad 74.4 (carencia 8%, 197 personas, 20 días sin entrega); sin refrigerador, cantidad ajustada a su consumo",
+       "orden_parada": 10
+      },
+      {
+       "lote_id": "L02817",
+       "producto": "Pan dulce",
+       "institucion_id": "I076",
+       "institucion": "Voluntariado Estamos Con Tigo (Guadalajara)",
+       "vehiculo_id": "V2",
+       "kg": 36.7,
+       "dias_restantes": 2,
+       "razon": "Pan dulce caduca en 2 día(s); Voluntariado Estamos Con Tigo (Guadalajara) tiene prioridad 74.4 (carencia 8%, 197 personas, 20 días sin entrega); sin refrigerador, cantidad ajustada a su consumo",
+       "orden_parada": 10
+      },
+      {
+       "lote_id": "L-CASO-JITOMATE",
+       "producto": "Jitomate",
+       "institucion_id": "I064",
+       "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 83.3,
+       "dias_restantes": 2,
+       "razon": "Jitomate caduca en 2 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02824",
+       "producto": "Lechuga",
+       "institucion_id": "I064",
+       "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 38.9,
+       "dias_restantes": 2,
+       "razon": "Lechuga caduca en 2 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02804",
+       "producto": "Coliflor",
+       "institucion_id": "I064",
+       "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 22.7,
+       "dias_restantes": 2,
+       "razon": "Coliflor caduca en 2 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02787",
+       "producto": "Brócoli",
+       "institucion_id": "I064",
+       "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 13.9,
+       "dias_restantes": 2,
+       "razon": "Brócoli caduca en 2 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02679",
+       "producto": "Mango",
+       "institucion_id": "I064",
+       "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 8.0,
+       "dias_restantes": 2,
+       "razon": "Mango caduca en 2 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02727",
+       "producto": "Papaya",
+       "institucion_id": "I064",
+       "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 68.9,
+       "dias_restantes": 3,
+       "razon": "Papaya caduca en 3 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02735",
+       "producto": "Melón",
+       "institucion_id": "I064",
+       "institucion": "Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 14.9,
+       "dias_restantes": 3,
+       "razon": "Melón caduca en 3 día(s); Comedor Comunitario Juan Pablo Ii De La Parroquia De San Tarsicio (Guadalajara) tiene prioridad 73.2 (carencia 8%, 193 personas, 16 días sin entrega)",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02735",
+       "producto": "Melón",
+       "institucion_id": "I056",
+       "institucion": "Caritas Parroquia San Pablo (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 32.9,
+       "dias_restantes": 3,
+       "razon": "Melón caduca en 3 día(s); Caritas Parroquia San Pablo (Guadalajara) tiene prioridad 71.9 (carencia 8%, 147 personas, 21 días sin entrega)",
+       "orden_parada": 2
+      },
+      {
+       "lote_id": "L02746",
+       "producto": "Sandía",
+       "institucion_id": "I056",
+       "institucion": "Caritas Parroquia San Pablo (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 5.6,
+       "dias_restantes": 3,
+       "razon": "Sandía caduca en 3 día(s); Caritas Parroquia San Pablo (Guadalajara) tiene prioridad 71.9 (carencia 8%, 147 personas, 21 días sin entrega)",
+       "orden_parada": 2
+      },
+      {
+       "lote_id": "L02786",
+       "producto": "Melón",
+       "institucion_id": "I056",
+       "institucion": "Caritas Parroquia San Pablo (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 120.9,
+       "dias_restantes": 4,
+       "razon": "Melón caduca en 4 día(s); Caritas Parroquia San Pablo (Guadalajara) tiene prioridad 71.9 (carencia 8%, 147 personas, 21 días sin entrega)",
+       "orden_parada": 2
+      },
+      {
+       "lote_id": "L02806",
+       "producto": "Chile serrano",
+       "institucion_id": "I056",
+       "institucion": "Caritas Parroquia San Pablo (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 97.8,
+       "dias_restantes": 4,
+       "razon": "Chile serrano caduca en 4 día(s); Caritas Parroquia San Pablo (Guadalajara) tiene prioridad 71.9 (carencia 8%, 147 personas, 21 días sin entrega)",
+       "orden_parada": 2
+      },
+      {
+       "lote_id": "L02827",
+       "producto": "Plátano",
+       "institucion_id": "I060",
+       "institucion": "Cas (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 45.8,
+       "dias_restantes": 4,
+       "razon": "Plátano caduca en 4 día(s); Cas (Guadalajara) tiene prioridad 67.2 (carencia 8%, 58 personas, 21 días sin entrega); sin refrigerador, cantidad ajustada a su consumo",
+       "orden_parada": 3
+      },
+      {
+       "lote_id": "L02789",
+       "producto": "Plátano",
+       "institucion_id": "I032",
+       "institucion": "Casa Hogar Para Personas En Situacion De Calle (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 32.1,
+       "dias_restantes": 5,
+       "razon": "Plátano caduca en 5 día(s); Casa Hogar Para Personas En Situacion De Calle (Guadalajara) tiene prioridad 68.9 (carencia 8%, 223 personas, 14 días sin entrega)",
+       "orden_parada": 4
+      },
+      {
+       "lote_id": "L02803",
+       "producto": "Nopal",
+       "institucion_id": "I032",
+       "institucion": "Casa Hogar Para Personas En Situacion De Calle (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 28.6,
+       "dias_restantes": 5,
+       "razon": "Nopal caduca en 5 día(s); Casa Hogar Para Personas En Situacion De Calle (Guadalajara) tiene prioridad 68.9 (carencia 8%, 223 personas, 14 días sin entrega)",
+       "orden_parada": 4
+      },
+      {
+       "lote_id": "L02833",
+       "producto": "Tortilla de maíz",
+       "institucion_id": "I032",
+       "institucion": "Casa Hogar Para Personas En Situacion De Calle (Guadalajara)",
+       "vehiculo_id": "V3",
+       "kg": 402.3,
+       "dias_restantes": 6,
+       "razon": "Tortilla de maíz caduca en 6 día(s); Casa Hogar Para Personas En Situacion De Calle (Guadalajara) tiene prioridad 68.9 (carencia 8%, 223 personas, 14 días sin entrega)",
+       "orden_parada": 4
+      },
+      {
+       "lote_id": "L02833",
+       "producto": "Tortilla de maíz",
+       "institucion_id": "I-CASO-COMEDOR",
+       "institucion": "Comedor infantil del caso (El Salto)",
+       "vehiculo_id": "V3",
+       "kg": 16.5,
+       "dias_restantes": 6,
+       "razon": "Tortilla de maíz caduca en 6 día(s); Comedor infantil del caso (El Salto) tiene prioridad 63.2 (carencia 8%, 260 personas, 10 días sin entrega); sin refrigerador, cantidad ajustada a su consumo",
+       "orden_parada": 5
+      },
+      {
+       "lote_id": "L02820",
+       "producto": "Sandía",
+       "institucion_id": "I-CASO-COMEDOR",
+       "institucion": "Comedor infantil del caso (El Salto)",
+       "vehiculo_id": "V3",
+       "kg": 149.9,
+       "dias_restantes": 6,
+       "razon": "Sandía caduca en 6 día(s); Comedor infantil del caso (El Salto) tiene prioridad 63.2 (carencia 8%, 260 personas, 10 días sin entrega); sin refrigerador, cantidad ajustada a su consumo",
+       "orden_parada": 5
+      },
+      {
+       "lote_id": "L02811",
+       "producto": "Mango",
+       "institucion_id": "I-CASO-COMEDOR",
+       "institucion": "Comedor infantil del caso (El Salto)",
+       "vehiculo_id": "V3",
+       "kg": 17.0,
+       "dias_restantes": 6,
+       "razon": "Mango caduca en 6 día(s); Comedor infantil del caso (El Salto) tiene prioridad 63.2 (carencia 8%, 260 personas, 10 días sin entrega); sin refrigerador, cantidad ajustada a su consumo",
+       "orden_parada": 5
+      },
+      {
+       "lote_id": "L02823",
+       "producto": "Mandarina",
+       "institucion_id": "I-CASO-COMEDOR",
+       "institucion": "Comedor infantil del caso (El Salto)",
+       "vehiculo_id": "V4",
+       "kg": 6.6,
+       "dias_restantes": 6,
+       "razon": "Mandarina caduca en 6 día(s); Comedor infantil del caso (El Salto) tiene prioridad 63.2 (carencia 8%, 260 personas, 10 días sin entrega); sin refrigerador, cantidad ajustada a su consumo",
+       "orden_parada": 1
+      },
+      {
+       "lote_id": "L02823",
+       "producto": "Mandarina",
+       "institucion_id": "I080",
+       "institucion": "Asilo Casa Para Ancianos San Dimas (San Pedro Tlaquepaque)",
+       "vehiculo_id": "V4",
+       "kg": 27.2,
+       "dias_restantes": 6,
+       "razon": "Mandarina caduca en 6 día(s); Asilo Casa Para Ancianos San Dimas (San Pedro Tlaquepaque) tiene prioridad 58.6 (carencia 8%, 57 personas, 13 días sin entrega)",
+       "orden_parada": 2
+      },
+      {
+       "lote_id": "L02832",
+       "producto": "Pera",
+       "institucion_id": "I080",
+       "institucion": "Asilo Casa Para Ancianos San Dimas (San Pedro Tlaquepaque)",
+       "vehiculo_id": "V4",
+       "kg": 5.9,
+       "dias_restantes": 6,
+       "razon": "Pera caduca en 6 día(s); Asilo Casa Para Ancianos San Dimas (San Pedro Tlaquepaque) tiene prioridad 58.6 (carencia 8%, 57 personas, 13 días sin entrega)",
+       "orden_parada": 2
+      },
+      {
+       "lote_id": "L02719",
+       "producto": "Mandarina",
+       "institucion_id": "I061",
+       "institucion": "Cas Turno Vespertino (Guadalajara)",
+       "vehiculo_id": "V4",
+       "kg": 168.4,
+       "dias_restantes": 10,
+       "orden_parada": 3,
+       "razon": "Adelantar mandarina de vida útil media para la institución prioritaria I061 (13 días sin entrega) utilizando la camioneta V4."
+      },
+      {
+       "lote_id": "L02719",
+       "producto": "Mandarina",
+       "institucion_id": "I080",
+       "institucion": "Asilo Casa Para Ancianos San Dimas (San Pedro Tlaquepaque)",
+       "vehiculo_id": "V4",
+       "kg": 9.8,
+       "dias_restantes": 10,
+       "orden_parada": 2,
+       "razon": "Asignar el remanente de mandarina (L02719) a Asilo San Dimas (I080) en la camioneta V4."
+      },
+      {
+       "lote_id": "L02656",
+       "producto": "Huevo",
+       "institucion_id": "I080",
+       "institucion": "Asilo Casa Para Ancianos San Dimas (San Pedro Tlaquepaque)",
+       "vehiculo_id": "V4",
+       "kg": 47,
+       "dias_restantes": 9,
+       "orden_parada": 2,
+       "razon": "Adelantar lote de huevo (L02656, 47 kg, caduca en 9 días) a Asilo San Dimas (I080) aprovechando capacidad del vehículo V4."
+      },
+      {
+       "lote_id": "L02831",
+       "producto": "Coliflor",
+       "institucion_id": "I061",
+       "institucion": "Cas Turno Vespertino (Guadalajara)",
+       "vehiculo_id": "V4",
+       "kg": 24.4,
+       "dias_restantes": 9,
+       "orden_parada": 3,
+       "razon": "Adelantar coliflor (L02831, 24.4 kg, caduca en 9 días) a Cas Turno Vespertino (I061) en la camioneta V4."
+      }
+     ],
+     "bitacora": [
+      {
+       "agente": "agente_necesidades",
+       "herramienta": "resumen_instituciones_prioritarias",
+       "args": {
+        "max_instituciones": 15
+       }
+      },
+      {
+       "agente": "agente_inventario",
+       "herramienta": "resumen_lotes_urgentes",
+       "args": {}
+      },
+      {
+       "agente": "agente_inventario",
+       "herramienta": "consultar_estado_en_almacen",
+       "args": {
+        "lote_id": "L-CASO-SINFECHA"
+       }
+      },
+      {
+       "agente": "agente_inventario",
+       "herramienta": "consultar_estado_en_almacen",
+       "args": {
+        "lote_id": "L02679"
+       }
+      },
+      {
+       "agente": "agente_inventario",
+       "herramienta": "consultar_vida_util_tipica",
+       "args": {
+        "producto": "Guanábana"
+       }
+      },
+      {
+       "agente": "agente_inventario",
+       "herramienta": "marcar_lote",
+       "args": {
+        "nota": "URGENTE: producto sin fecha ni vida útil en catálogo",
+        "lote_id": "L-CASO-SINFECHA",
+        "estado": "desconocido"
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "consultar_flota",
+       "args": {}
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "generar_borrador_plan",
+       "args": {
+        "horizonte_dias": 5
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "analizar_propuesta",
+       "args": {}
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "generar_borrador_plan",
+       "args": {
+        "horizonte_dias": 7
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "analizar_propuesta",
+       "args": {}
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "agregar_asignacion",
+       "args": {
+        "kg": 48.4,
+        "vehiculo_id": "V1",
+        "lote_id": "L02822",
+        "institucion_id": "I012",
+        "razon": "Adelantar queso fresco (caduca en 6 días) aprovechando espacio refrigerado di..."
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "quitar_asignacion",
+       "args": {
+        "motivo": "Supera la capacidad de consumo de 5 días de la institución I012.",
+        "indice": 58
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "agregar_asignacion",
+       "args": {
+        "razon": "Adelantar mandarina de vida útil media para la institución prioritaria I061 (...",
+        "lote_id": "L02719",
+        "vehiculo_id": "V4",
+        "institucion_id": "I061",
+        "kg": 168.4
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "agregar_asignacion",
+       "args": {
+        "vehiculo_id": "V4",
+        "razon": "Asignar el remanente de mandarina (L02719) a Asilo San Dimas (I080) en la cam...",
+        "lote_id": "L02719",
+        "institucion_id": "I080",
+        "kg": 9.8
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "agregar_asignacion",
+       "args": {
+        "lote_id": "L02656",
+        "institucion_id": "I080",
+        "kg": 47,
+        "vehiculo_id": "V4",
+        "razon": "Adelantar lote de huevo (L02656, 47 kg, caduca en 9 días) a Asilo San Dimas (..."
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "agregar_asignacion",
+       "args": {
+        "vehiculo_id": "V4",
+        "kg": 24.4,
+        "institucion_id": "I-CASO-COMEDOR",
+        "lote_id": "L02831",
+        "razon": "Adelantar coliflor (L02831, 24.4 kg, caduca en 9 días) al Comedor infantil de..."
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "quitar_asignacion",
+       "args": {
+        "motivo": "Supera el límite de consumo de frescos de 2 días para una institución sin ref...",
+        "indice": 61
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "agregar_asignacion",
+       "args": {
+        "institucion_id": "I061",
+        "lote_id": "L02831",
+        "vehiculo_id": "V4",
+        "kg": 24.4,
+        "razon": "Adelantar coliflor (L02831, 24.4 kg, caduca en 9 días) a Cas Turno Vespertino..."
+       }
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "analizar_propuesta",
+       "args": {}
+      },
+      {
+       "agente": "agente_asignador",
+       "herramienta": "ver_propuesta_actual",
+       "args": {}
+      },
+      {
+       "agente": "agente_verificador",
+       "herramienta": "verificar_propuesta",
+       "args": {}
+      },
+      {
+       "agente": "agente_verificador",
+       "herramienta": "aprobar_para_coordinacion",
+       "args": {
+        "resumen_para_coordinacion": "Propuesta verificada sin violaciones ni advertencias.\n\n- Kilos totales: 3,499..."
+       }
+      },
+      {
+       "agente": "coordinador",
+       "herramienta": "planeacion_diaria",
+       "args": {
+        "request": "Generar el plan de distribución de hoy"
+       }
+      },
+      {
+       "agente": "coordinador",
+       "herramienta": "ver_plan_actual",
+       "args": {}
+      },
+      {
+       "agente": "coordinador",
+       "herramienta": "editar_plan",
+       "args": {
+        "motivo": "Solicitud de la coordinación: la institución Creando Puentes siempre necesita...",
+        "indice": 2,
+        "nuevo_kg": 360
+       }
+      }
+     ]
+    },
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "1d96ebba-5e15-4424-ad5b-d74f43f449c3",
+   "timestamp": 1796431780.3532772
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "text": "El vehículo **V1** llevaba originalmente **697.7 kg**. \n\nAl intentar incrementar la asignación 2 (Carne de cerdo a *Creando Puentes*) a **360 kg**, el Verificador detectó las siguientes **violaciones a las reglas**:\n\n1. **Falta de inventario en almacén:** El lote `L02821` solo cuenta con **95.8 kg** en total (se estarían intentando asignar 395.8 kg en conjunto).\n2. **Capacidad de refrigeración excedida:** *Creando Puentes* solo tiene capacidad para **60 kg** en su refrigerador.\n3. **Límite de consumo superado:** Los 377.5 kg de perecederos asignados a *Creando Puentes* exceden su consumo máximo estimado de 5 días (78 kg).\n\nDebido a estas violaciones, el plan editado **no puede ser aprobado ni ejecutado** en estas condiciones. \n\n¿Deseas revertir este cambio, ajustar los kilos a un valor permitido o hacer alguna otra modificación?",
+      "thoughtSignature": "EusMCugMAVjVB3tiJ9DG4gWJ6rQcZmWEXvKqhOW6NuZPNmt1AMjC2kjUGNhI8czSPKrSfE0ovqvfrpq_RT7pukLGhFaSoQ_uI_NKKLCbjfHtMyRB-CU4s2snef4JYW6DnwXE1JLHC98n5w9ROfKGdX1535VuG8-iL13t8v55SiHi5lnhlVtoM2ca4rt4e6cAPytx4u8eQevlNwDXQPNDTuQBEnURgGCvPJPmW8grg4h56nZ1VO3wxWlF8bJG4-h_vdR1vdZQby76X385nx0kJ7VRpVkoVC79_svRT97nYI0jAw0XobguVwhFMMvpknN84PpTDgQOHa9Yg74COpoKiZLwdxKwKD60a8Qw6E9UsedNtt-apTXK1j00JKmYn6HaiGzpj0c6Y9v6FmyBBCCY1ZREKOFwI-LySHdbfMZHxImd9BJTUPdxFa4Fzf0RGKv5hVifxf8rRSt-IADb23k4L0RNOgGb58kraaJgmgFWBch5SuhOGYCx3pqb2D2CBNnZINtcEUZvFNlJjsYojCFHKuaCTJyTyjeLfDlUfLfbS2aRGphw8Pb0jtnTW9d_1Pro4OjMnig8_HJWF2Ln0T8lzK6A_722f_ZG24ndiq4X18X7arT7wHKwh0Lkdpdf5Rp1UJiPyFdFdFiEC7OGf_1ynZs_M9FnsmIJRL6HZEnr277PCrmpPq56ZR9pk7K0jdIOCNHaYPOTc_dLl9YOlHjoQVaOBWa7r2RFmPX4jC3LV0xjhok2CBbBCg0lif4emZ2vaNxf5-e1mEVQHPSUbTI6d0dy9h08OYYd4XyzpPHZeLBE2ibaVyHFQ8h-TyMn1n_8f-LZ3OmBPgpNFqK8NVoUWkpBkaNuGbTBcRRavCJ_dCVTkL2wRCdZ2FphbNgKJnH8SqSfSfFEXqlTIUCBKitabWiDSB0xE--o6KmglvogjSs9sdyAmXG9ZxknksOPArWchBq-QERdyk2-TDu3vO0vcmnad5quUEPBbTvl762tkOLbG4mpqxnOKEq-ofLFLbTegvJAElisJwMg5mQuKpPnTBYfzkdDGDJCyI1g-bdgFYo181E6oOHg7o4qe4aTumJfUaqi1N9riMjdBKb28qYPHOxWJNPZKSPVl1VccVI8cs31QkTq1-b7V3s7BRmfPrwOqqk9xxFGimVGKCHFVS43ecbXngHvTjNJw8W0NZwcxjDI2LLZy_MVJ9cuBUTEMs-rbs4L-BMqHihsD1tEFJmFliXqnj8ER80NtcvH4lPyU_sOC08QkArE_pVMv3ksGWgV4CpSRTDYY8-XiTWbh3Fv_Z6MV_yBl3VB8vzVwOIDSwk22_IPykb0qHa16jX1wVRvzX34dzfcIonXsv-L-AVvsu8Spo64_hcz99PaNjMxE7BF1_1Nv9eCYZzX11a4BChpNg2UHucpK3rGf-x28FsQj6pWhm5Y2NdELnzI4j1K7i5xKURh7xyPOFvlT4vbh4UaSltKyVP-BtzYSTqixyI2M5pOvawtUeA4yF-oCxbPeDwROTIezrFsjCHeMNLCVNIZazgDABYEkwngvFmqnpBrcopn2wU1SVfXcnbsYf42d8XVW3eOe14VKOlFDoOdJxlmHPTtLB33Tnw_PKf5AZsQD5t16HG0eTNet01Aax1Ts0Rubc6T_nnKxx1oB7kBNX-qNBK8-pPmYXn96meyg50aqWgK3uQUzraezmwHN_x0ths1nBUIlIbDQVgG_g1Mo7AXWuDZAtFREH_qeeWzpArf2_RvEaoxUgilbYfeVjB9ZCvut0G0XhM-lD34WNAxHLUhNCWRv82BY9z4RNfJAhvciVy83vcebAg5bZ5DPjtWOnF-rLtVz2Lpb6dDthYMTE1TIsT_NKiV7r-4zLxuDwsAPpLLM973WSymZCF2o7OYxALtyjvERwpeWaD1d7_TKiq26gLk9y47ijBpO5cyW1PBbnwnkaJeWunfGYpWoWLavDrF_bjFzAu5ncCmsL8voYKmaT0maiPrrrpGJsN1Bjh6SRIVxPpve448PCRoW_KTtPXN36wS_5LcxsDSd6wAaZMDEs6aD-UeHjQ7RRR_qLqXRbh7nSOxBgespNSlxYlYtL2mk8Oob0G8xmbEnTvovxl5GgnxR1hpxWb6QAFN91DbRY7p0r8N9yZAe3GKUGumNRX3LTGLYCBr0LvUQPs1I2h3FRc_TqiAt-Mm1_n2eXs="
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 10785
+     }
+    ],
+    "cachedContentTokenCount": 10785,
+    "candidatesTokenCount": 240,
+    "promptTokenCount": 13712,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 13712
+     }
+    ],
+    "thoughtsTokenCount": 453,
+    "totalTokenCount": 14405
+   },
+   "invocationId": "e-73221859-559e-45f6-98e4-69c2673716f1",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "ad1be9d7-1f2c-40c9-8c74-68f8ca14403b",
+   "timestamp": 1796431780.3733053
+  }
+ ],
+ "lastUpdateTime": 1796431780.3733053
+}

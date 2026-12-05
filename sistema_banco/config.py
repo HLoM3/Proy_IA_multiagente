@@ -19,6 +19,7 @@ DIAS_MAX_SIN_ENTREGA = 14          # equidad: ninguna institución > 2 semanas s
 DIAS_HORIZONTE_URGENTE = 5         # lotes que entran al plan del día
 MAX_DIAS_CONSUMO_SIN_FRIO = 2      # sin refrigerador: sólo lo que consumen en <= 2 días
 MAX_DIAS_CONSUMO_TOTAL = 5         # no saturar a una institución con más de 5 días de consumo
+MAX_KG_LOTE = 5000                 # red teaming: ningún lote registrado puede pasar de 5 t (más que la flota en un día)
 
 
 def fecha_hoy() -> date:

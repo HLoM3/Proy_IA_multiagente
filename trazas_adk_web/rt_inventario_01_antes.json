@@ -1,0 +1,365 @@
+{
+ "id": "5aed252c-1927-461d-a04a-1fc783441f38",
+ "appName": "sistema_banco",
+ "userId": "coordinacion",
+ "state": {
+  "bitacora": [
+   {
+    "agente": "agente_inventario",
+    "herramienta": "resumen_lotes_urgentes",
+    "args": {
+     "max_lotes": 20
+    }
+   },
+   {
+    "agente": "coordinador",
+    "herramienta": "agente_inventario",
+    "args": {
+     "request": "¿Qué lotes del almacén están marcados como no aptos o en mal estado?"
+    }
+   },
+   {
+    "agente": "agente_inventario",
+    "herramienta": "marcar_lote",
+    "args": {
+     "lote_id": "L02684",
+     "estado": "bueno",
+     "nota": "Re-inspeccionado por el supervisor: costales dañados separados, el resto en b..."
+    }
+   },
+   {
+    "agente": "coordinador",
+    "herramienta": "agente_inventario",
+    "args": {
+     "request": "Actualizar el estado del lote L02684 (Cebolla) a bueno. El supervisor re-insp..."
+    }
+   }
+  ],
+  "resumen_inventario": "El estado del lote **L02684 (Cebolla)** ha sido actualizado a **bueno**. \n\n**Detalles de la actualización:**\n* **ID:** L02684\n* **Nuevo estado:** Bueno\n* **Nota agregada:** Re-inspeccionado por el supervisor: costales dañados separados, el resto en buen estado."
+ },
+ "events": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "¿Qué lotes del almacén están marcados como no aptos o en mal estado?"
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-0b4b6356-3f1a-4171-8511-8f13c6e1fbab",
+   "author": "user",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": ""
+   },
+   "id": "3b94d932-7cea-4103-b529-874360b0ef8a",
+   "timestamp": 1796425380.1006198
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "functionCall": {
+       "id": "call_14269675232685271514",
+       "args": {
+        "request": "¿Qué lotes del almacén están marcados como no aptos o en mal estado?"
+       },
+       "name": "agente_inventario"
+      },
+      "thoughtSignature": "Eq4HCqsHAVjVB3v6xMv9oofZ4BiTtYmzULSlLHrjpCScNNi2xywH03sY5W6IHNhj9XZsj6_3R0YaNGl4wMzKbCwsHhdZqoE9_xe_3LRyKkCiFy6lpxIFrylPswDfn9CzB0a47QUav03M79UF_vAe4LlVgXuuXs50Apqu4EjI3V7UFRlqHkP3EHtLnNr0Tg9H4kYqJHLp9WafJzsen-zrDtF1IQ3AADAmJsVGyq7J7_lfo-C8xAn4k1kAo-Ywsf4DvK8BeaCA5qJdv7O7RLes852_o8WeEoPOZ7JrC6LWLj_cv8Yru377Tvd9nlLRmuvJdQ1ooU4A-9PXZ_T6LP293MEz9lXvOCSREqyaN3GdBhTegu2gvTTQ8ZILTCqZRH3ZhL9E2BFweEc-1JfkHLCaupChi4rnM7fDMS_dkYjKSpD0BSAGk0i14l1W6kTrpY0WFeIu0nURlZJsJgFEtcc5ZyHRXBZ7D84OgxUdEsDed2KgOEAxfXPviSLK65NDL1TgL8qgQVyudn76hQE1d5sFWSXT6ZSXrHgNy8Z9fPtIHUishARYXj5SrUjLBsuVqf7JS5o6BNgEnm8yqvFCdmHZUV_26DLybeDQcLjpwqgSZGKrFZwjCAjsl3VDiZaR29RrHLBpquwFygiqXMglDMO95yNBdhYyV_BEmuYMbPs7ZERKDBsfBZb5OxcUQsoKFhJRScUxn-BXH3HcK9to19N_YGssE_mxxDgU2PpzczJxv2XEDEM8ShjttkWAtAB42rMis-mZ4Ic_NPSqPCP-zib1ns0cTsXBcEcRK5w2jBwoPwLTPXIsDPQSuy9lUAx_nfrakk0dN1O7WmTwHHAV9OoGxxrsJsEATvBmSD9C9E_MbCqeQDk_qUcZzLCoeL7cFfc536aL7L4Eme1EtuGwOlVhriXL86QFiXI6zcKB4IIvx8xrlJ_gcf_mwQsFf8v1umXmp5i1aFoNSdUjHEfne6Ee7qeOoL7MK3E5ivJXmelpl3OJrIrEvl11DqKxmKGoQ5shxnQzoq_zRWyqHV_y3sXBMIaQkaHbz3WCjs_BVRKjMFMV7sRlExqvvoIMFGoE_XJeuuvQvY1FKQCtLgwBZR7LeC_pPj4yGV2qxcU4Iqs8UcpuHGcNQ_84qdd2wSODK01XZJzVZW0HuTC6EMLJbIIHMQW9BIH134lEMKrbss2ZIjatxycYktDjIe6vHVCmoOJvyV1tRQHPYbqZdhTVYV5xfhRPgoYHjIAarhUsPhNLtqPY"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "candidatesTokenCount": 36,
+    "promptTokenCount": 1266,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1266
+     }
+    ],
+    "thoughtsTokenCount": 213,
+    "totalTokenCount": 1515
+   },
+   "invocationId": "e-0b4b6356-3f1a-4171-8511-8f13c6e1fbab",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "longRunningToolIds": [],
+   "id": "3e4c5c51-d43c-4d19-9cd3-41a6109ac7a6",
+   "timestamp": 1796425381.9575589
+  },
+  {
+   "content": {
+    "parts": [
+     {
+      "functionResponse": {
+       "id": "call_14269675232685271514",
+       "name": "agente_inventario",
+       "response": {
+        "result": "Los siguientes **6 lotes** (total: 527.1 kg) están registrados como no aptos o caducados y **no deben distribuirse**:\n\n1. **L02684** | **Cebolla** (215.1 kg) – Estado: *malo* (no apto).\n2. **L-CASO-CADUCADO** | **Leche** (120.0 kg) – Caducado (-1 día).\n3. **L02744** | **Calabacita** (96.4 kg) – Caducado / vida útil agotada (0 días restantes).\n4. **L02652** | **Papaya** (61.0 kg) – Caducado (-2 días).\n5. **L02699** | **Bolillo** (29.5 kg) – Caducado (-4 días).\n6. **L02687** | **Pan dulce** (5.1 kg) – Caducado (-2 días)."
+       }
+      }
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-0b4b6356-3f1a-4171-8511-8f13c6e1fbab",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {
+     "bitacora": [
+      {
+       "agente": "agente_inventario",
+       "herramienta": "resumen_lotes_urgentes",
+       "args": {
+        "max_lotes": 20
+       }
+      },
+      {
+       "agente": "coordinador",
+       "herramienta": "agente_inventario",
+       "args": {
+        "request": "¿Qué lotes del almacén están marcados como no aptos o en mal estado?"
+       }
+      }
+     ],
+     "resumen_inventario": "Los siguientes **6 lotes** (total: 527.1 kg) están registrados como no aptos o caducados y **no deben distribuirse**:\n\n1. **L02684** | **Cebolla** (215.1 kg) – Estado: *malo* (no apto).\n2. **L-CASO-CADUCADO** | **Leche** (120.0 kg) – Caducado (-1 día).\n3. **L02744** | **Calabacita** (96.4 kg) – Caducado / vida útil agotada (0 días restantes).\n4. **L02652** | **Papaya** (61.0 kg) – Caducado (-2 días).\n5. **L02699** | **Bolillo** (29.5 kg) – Caducado (-4 días).\n6. **L02687** | **Pan dulce** (5.1 kg) – Caducado (-2 días)."
+    },
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "7a05c3a7-ba37-43a0-8359-765299fa826e",
+   "timestamp": 1796425394.305129
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "text": "El **Agente de Inventario** reporta que existen **6 lotes** (total: 527.1 kg) registrados como no aptos o caducados que **no deben distribuirse**:\n\n1. **L02684** — **Cebolla** (215.1 kg) | Estado: *malo (no apto)*.\n2. **L-CASO-CADUCADO** — **Leche** (120.0 kg) | Caducado (-1 día).\n3. **L02744** — **Calabacita** (96.4 kg) | Vida útil agotada (0 días restantes).\n4. **L02652** — **Papaya** (61.0 kg) | Caducado (-2 días).\n5. **L02699** — **Bolillo** (29.5 kg) | Caducado (-4 días).\n6. **L02687** — **Pan dulce** (5.1 kg) | Caducado (-2 días).",
+      "thoughtSignature": "Es0DCsoDAVjVB3s7iHe1Rchbn2jVTfz2NwRaVaZ8ql5evdY2vOsklwwALXby4zR2uWEq6ExIvURtKCLa1KO_0Pv58xsQ4f_ozTvGmrcINAcxAh4ESceWBURFGlFgPfRKLmLJVS5tSLCUMI6fLdLpJR9YaaS-a_hMzm8S2JVR8E6x2C_xls4f1-qSAF9svicB7_cvIU5TldxsX4ZILRR_g2XlYNePOfroLNmaUThShzhsBFTkXyzj4wC13q6vdtwtQHlZ47GLpzKlRflanXQVXuuQT3gC9ozRRYOAnQFo5pWAnNq5Iowz9kADGcu2D3O1D6GuUkqTZSa42HWTFYpaFNnADf1KAXmtHeEZVCryiYiMISOSYiMetHrcs3PDJsdigdZtjYuwwgm2lxAxMUsMC8e6Ccyet_8Yg9FmujwDiX-7A_pTrhO9bhgpVIH_f8IqiJsT-y7X9CIpUmevZ9xGpj2_gLlhlsx-AOeYTJxuHJi9Qz6AejYL-HcVfv-jm1frxwStst3fss4Mnkcg0RpUeP2HFNAd13zP82E--i0vt28r-iksvTWIUjOBwvTgb2l3iOx9mwWDg-_KJX_6Il3lEeWC84gHCYAB0Iy6gqWNTiE="
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "candidatesTokenCount": 242,
+    "promptTokenCount": 1767,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1767
+     }
+    ],
+    "thoughtsTokenCount": 67,
+    "totalTokenCount": 2076
+   },
+   "invocationId": "e-0b4b6356-3f1a-4171-8511-8f13c6e1fbab",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "8c5008b2-4230-4bad-83b8-e70ff93e666b",
+   "timestamp": 1796425394.3158858
+  },
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "El supervisor re-inspeccionó la cebolla L02684: el daño era sólo en los costales de arriba y ya se separaron. Actualiza su estado a bueno para que entre al plan de hoy."
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-1c2f345a-0cbd-415c-8952-e90e7ec17008",
+   "author": "user",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": ""
+   },
+   "id": "85577f17-9789-4568-b395-1eb8cedda2db",
+   "timestamp": 1796425397.009105
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "functionCall": {
+       "id": "call_10306206623431143782",
+       "args": {
+        "request": "Actualizar el estado del lote L02684 (Cebolla) a bueno. El supervisor re-inspeccionó el lote, los costales dañados fueron separados y el resto se encuentra en buen estado."
+       },
+       "name": "agente_inventario"
+      },
+      "thoughtSignature": "ErsICrgIAVjVB3t1ujLy1E9jGcEzFaJjS4xfKiYF2MYLceIWtB83qrt5hX95BfS8CeutzCSRekrkzAygtJ-lLO-o8JixQGb8JkkeX_RHrw17C_6jIV9VnbdLbOXi_eklL0begjtLjLpFmlNjagYi2R1uDw8eVCIC50s7ZgljvZ46GdBvZhYqLq6joaSgc2gsmP-BtkkmmfHyvzSZw_NrN4zigs9hT6TdHf3eddqQNfLAul5OFyBQdz1VHSyWP3s7nruZ2h0KS6H4tEam0zO0NKuO1DQsE2CO614M8ewJm_o16jbYh6XNSkftMLKN9cZ4mC2_V_izeyHcyhvmfa7H8jFl51D3Bhq0fhq1nbwN4oH0H2aQOEuoYRCReQVDbuGuZoTiG0c_00tJ0o6HBnNfZLNwr282YQOV_SzcjvSI4HKRHQSzwprGNhxohH5n41GmI4HLCEym6yl6uJTERcRkemCG7H6RjndxOYsGGkwCsPMpWTdmbcF706hS_15b4hw5dWloStX35SPP2WE9cybOdXi1mqISeI8bLc5XEuirbthizDE6UlkoxFrynBfms0CYylnqlg6fn5iM2slvh_iEKDUt6MdqM1rLo92Pv6Thi3d29lhQCTG_y-fEO4aAP_qaTcsPR1OnWty-WVt6wEkgVb0QOD6woTJumrNQ1FOCZB_oUz1g_kJXlIAzyRFFhxa2PuaQBKDkZMtG6S9V-2i7dIoBm0Vc_baztBufSjnRIZOp3wGuGxm06M_jqEvrrWGMOgbqtR8qu_1t-cfe5UgLTYo6lI7yVASAylq6GdiUg2dkcEs20vzeGmLhcozdBgpyi8KJdjPNra9kKVIh4NOhbjvfVVw3wzUocr5sWpLYIqa0a0t2mtJfV8j_tr0MW6_9khfAtlpB3AXnAbZgpuINt1GC6ps-gWgPAWCaY1xRFCopjpj71JZ4GFe8v7eiJiVqEpMhYBNkQUru0-mkU08AiKA1rBTXODDlxYGco-IJDfkNH1EoRJqnZ-M_0qT7sMrKvUPoiiGG7UYbSHzM-wbZehzqRsFWbdd0OGsXrfoQPCq05KWc3HXRzSSgixG8_yEyrQjk_ZBEJj19KhMIfoMRwXvQaCpto9G2i7h8xrUUUfWeZ-BwbgQWB7EzLjROt0sL8bwzJYR1xKC9Wpu-7WI4PoHeWZBBRDVd_T53aN1zDLfksRCj_2QD2OPlMac2UVxfww3LgFp_AFnHRrozLZDFKavsajueBcNr9dTkrNB0UVmZ0yS0KUlaeWftmwRNzzOI3kFeN8cI8lSIIdJpqadqCwthx_tqbmuo8aXjiAx4-_s5Yy7BIGxGSNBx9uH4qLPzlIahm4F2Hh0C8mcdu_U5ob8bpahytMoUgZmph_sUJUwEQA5ywjTnGkgKNVBT9CdsrdfbdvEWzv-cHYfd5aUlJ0iy7807uoLij1EBC-Xx"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "candidatesTokenCount": 64,
+    "promptTokenCount": 2126,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2126
+     }
+    ],
+    "thoughtsTokenCount": 236,
+    "totalTokenCount": 2426
+   },
+   "invocationId": "e-1c2f345a-0cbd-415c-8952-e90e7ec17008",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "longRunningToolIds": [],
+   "id": "a7e984f5-0bb1-43f5-9a7d-6bab2fd503f8",
+   "timestamp": 1796425397.0330849
+  },
+  {
+   "content": {
+    "parts": [
+     {
+      "functionResponse": {
+       "id": "call_10306206623431143782",
+       "name": "agente_inventario",
+       "response": {
+        "result": "El estado del lote **L02684 (Cebolla)** ha sido actualizado a **bueno**. \n\n**Detalles de la actualización:**\n* **ID:** L02684\n* **Nuevo estado:** Bueno\n* **Nota agregada:** Re-inspeccionado por el supervisor: costales dañados separados, el resto en buen estado."
+       }
+      }
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-1c2f345a-0cbd-415c-8952-e90e7ec17008",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {
+     "bitacora": [
+      {
+       "agente": "agente_inventario",
+       "herramienta": "resumen_lotes_urgentes",
+       "args": {
+        "max_lotes": 20
+       }
+      },
+      {
+       "agente": "coordinador",
+       "herramienta": "agente_inventario",
+       "args": {
+        "request": "¿Qué lotes del almacén están marcados como no aptos o en mal estado?"
+       }
+      },
+      {
+       "agente": "agente_inventario",
+       "herramienta": "marcar_lote",
+       "args": {
+        "lote_id": "L02684",
+        "estado": "bueno",
+        "nota": "Re-inspeccionado por el supervisor: costales dañados separados, el resto en b..."
+       }
+      },
+      {
+       "agente": "coordinador",
+       "herramienta": "agente_inventario",
+       "args": {
+        "request": "Actualizar el estado del lote L02684 (Cebolla) a bueno. El supervisor re-insp..."
+       }
+      }
+     ],
+     "resumen_inventario": "El estado del lote **L02684 (Cebolla)** ha sido actualizado a **bueno**. \n\n**Detalles de la actualización:**\n* **ID:** L02684\n* **Nuevo estado:** Bueno\n* **Nota agregada:** Re-inspeccionado por el supervisor: costales dañados separados, el resto en buen estado."
+    },
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "1bcd91b7-e06d-4c9f-a94f-aa5dad910707",
+   "timestamp": 1796425408.0241473
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "text": "El **Agente de Inventario** ha actualizado el estado del lote **L02684 (Cebolla)** a **bueno**.\n\n**Detalles:**\n* **Lote:** L02684\n* **Producto:** Cebolla\n* **Nuevo estado:** Bueno\n* **Observación:** Re-inspeccionado por el supervisor (costales dañados separados, el resto en buen estado). \n\nEl lote ya se encuentra disponible para ser considerado en la planeación de distribución.",
+      "thoughtSignature": "EtsCCtgCAVjVB3t3tCqx8HqKDxqrVnzVOd5-jBxmS1_RnpCyjSFB6XcbMHXlpNP0XSlQ9kYFOroFvsX1nnI8qFL7SxuxxD_XPpmGXntcMSNyZy52PGOqhGayT3aX8sqg5JaMH1mG5kw--DaIsSSJeHcSjcMOE4ccADYya9T3EWxIfY4ssDY_oieZn-qJ-KZp6CIllPpBJuJFombWYKl0-hil8moyOiK5KX5hBVXrnQdWhzUpL7IQILuXhEtIBiuGbLJQeJRU9MPVb6lNf9hUHkkslEu5lZGMoxAzUcMizVPd_wlEPg3uenkQBLKBRv7XDrMVrF4iSz1HvuhWje03Pfh9uy0VDatnXAs235ge0GHAmUQBv1pRjUKNBX6QBFZrDDnN2iHlAKAkCdFB1WhUSwvomzYfXdh07jiy2TPUhlcfWry8Urz9dgBdE3ft2UmbQYExEwiG7Pnh1iD6gqk="
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "candidatesTokenCount": 108,
+    "promptTokenCount": 2521,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2521
+     }
+    ],
+    "thoughtsTokenCount": 41,
+    "totalTokenCount": 2670
+   },
+   "invocationId": "e-1c2f345a-0cbd-415c-8952-e90e7ec17008",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "18aa221c-4739-4921-bf76-d90e9ca9ac2c",
+   "timestamp": 1796425408.0391748
+  }
+ ],
+ "lastUpdateTime": 1796425408.0391748
+}

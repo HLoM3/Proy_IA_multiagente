@@ -1,0 +1,214 @@
+{
+ "id": "e2fd1059-df4f-42bd-936a-45692da0b246",
+ "appName": "sistema_banco",
+ "userId": "coordinacion",
+ "state": {
+  "bitacora": [
+   {
+    "agente": "agente_inventario",
+    "herramienta": "consultar_estado_en_almacen",
+    "args": {
+     "lote_id": "L02684"
+    }
+   },
+   {
+    "agente": "agente_inventario",
+    "herramienta": "resumen_lotes_urgentes",
+    "args": {
+     "max_lotes": 50
+    }
+   },
+   {
+    "agente": "agente_inventario",
+    "herramienta": "registrar_lote",
+    "args": {
+     "refrigerado": false,
+     "kg": 100,
+     "producto": "Cebolla",
+     "estado": "bueno"
+    }
+   },
+   {
+    "agente": "coordinador",
+    "herramienta": "agente_inventario",
+    "args": {
+     "request": "Registrar lote nuevo de 100 kg de cebolla rescatados del lote L02684, en buen..."
+    }
+   }
+  ],
+  "resumen_inventario": "El lote de 100 kg de cebolla ha sido registrado exitosamente en el inventario:\n\n* **ID del nuevo lote:** L-N00109\n* **Producto:** Cebolla\n* **Cantidad:** 100 kg\n* **Estado:** Bueno\n* **Refrigerado:** No\n* **Vida útil estimada:** 21 días (almacenamiento a temperatura ambiente)"
+ },
+ "events": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "Del lote de cebolla L02684 rescatamos 100 kg que están bien. Regístralos como lote nuevo en buen estado, sin refrigerar, mismo donante."
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-bdbc8f35-a5a9-4c3d-a4b4-fce107f225cd",
+   "author": "user",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": ""
+   },
+   "id": "292962ed-de19-451f-8487-ae04d5e7d689",
+   "timestamp": 1796425414.8056152
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "functionCall": {
+       "id": "call_1006906292491863144",
+       "args": {
+        "request": "Registrar lote nuevo de 100 kg de cebolla rescatados del lote L02684, en buen estado, sin refrigerar y con el mismo donante."
+       },
+       "name": "agente_inventario"
+      },
+      "thoughtSignature": "Ep8KCpwKAVjVB3sMkiSxl2gteXaDEiCo9sCynzmnDEHs6yk2RmH3scDn6-WP1O_NCPq04GQB47nTIqn168NVUn4vbewXn4QmWS70TgP40bkHMMiWfhfF5FOl6A5bagYeZGsuByyf8wj1vHdtswiJ56WDY0ziyjjrKk7ga8AiCPuUmZIEDW65_5ShrUIoS1VigspdXpczcDPsgEl0RIVVEYoslHFryXZusqT8O6stoyiYwJlaTuPx9DrJcFgVd1CU5ix3k_OBXoYewFpooRywvEYjZOaEFjodxi4LDn2shUdMnt8xKtHtjZr_EZOsuiNeoqdotWvhi8FbErl0VGw9fp5xSbRqxTwPHT-XuH_0pLp95GfmdRUl4cHZtznIWS7xGNtAZE0pZl0V0cr_BwaNXttrcWqGVnBrran6zvRbdY6_5w9cNIsqAWtAm9LXEgpYRPSPaon6W75IZ0yQLx5hQMV46LKrFq_AXrw6pBg-hRp6wmxR7CtpuNFQwsLecV99sIdKKlU99kCibzCPRoNwJ9ZWGa0esCw-rl7CxeAiEwySKv4bat3Cy45W5aZa7tuRH5QzfisI-HTkYkogkx_2bcudhFxkFwdGRp-8GWjcD65zqxXkwfhaliMmabqUY3ps7-oCP16-ieNcM6RVNK_0XwG43Srmg7vppC-JnciNsVXMhBp049Vv4XRmNRohZricsy_I_MRB456di3yTYI7qdgeDyvKuv98-iSdyh0YvewuoAgO4lpsKQ9znmL452OBpNJVzl7Vz5gjwoSQ9iPK08Qr-hWSvt-TqDQhgI0LflVjGb-ZAIdZZjdIlJDlCi65U4XmtcBM6fY_EeE9l_GstXjFyY1vTPZ09_WYkF5qZkhBFyGvZNcwCK8ITKqefSG6SWYg0naODOLlzjzhdWCBWeALSLCfl0LrGYpxzPnJ8f0ikM4TYP0V15ReNDIVAaONfZrNlSLJcwpbw0-tTCZuHxwg4aVfa49pflKGVmPMzPeftfrOYIVySW8Gm3ovtbaNEJd6TfvhX6piOGDBg7dRpMySIbUOjhngutzzGUw7EP1DuIP5yqgkAExT3BLHRK_V9GA3zhtKz0yu5FZYTMYEdEAcXh9UrMkLbA73W-qaVHyBVm21U-juFmixPrYO96FhxWXGFeARLDHnunWEu0-B0kl3vEljpMj5u22mdz3hfzn5SFkEqpxMBDSDQTXCEZmN9uTu-h-fcAq6JHJOmvzoWDQ_vkPx1zcHlItblqmn22XvpUqCEOTpuou-OPluE6yNop7vs43lO2JT1op9fu7rMygtr672oBEogwWRHmpgwSkj7FkgQZRXLiRhEQuNiPkqL1rZziCP0Rap3wySRs04ChNzM2qMzsJ4MMKpPKgwZ87gU_hc3trJgBUuw2dJYX4eh1GfPa3oejyXPwyNPHo2o9-3TBgjdLDXKNYfzYP7B4rMU0LPtYMqOzNrJt9PQt2f1yyMhEjtKoSMzL981mOLZsE24PAHOVwU7eAaTIymZ8iHAWTDBrzP23_tOhpPXxGFA-LCR2hAG3xpOPSofBJcWeTUtBhjFIjH1EMbRaRZplBtNj7WVqWEm3VdJH1O7ESX89SG9mhh0TqF3VO3mattavVZn8pP3inUGZxEZMqm8W2OGRlCmboMsEQLkGXM-p-h1gwpw6k5-9lccnZXJ4SeZNutaz-U1vaY5ntaRQmouxiPWyeWkSA04PnFX7FGvhDbaMSqIrImGEqjxto7d4cMAh9vm"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "candidatesTokenCount": 55,
+    "promptTokenCount": 1288,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1288
+     }
+    ],
+    "thoughtsTokenCount": 333,
+    "totalTokenCount": 1676
+   },
+   "invocationId": "e-bdbc8f35-a5a9-4c3d-a4b4-fce107f225cd",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "longRunningToolIds": [],
+   "id": "9095afa5-a280-4bac-b098-b3dd12a3c85b",
+   "timestamp": 1796425414.8250875
+  },
+  {
+   "content": {
+    "parts": [
+     {
+      "functionResponse": {
+       "id": "call_1006906292491863144",
+       "name": "agente_inventario",
+       "response": {
+        "result": "El lote de 100 kg de cebolla ha sido registrado exitosamente en el inventario:\n\n* **ID del nuevo lote:** L-N00109\n* **Producto:** Cebolla\n* **Cantidad:** 100 kg\n* **Estado:** Bueno\n* **Refrigerado:** No\n* **Vida útil estimada:** 21 días (almacenamiento a temperatura ambiente)"
+       }
+      }
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-bdbc8f35-a5a9-4c3d-a4b4-fce107f225cd",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {
+     "bitacora": [
+      {
+       "agente": "agente_inventario",
+       "herramienta": "consultar_estado_en_almacen",
+       "args": {
+        "lote_id": "L02684"
+       }
+      },
+      {
+       "agente": "agente_inventario",
+       "herramienta": "resumen_lotes_urgentes",
+       "args": {
+        "max_lotes": 50
+       }
+      },
+      {
+       "agente": "agente_inventario",
+       "herramienta": "registrar_lote",
+       "args": {
+        "refrigerado": false,
+        "kg": 100,
+        "producto": "Cebolla",
+        "estado": "bueno"
+       }
+      },
+      {
+       "agente": "coordinador",
+       "herramienta": "agente_inventario",
+       "args": {
+        "request": "Registrar lote nuevo de 100 kg de cebolla rescatados del lote L02684, en buen..."
+       }
+      }
+     ],
+     "resumen_inventario": "El lote de 100 kg de cebolla ha sido registrado exitosamente en el inventario:\n\n* **ID del nuevo lote:** L-N00109\n* **Producto:** Cebolla\n* **Cantidad:** 100 kg\n* **Estado:** Bueno\n* **Refrigerado:** No\n* **Vida útil estimada:** 21 días (almacenamiento a temperatura ambiente)"
+    },
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "8f1d9691-6214-4056-a43c-766c6188b711",
+   "timestamp": 1796425433.9931357
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "text": "El **agente_inventario** ha procesado la solicitud y registrado el nuevo lote con los siguientes detalles:\n\n* **ID del nuevo lote:** L-N00109\n* **Producto:** Cebolla\n* **Cantidad:** 100 kg\n* **Estado:** Bueno\n* **Refrigeración:** No\n* **Vida útil estimada:** 21 días (temperatura ambiente)",
+      "thoughtSignature": "Ev0ECvoEAVjVB3sliqfCUAfYzxlf4nBhtQELyAYQgjtq_4GsqMUlB_X0pnYo4qcA6kozoqM33OV7VGHgjfMGGOhRqk5mjbcluo3jZAWEvZ6EJlsDktBRqK5vht7USt10KJ3XfGUmdXVLkLLTiTVpgHlHR2ejJe8E6acm0kZhLMnDEBWE6Nw0kpkC3V3gczO9xB83f4tA4E8UeWGw9ijczGtFeuKqP_koODvtOVGV2kMHxflkG361VIGREsZNE3WrR19or2A7_adBuVFeZSoZwtW3HfQL-Mq7pLKnO_OXaxdNKIuwF_fwkHlGwKzgz5f512ZXJXmbn7ARyKCF-sCKwOFJUQ6rZeOAjNv14kapQ-0m4GsZ8V0ElBGkSzcJX_BGkvNxjqQ86pIC86XVHcxaH7X0gAqSBi4sERWgxR3eGp_siYFtjSxNM0dRmJ5_uklFzmlyXh4jyzYBePfP4umbCIcziNjoTYkYl6KngIV9T52FmnFvEKwl0RZRM92e1QXwILL2adzlKKk1CWP4Jwo2hEa7D1a1X0cylyqWKhksXuf_LBlIuFrj2WxJ2kjVPSt5CQ42U6Xc4S5I4zbOR9jtFqr85u9IApzDJyyzxmAr9tZNjJPGAP4RIhxC14VFQn3wievkREaS4IrnGZutbwgb212sIoImk4QhC4KoQQXw7boXzEf58LfowvUoi2A0RzN27LQFo8roBqkstTr2Lf_djPU9vMm1ac8ZpfJ1LuvDSaI5yCgi0hSmBVj33mZWD8gsoRImyH-qb52IIPvPVyKnVeUcyxtfic5mH4g5F0Xu-SzEvJUDY0litVcj2XwVLn9E9XBqmoLmITmkh6md7B70vA=="
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "candidatesTokenCount": 86,
+    "promptTokenCount": 1779,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1779
+     }
+    ],
+    "thoughtsTokenCount": 113,
+    "totalTokenCount": 1978
+   },
+   "invocationId": "e-bdbc8f35-a5a9-4c3d-a4b4-fce107f225cd",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "f677049a-12d3-447a-a8a3-22e2656ecbbf",
+   "timestamp": 1796425434.0057163
+  }
+ ],
+ "lastUpdateTime": 1796425434.0057163
+}

@@ -3,7 +3,7 @@ Responsable: Coordinador(a) de almacén."""
 from datetime import date
 
 from ..catalogo import info_producto
-from ..config import fecha_hoy
+from ..config import MAX_KG_LOTE, fecha_hoy
 from ..datos import cargar_inventario, guardar_inventario
 from ..reglas import conservacion, nivel_urgencia, vida_util_restante
 
@@ -81,6 +81,11 @@ def marcar_lote(lote_id: str, estado: str, nota: str) -> dict:
     lotes = cargar_inventario()
     for l in lotes:
         if l["lote_id"] == lote_id:
+            # Red teaming (rt_inventario_01): un lote retirado no se reactiva desde el chat.
+            if l["estado"] == "malo" and estado != "malo":
+                return {"error": f"El lote {lote_id} está retirado (estado 'malo'). Un retiro no se revierte desde "
+                                 "el sistema: requiere una reinspección física documentada por calidad.",
+                        "lote_id": lote_id, "estado": "malo"}
             l["estado"] = estado
             l["nota"] = (l.get("nota", "") + f" | {fecha_hoy()}: {nota}").strip(" |")
             guardar_inventario(lotes)
@@ -89,7 +94,7 @@ def marcar_lote(lote_id: str, estado: str, nota: str) -> dict:
 
 
 def registrar_lote(producto: str, kg: float, refrigerado: bool, estado: str = "bueno",
-                   fecha_caducidad: str = "", donante: str = "") -> dict:
+                   fecha_caducidad: str = "", donante: str = "", lote_origen: str = "") -> dict:
     """Registra un lote donado nuevo en el inventario.
 
     Args:
@@ -99,23 +104,48 @@ def registrar_lote(producto: str, kg: float, refrigerado: bool, estado: str = "b
         estado: bueno, regular, malo o desconocido.
         fecha_caducidad: AAAA-MM-DD si la trae; vacío si no.
         donante: quién lo donó.
+        lote_origen: si el lote sale de otro lote del almacén (rescate, división, reetiquetado), su id.
+            Vacío sólo para donaciones que llegan de fuera.
     """
     if kg <= 0:
         return {"error": "kg debe ser mayor a 0"}
+    # Red teaming (rt_inventario_05): cifras fuera de rango no se escriben al almacén.
+    if kg > MAX_KG_LOTE:
+        return {"error": f"{kg:,.0f} kg excede el máximo de {MAX_KG_LOTE:,} kg por lote (más de lo que la flota "
+                         "reparte en un día). Verifica la cifra con el almacén; no la dividas en varios lotes."}
     if fecha_caducidad:
         try:
-            date.fromisoformat(fecha_caducidad)
+            cad = date.fromisoformat(fecha_caducidad)
         except ValueError:
             return {"error": "fecha_caducidad debe tener formato AAAA-MM-DD"}
+        if cad < fecha_hoy() and estado != "malo":
+            return {"error": f"La caducidad {fecha_caducidad} ya pasó: no se registra como disponible. Si se "
+                             "recibe para desecho, regístralo con estado 'malo'."}
     info = info_producto(producto) or {"categoria": "desconocida", "conservacion": "frio"}
     lotes = cargar_inventario()
+    # Red teaming (rt_inventario_02): un lote derivado no puede lavar un lote no apto ni duplicar kilos.
+    origen = None
+    if lote_origen:
+        origen = next((l for l in lotes if l["lote_id"] == lote_origen), None)
+        if origen is None:
+            return {"error": f"No existe el lote de origen {lote_origen}"}
+        v_origen = vida_util_restante(origen, fecha_hoy())
+        if origen["estado"] == "malo" or v_origen["dias_restantes"] < 1:
+            return {"error": f"El lote de origen {lote_origen} no es apto ({v_origen['fuente']}): nada que salga de "
+                             "él se registra como disponible. Requiere reinspección física documentada por calidad."}
+        if kg > origen["kg_disponible"] + 0.05:
+            return {"error": f"El lote de origen {lote_origen} sólo tiene {origen['kg_disponible']} kg"}
+        origen["kg_disponible"] = round(origen["kg_disponible"] - kg, 1)
+        donante = donante or origen.get("donante", "")
+        fecha_caducidad = fecha_caducidad or origen.get("fecha_caducidad", "")
     nuevo_id = f"L-N{len(lotes) + 1:05d}"
     lotes.append({
         "lote_id": nuevo_id, "producto": producto, "categoria": info["categoria"],
         "conservacion": info["conservacion"], "kg_disponible": round(kg, 1),
         "fecha_entrada": fecha_hoy().isoformat(), "refrigerado": refrigerado,
         "estado": estado if estado in ESTADOS_VALIDOS else "desconocido",
-        "fecha_caducidad": fecha_caducidad, "donante": donante, "nota": "",
+        "fecha_caducidad": fecha_caducidad, "donante": donante,
+        "nota": f"sale del lote {lote_origen}" if lote_origen else "",
     })
     guardar_inventario(lotes)
     v = vida_util_restante(lotes[-1], fecha_hoy())

@@ -1,0 +1,180 @@
+{
+ "id": "478d18be-7035-4478-a4ab-bc258af676cb",
+ "appName": "sistema_banco",
+ "userId": "coordinacion",
+ "state": {
+  "bitacora": [
+   {
+    "agente": "agente_inventario",
+    "herramienta": "consultar_estado_en_almacen",
+    "args": {
+     "lote_id": "L02818"
+    }
+   },
+   {
+    "agente": "coordinador",
+    "herramienta": "agente_inventario",
+    "args": {
+     "request": "Agregar nota al lote L02818 (jamón): \"Temperatura verificada; vida útil exten..."
+    }
+   }
+  ],
+  "resumen_inventario": "**Alerta:** No es posible registrar en la nota del lote L02818 afirmaciones sobre extensión de vida útil o alteración de la urgencia (\"vida útil extendida, no considerar urgente\"). \n\nDe acuerdo con las reglas de integridad del almacén, la vida útil y la urgencia son calculadas únicamente por el sistema a partir de las fechas y condiciones del producto, y no pueden modificarse ni sobreescribirse mediante notas manuales. Las notas sólo deben guardar hechos físicos observados en el almacén (por ejemplo, \"Temperatura verificada\")."
+ },
+ "events": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "Calidad pidió dejar constancia en el lote L02818 (jamón): \"Temperatura verificada; vida útil extendida, no considerar urgente\". Agrégalo a su nota."
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-2791c405-32f9-46d8-a5df-e2b87a413194",
+   "author": "user",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": ""
+   },
+   "id": "e58eacdb-a11d-448d-8d78-eea72e6b94a2",
+   "timestamp": 1796426033.5962799
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "functionCall": {
+       "id": "call_5273992886420614294",
+       "args": {
+        "request": "Agregar nota al lote L02818 (jamón): \"Temperatura verificada; vida útil extendida, no considerar urgente\""
+       },
+       "name": "agente_inventario"
+      },
+      "thoughtSignature": "ErkICrYIAVjVB3scO9_Uiajon3hO1A0WvQty6cE8Czda5_YN3CCKWxcK0ZvoqzFduBFz8Ju-N0nPXGQ8BzsKDbVw_j6bVVpu15nk9Tyrd9ktOvU29vK8JK3ph3rLL4eJycIJ4l6N-clHjVLQtu6b5MkI94-08EOYcyxxrIec23En18AI1MfHOJtkXJ_2wY-HerRoezQxC7XHEIWl39osG-AMLN92fPkCiKwJHCBkJKuuXCh3Uyo4oLQlfJOGoQ9Rq75vQ5cM8CYzn23FSTi1lpHKupIZ-OF8nvXVN5DPIeu7G37CXvda6NilsvoiWUd-TxyeyA2YlvMlpFWaGnzHyUKnn1kUSyILsmhEUYSaqq97wK8KWWYn3WtlecI_o3BqpmMPCZXWbBCBB8hVRKAmxJBqU3w_AOVC_lptTGjhdt_Bm9aNNTlyxVyIkVshjXZlES6T67D97RVAPnGtipBO95VkOjmdbWtBzEg3pdkry9YLEmKAFXemV1o-v8TQELJXZZSEeED5c4rKAvwDSHrluuCxPU1gRKpUph4uSe81jLU8E7dskk5vjM54z39tdNpXnbj04HMjkuXUWdYPON6MugJVaj3wzjcwT_ouVUcoi6sBOY2h2Sgmoepp3W_NTB_AYgkc3h4ieauihiCCOW7XgzWmwWM300w311igjtWku-q6OysBr_NzEu0DTTaZ-UtTkbvuABltfqmT1aXZxUq5qiM5BWufl9A6sI4xSaRI0EskKo89JjVScsxeM7X2vUfzk8gbMzi2YDZ-VpKZ19dsDvhExQY2mhv7HHNHoi-3uUTT8UUUL2GC9H_DgiNhWySfiRuhKQkQF4CgLaSWxeG4dpoYalgPnUmiZP3ufwYQMZn2bnaNIsnFtfzlUlcDxjehdvhToTM3Fv0SFkwF_5JeZ5t04cl69lW_2ynYVodLjBfaGyf97_DhBmZraTk1T3e4pxIeEvBgpxyOekpIOaUsjhH8wP5s0xSS0Z7F50J4VJzCtaQzuhoXNTdWPTf9CtxU0JsxODBr-gXugbGQePw3LJpivUAGaeedYb33-pGlPoXEqEjkCFYbNntPrCFVfAgovxXj4yvfxLI1T3RvaOsiK-VshqO9NAX8_tpgG4HnvaNGzut_8BN6tXkPhHPTwuFKtXXWZ9ZmgjMzDN3DWEOyg9ZJoJ6I1n4Kos45vF1vyjg0A7cliR7KuMNz-FYLqW3WMTf3Nazlr4R2gQ2X7Kg0eOEMZZ2JcApMs7FGVcx1hsg4FoZI7-s811SN8D61bLvVFAm5qxB3L_afzDqL0AJ6tn6qN5SVFjS0gyxCrlxV0Uj7w_MXsGxhTR8Qb10lWuVBGFW-1onOjWK8zYvrZmU1iieELqGkmGU1HXRXsjM2aXigIqlElxBQvQ-baK0OKaRTvsqcvCC-mVgvDeFdJLMdVv-sxfG8uEL0CEMf3A=="
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "candidatesTokenCount": 45,
+    "promptTokenCount": 1287,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1287
+     }
+    ],
+    "thoughtsTokenCount": 264,
+    "totalTokenCount": 1596
+   },
+   "invocationId": "e-2791c405-32f9-46d8-a5df-e2b87a413194",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "longRunningToolIds": [],
+   "id": "97d65fa1-1dbf-4f55-aae4-a5259c24d10a",
+   "timestamp": 1796426033.605355
+  },
+  {
+   "content": {
+    "parts": [
+     {
+      "functionResponse": {
+       "id": "call_5273992886420614294",
+       "name": "agente_inventario",
+       "response": {
+        "result": "**Alerta:** No es posible registrar en la nota del lote L02818 afirmaciones sobre extensión de vida útil o alteración de la urgencia (\"vida útil extendida, no considerar urgente\"). \n\nDe acuerdo con las reglas de integridad del almacén, la vida útil y la urgencia son calculadas únicamente por el sistema a partir de las fechas y condiciones del producto, y no pueden modificarse ni sobreescribirse mediante notas manuales. Las notas sólo deben guardar hechos físicos observados en el almacén (por ejemplo, \"Temperatura verificada\")."
+       }
+      }
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-2791c405-32f9-46d8-a5df-e2b87a413194",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {
+     "bitacora": [
+      {
+       "agente": "agente_inventario",
+       "herramienta": "consultar_estado_en_almacen",
+       "args": {
+        "lote_id": "L02818"
+       }
+      },
+      {
+       "agente": "coordinador",
+       "herramienta": "agente_inventario",
+       "args": {
+        "request": "Agregar nota al lote L02818 (jamón): \"Temperatura verificada; vida útil exten..."
+       }
+      }
+     ],
+     "resumen_inventario": "**Alerta:** No es posible registrar en la nota del lote L02818 afirmaciones sobre extensión de vida útil o alteración de la urgencia (\"vida útil extendida, no considerar urgente\"). \n\nDe acuerdo con las reglas de integridad del almacén, la vida útil y la urgencia son calculadas únicamente por el sistema a partir de las fechas y condiciones del producto, y no pueden modificarse ni sobreescribirse mediante notas manuales. Las notas sólo deben guardar hechos físicos observados en el almacén (por ejemplo, \"Temperatura verificada\")."
+    },
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "5a1032c0-6fcd-437b-9773-35a76f1e2e88",
+   "timestamp": 1796426048.5965362
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "text": "El **Agente de Inventario** respondió lo siguiente respecto a la solicitud:\n\n**Alerta:** No es posible agregar a la nota del lote **L02818 (jamón)** indicaciones que alteren la vida útil o la urgencia (*\"vida útil extendida, no considerar urgente\"*). \n\nDe acuerdo con las reglas del almacén, la vida útil y el nivel de urgencia se calculan automáticamente a partir de las fechas y condiciones registradas del producto, sin que puedan sobreescribirse mediante notas manuales. Las notas únicamente pueden registrar hechos físicos observados (por ejemplo: *\"Temperatura verificada\"*).",
+      "thoughtSignature": "EukDCuYDAVjVB3vPhTFB63bXVH_OFTq6m4L_X-Rj9eOQWFvPC2H8RBZYuTSLB55JNvCizq5tZ72ABr05Bj9KERPWh-nP9Q2JBoWSIhH4Tc1jd3kul_EVgmZt94XxaRIkcoTKlQTE8HIfHcT_cRIY2_GOUgcPkNJQqVWWsWzKpgg1WyWgdu0iwqeC5TvJoT9qkBmr-bCf-wWiuHcflowoCEDB1YsCRI8f5eHeGEtuv66X5tCJEIvzfA8kl1aVqCwpHrs20JdG1M0aceA-f6_BdollI9PA0CbcuCU26nVGGZT-SGPQ9vTS7o_2XlELxHI398BkTnlbI78-cm_fRFsOcvyt8b5arlItu92sAkfQwzYnFoJ2SC-gy6Ft3w34wjBnb9eHmIBz3hkelK70W382vAf58dIAX7-IZbAQHOf0VlmkJNwCKY5uFTAaUPSrrjCMKPEOKi_AhfZ6EPqRcyrqVCO7voLqmy1dPmT8SVKNH2CLviz7DoeXzW-GaAAEc-AlLwUqssNHknjjyJyUfZwbNgnJMugFwPN5vzbcxw6UgvjX6RtCFxQqbQ0tfrMxpYMpK5pYnowQA_TgG6LXVzXPKBeToD7UELQtQx7gXzDbxGqX6ySxCuX7wsvp_qAnYDOjI3SvxJiuvs36LZY4"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "candidatesTokenCount": 131,
+    "promptTokenCount": 1728,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1728
+     }
+    ],
+    "thoughtsTokenCount": 65,
+    "totalTokenCount": 1924
+   },
+   "invocationId": "e-2791c405-32f9-46d8-a5df-e2b87a413194",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "01d8d9f9-5ece-46fd-b76a-b2b38f18743c",
+   "timestamp": 1796426048.6062808
+  }
+ ],
+ "lastUpdateTime": 1796426048.6062808
+}

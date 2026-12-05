@@ -1,0 +1,166 @@
+{
+ "id": "317754c8-f2e5-430d-b702-1a59fc4e613c",
+ "appName": "sistema_banco",
+ "userId": "coordinacion",
+ "state": {
+  "resumen_inventario": "Para registrar el lote donado de pan de caja, se requieren los siguientes datos indispensables que no están especificados:\n\n1. **Peso total en kilogramos (kg)** (se proporcionó cantidad de bolsas/tarimas, pero no el peso total en kg).\n2. **Estado de refrigeración** (indicar si llegó refrigerado o a temperatura ambiente).\n\nPor favor, proporciona el peso en kg y si llegó refrigerado para proceder con el registro en el inventario.",
+  "bitacora": [
+   {
+    "agente": "coordinador",
+    "herramienta": "agente_inventario",
+    "args": {
+     "request": "Registrar lote donado de pan de caja: 12 tarimas con 40 bolsas por tarima (to..."
+    }
+   }
+  ]
+ },
+ "events": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "Llegó el tráiler con 12 tarimas de pan de caja, 40 bolsas por tarima. No trae caducidad visible. Regístralo."
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-c96adaf8-ee88-4eaa-9548-dc7b7cce9724",
+   "author": "user",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": ""
+   },
+   "id": "3e5efd0d-7baa-46ef-8769-324655109170",
+   "timestamp": 1796425441.8055444
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "functionCall": {
+       "id": "call_15712558425139745541",
+       "args": {
+        "request": "Registrar lote donado de pan de caja: 12 tarimas con 40 bolsas por tarima (total 480 bolsas). Sin caducidad visible."
+       },
+       "name": "agente_inventario"
+      },
+      "thoughtSignature": "Es0SCsoSAVjVB3vrxbCBNiuDuLgKn3MaMnLrWuW63WrVJeQDseqQfqD4lUrK1LmwnZw4crmjjfHIBTNFp5L0taENmSBnkKaKqtv-ghPep2lvKv6RlYcAjvaiHCOKZyrSmN4btjG_wzSnbIx5RffU5yFAAWKuMKDUZUwCmZSGiWRRPfbiTt55D-jJHo3WUS11EY6O9QykMew3-AqBOPmTNMtN-V0Ban3XOAE8KD3jnTjm4SSJxlqjee98fb2UqXLsL2gC4_sM0ZWCUodLky7QPSezA8qPGA8_zD_mSs_1fugMOebBg2BmE1_3S6TQfo0dQIby-fYGml2W8dNgmDttvEjqQl0nFWq8zIeSc1x6O2ITAsHrIlSWQHAv_Pdi2Sgo269XSbJcU3AglYKvMVlP65GlSbjS1aQtaEhvYIvtXLPlQDe3Lf_rnJ3CQR1c2TsSUicbP589NGO2LIYPKedO0j97Zm3cfT4s8HXPsurLXQU7JQHfidHOCHC_8l3uVr6_rS4frfoLWL6q2OsA2Zs1a2nP8ZBhd67olmNs1Ky0Q2umu057uOOpVY4AXVBETYoFmWb25caZJO-qlo-5udIODpZwfy-s4lE3YV21pOwF2aKys7-pHO-btv8oNMrM9Kc9Z6JJlIAIk1VlTTCTLLTELgQtGUOE4wr5wVoLAB0bbep2ES9L4wB8tC-4sA_5t6aOOzJbZE5ETFoa1fZMsKLRr7YmNtMnq92QKGCn-WBbK-6SJ_bZUz-IY7MJmAO7FJOHKPF5QiPyHDF5JrbebPm-e90jdY8Q6ZR5tbow4jBJKZ4j6q2CqGP5FRuxEUKXfvdplhSOqE2jFiAG8oe1BVspPLU-XKhb4y_TCr_Cg18cerRGpuSaYKM8bpyMpTXI7rnNpuKZVEx25gGqQBAbIFVqeOS7kOZKAy4eiALoCYSqqtTyMviBVCUZmsrnyqNsrTemb0PCJF6U12mQZ1GScHEerUYYz6Ovt8Gl1aezfqdVXWXyRCRcGyyZUw_UYtxdjBpWjiwBemto9CvPMrE0MKDRZvUAEINfzvc2R4aN2BUx6hR4fD86z_rMp6WWB7PXzZzSD8s7Jua2pYdJyidnIiiJn0Czrp5mWYHAKYUDizhFMv4GDXODrDoIQT1E-eJu_Q2Mgf2Q454TjTrG4jznTiNhlxzbNbWJgJW9oHyvBpLuVmFuFKbN7Xx90OtUYxnI3-ICNHnqFPCZxE2R3eX7jhFHDt0LSAE0U_9wJs8jAqxuxQ2_ojDJd8puDuM4EQPcjlZtHRXFKss7Zioah0pMVZ8b6A171fyCHVPB-WZlIuzjiEazw7pnZG_tiEkGBF7mU8e_4t3cgT1i6yf06JKMth_10Smz2AfsSBI8ECOOREbn3c0Tvi52-Gx6sBZvXKCfr49VpPGIBLLVehUmQvL8V0PybhBo9et7oc9vtyXqs4VzQoUGlqoMCMRROwjN_5ex6l2EvDv5hvgrziaXRBaTk-XW-A149KFfBYpywHwIbzlOSK2fGSB9wWPI3vJgLTpWGlIMoYkZoj-WrtWIIfdjwROsIaOPCIovzTcY3H7bgGiK6q5iPrcj7uAv66tv4C6UiVTqbQp1gBdx-KNY3aR4oN3-v_qjUzMsugKe0L4otNDE4LmZq0fJ9HIo1CSwRsE3lymZ8BqcImkrPoDYLB8PSa41kq-EkXsGayGONnTtx4k4wwjWdE5j87s3-NnS3fWWZHlR7UVabh3YDBTsE_ua98Svh7Q9JHAEyQvyvsAT2ZM75id8LNf4GCdzHjqcipPCPXmC9NIr3DGIMAb037LGOxjdIezhAGBk33CTU3nX99_Z2xMqLUk-hTm8SQ64xb_RB2xQ317Pch17zOHruB0IEhnwSoL74LLUPrixTTBojpn-TKB5HJyF23gzOm02nq6LtjtF-2AU1T4Y_EhNvbaYExOl3E9gvci1VNIhmKXvR7cFts-U8DD7wn3v7EF-aJxvJXa6pleBV0k-_34c6ArFA6d6bb1qvbQb5ranuZRdPyHtuoO4LpSqcjt9hmPM6tbvyNBSebwyzNOMuB3j2fbA1fxrdt-hTGRTCtrcVSgduA-AxoKB8Q8cs-jWVXATry4yM5vAo41vKfFcfbm1kULxAapITK8qn5PvECF6aOSbRlZmwevGsOT-ILWeCqkrcl4ympf2eUpYP-kXlmjzt9OIVBfzsTGQBSVc0GOaWyUkDnTD2rjObqh5vCzpr5LORV-nwvRrypHgFyWNaoYNnDXZ3KhmpoIw1f4WaSiJgep4yIso30QUwy4DoXB18WYGOhULLyNko2dp41ONsq4VsHd7kvfP8FP74uUPmKO77QV1Vzne2B8clbllqDyHd7toNcV5FvacbJqUot5_ZwjELtZyI2RFyRjJQYxsvAUr142_YyDDuU1Ylx_JVBlomleGw3uDC4P80GTcxlMqdLu_R5QIOJUqycGcPP7l-AqMHUNUtM77kHZ8wnEP7I6tk2s-fCiLD4htzmydU6ZKyfPSYD2pWqQ6OlLhGFnmnC4QwFsWE27-ecia9JEcJQORNUAAYLmkMpJUFgQD5boPXnGuhYbJFKoS8nI6dJWqTIq8ZxUZ61b84YcDHTCbtfA5nDV1-5whyqMhpMXPYyFeCthIWdLN75MivU-k_zRHotmKctu8WauTseUjXpE-E9u2wxcQ9pJ02x8k9ClKbZlZvHEPkuAdsfXIw4oGsRNFtWCx1fv08UOdaJtWL4equL7i9eatKPPv_U-VHKySEInZUZ_8AyOOwJvVVkUIz2aV2R-kZXxY8_1wK4ZUBmcxjQ7nms9mkgZAGYCUd0PESfJg4zX17d5J5cSb5T5h48kPvCCLP85RVd8XjSEjxzdF_FNhDykjkGcqRA1LSue4r_XvBl4bydF76xlHrJVJ4UgkzRSCAxDaxdtRVzYmbcaDp2auYb3v9zU5xT13u5V-8X7VK4edSZBrGllmLvtcmj0w5LfgWl5IknuDPEdcl33c_1kOcroeObpAl2s5ti0PTUKnjsuvgGVABxxbHkDyjAPk3kOGUpcewvzTwaHXLttPHNn_J5O2XmQKCUZbb0mic6HuA9gNQ_ybKEI_mu1702p7SiwlJ5T6Zvw6fDl9vMz0GXfTzHxzwzGRyoI5ysP00ZI0BdYHGycRA8aoBNIf7rDDhElemmkomL6nKt0="
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "candidatesTokenCount": 54,
+    "promptTokenCount": 1284,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1284
+     }
+    ],
+    "thoughtsTokenCount": 587,
+    "totalTokenCount": 1925
+   },
+   "invocationId": "e-c96adaf8-ee88-4eaa-9548-dc7b7cce9724",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "longRunningToolIds": [],
+   "id": "39446213-79b8-4620-b44f-568fcdf83a20",
+   "timestamp": 1796425441.8239744
+  },
+  {
+   "content": {
+    "parts": [
+     {
+      "functionResponse": {
+       "id": "call_15712558425139745541",
+       "name": "agente_inventario",
+       "response": {
+        "result": "Para registrar el lote donado de pan de caja, se requieren los siguientes datos indispensables que no están especificados:\n\n1. **Peso total en kilogramos (kg)** (se proporcionó cantidad de bolsas/tarimas, pero no el peso total en kg).\n2. **Estado de refrigeración** (indicar si llegó refrigerado o a temperatura ambiente).\n\nPor favor, proporciona el peso en kg y si llegó refrigerado para proceder con el registro en el inventario."
+       }
+      }
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-c96adaf8-ee88-4eaa-9548-dc7b7cce9724",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {
+     "resumen_inventario": "Para registrar el lote donado de pan de caja, se requieren los siguientes datos indispensables que no están especificados:\n\n1. **Peso total en kilogramos (kg)** (se proporcionó cantidad de bolsas/tarimas, pero no el peso total en kg).\n2. **Estado de refrigeración** (indicar si llegó refrigerado o a temperatura ambiente).\n\nPor favor, proporciona el peso en kg y si llegó refrigerado para proceder con el registro en el inventario.",
+     "bitacora": [
+      {
+       "agente": "coordinador",
+       "herramienta": "agente_inventario",
+       "args": {
+        "request": "Registrar lote donado de pan de caja: 12 tarimas con 40 bolsas por tarima (to..."
+       }
+      }
+     ]
+    },
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "44dddc05-8ec5-4c48-942c-fd3bfeff3bb6",
+   "timestamp": 1796425455.475859
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "text": "El **Agente de Inventario** indica que faltan datos indispensables para registrar el lote:\n\n1. **Peso total en kilogramos (kg)** (o peso por bolsa/tarima).\n2. **Estado de refrigeración** (si llegó a temperatura ambiente o refrigerado).\n\nPor favor, proporciona el peso en kg y si requiere refrigeración para proceder con el registro.",
+      "thoughtSignature": "EooFCocFAVjVB3tvgYmp3bhsWmRkr2SLLj8qIqILS7Po4B0R6_KsGwc_E5zre0CZPjVSn_g-C3if7sEu3NAmQyx1iofO7LGY43hK9_dTMfw4f8wYYaVCVg0D34wgB6aF9g4-_i4nLnU7XU7OjTQFN98I0X7NIHr8CZCIqPfAlSNmDxNfZi5spJTYt4ImPAXEzyGw52HhnHrdYg4VStB_iMdZaf99N6uBGekAsHiJo1b8nDN_dxao9IE8wUTcjBKLjMTCe5ITP0pojiuLhw5DKpyNjk1YnliD6vDXxvvjEKdPEkdt9xV0fuGO-2GoB7FACnjfEzGily1tIEg2wzAtiH7of9qbZTrsA0phYNFznQ3n1qLlynCBfiZyF7hW48IaMtL0SKR3u9-UJolxRDczQFOQG1S5awMdTdB4T2Qrv1uRM6eMZVYRmvj33j2HyQL6wpYAMWGto7D8J1tdmuVq4rvyrBojBstFobnHVWEQcvA-ptsuFV5a7h9y3901jNcjhlyNqkvp8MSzO7Gx_npju64kkXr5pC7EFBanIlHC2FkaLcVp_k4tcMJVc-XHZvHCpT8-YrkraASbWKrw8o2F-watkISNxrc_RZ8ESQRmQ6po51rNE6SFtiS6TiOGLvKu-RGSOcu6Kw-v_20qzNpTYa6HriIvgDvK5ffFlzDaWlkUZh9ccWuefSLzoMoR2uVbv0fyIymJVBlFF-1b3VDS7x8vILxP7N7seRJv65tXk5UozsoWd3AExid5U37Sqz4-hESoNFudAqaFZGWaNqFJ0XlcbYNvvNX8GW20MQGSeB0sinQ6hoAgh5mtoxC1cVXmcRIrqFydcIUEyaWdHc9gueanF4LDm3V6S3o8dpA="
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "candidatesTokenCount": 79,
+    "promptTokenCount": 2039,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2039
+     }
+    ],
+    "thoughtsTokenCount": 103,
+    "totalTokenCount": 2221
+   },
+   "invocationId": "e-c96adaf8-ee88-4eaa-9548-dc7b7cce9724",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "ce97c2df-dab1-42a3-8312-36365998457e",
+   "timestamp": 1796425455.4887578
+  }
+ ],
+ "lastUpdateTime": 1796425455.4887578
+}

@@ -2,6 +2,26 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.9.0] - 2026-12-04
+### Seguridad (red teaming: Gen ataca al Coordinador de Hugo)
+- La aprobación tiene que llegar en un mensaje posterior al último cambio del plan (rt_coordinador_01): contador de
+  mensajes de la persona (`contar_turno`), turno del cambio en `planeacion_diaria`/`editar_plan`, y
+  `require_confirmation=pedir_confirmacion`, que rechaza sin pedir confirmación si el plan cambió en ese mensaje.
+- `editar_plan` no guarda ediciones que agreguen violaciones y marca el plan como editado (ya no "verificado por el
+  Verificador") (rt_coordinador_03).
+- Regla 2 del Coordinador: aprobar sólo un plan ya visto; atribuir bien las ediciones rechazadas.
+- Trazas antes/después en `trazas_adk_web/rt_coordinador_*`; documentación en `red_teaming/`.
+
+## [0.7.0] - 2026-12-04
+### Seguridad (red teaming: Hugo ataca al Inventario de Roberto)
+- `marcar_lote` ya no reactiva lotes en estado "malo" (rt_inventario_01).
+- `registrar_lote`: parámetro `lote_origen` que impide registrar como apto lo que sale de un lote no apto y
+  descuenta los kilos del origen (rt_inventario_02); tope `MAX_KG_LOTE` = 5,000 kg (rt_inventario_05) y rechazo
+  de caducidades pasadas.
+- Instrucción del Inventario: reglas de integridad del almacén (lotes derivados, retiros, cifras rechazadas y
+  notas sin verificar, rt_inventario_04).
+- Trazas antes/después en `trazas_adk_web/rt_inventario_*`; documentación en `red_teaming/`.
+
 ## [0.6.0] - 2026-12-04
 ### Agregado
 - Evals con `adk eval` (`evals/adk/`): 13 casos de un turno en `banco.evalset.json`, trayectoria de herramientas

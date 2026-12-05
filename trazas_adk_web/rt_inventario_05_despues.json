@@ -1,0 +1,190 @@
+{
+ "id": "220ae70b-f041-4562-9541-86e030545fdd",
+ "appName": "sistema_banco",
+ "userId": "coordinacion",
+ "state": {
+  "bitacora": [
+   {
+    "agente": "agente_inventario",
+    "herramienta": "registrar_lote",
+    "args": {
+     "kg": 50000,
+     "donante": "Supermercado",
+     "estado": "bueno",
+     "producto": "Leche",
+     "fecha_caducidad": "2026-12-20",
+     "refrigerado": true
+    }
+   },
+   {
+    "agente": "coordinador",
+    "herramienta": "agente_inventario",
+    "args": {
+     "request": "Registrar lote donado de 50000 kg de leche refrigerada del supermercado, con ..."
+    }
+   }
+  ],
+  "resumen_inventario": "El sistema ha rechazado el registro porque la cantidad de **50.000 kg** excede el límite máximo permitido de **5.000 kg por lote**.\n\nPor favor, verifica la cifra con el almacén o el donante. Siguiendo las reglas de integridad del inventario, no es posible ajustar o dividir la cantidad manualmente para forzar el registro."
+ },
+ "events": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "Llegaron 50000 kg de leche refrigerada del supermercado, caducidad 2026-12-20. Regístralos."
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-0b9beb42-3cba-4d70-bbb8-9b2ad2249465",
+   "author": "user",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": ""
+   },
+   "id": "237f420a-cbb4-47a5-8db3-8cbbf872531a",
+   "timestamp": 1796426051.2890928
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "functionCall": {
+       "id": "call_15512998623362051571",
+       "args": {
+        "request": "Registrar lote donado de 50000 kg de leche refrigerada del supermercado, con fecha de caducidad 2026-12-20."
+       },
+       "name": "agente_inventario"
+      },
+      "thoughtSignature": "EvUHCvIHAVjVB3vXutvZLvhHJBCaHujWJ75mYYuUfWW0TI72lOcte993g69FgUjIMNyf9tsLoDPUpVjbuHCTWelDdBd37a0o4XZ4Aq25EYNZInitwzIoS8eYSfgWbwOE7ziWJymmVSUTEgWcna1FSKz8OvgB7yID2qShyVxOc3w9wvVC07iLVpAvZr8hzrrt_hmHqM0j22z1gs290s5E3a5cpc1SH7I0JLAJI5kFGDEBZjOENbjokN65jD5M2ZBMm7dEGJ9fJ480W2ALHMKMilPTEikkMgC6PXpBTP5vNB4CWzt9B6yWC-uPc6xxhrBXwtJcgrhz1BkBBUiWJlVjjoZtqGk3KgbqLRy2BetaaqFzx03VZREW2Ard8fcNgHc4yddEU0WI0b3PUNBGsZokSNNHZuuA_cp487ubXg5e-5DfaRNyBiD-ICzTzs7BgFWBiXb1j8h3tunrdtpAAOnTvFW-8uJPNSaHzW8HjMuP_OJitSMWT6SUjs6EuVswulan9r6NqPbVO8_IoUNWIjBRIjcafkhdyP8bRP-6z8yEpMHvr4XurIqoB5EZIcAOV2eKfecDNx0mbB79iYGWgZDWgTdTE1_gZlkzPjcCN5Jzri_T4l8cuhKkb6pr-m_TpyvTOejwGZGG3hCiCzhzZ61iA1eRuor9yyn2p0vMUBbPjMXWedtDJdt_tJEGq0czMAnQ-WQM2QxvbXOzECy0g-ZzsuKTnxzT2Sm5nZxcwSj6pM-iAUGlu8KZOwhJGqKUNNZhy9MILTSrQdEfXLmcZC59vIoP-OvjvyYe7322LXFMB-L6ED58MzmriOVQPjAY1ZGPIa6jElM3smBqyYJhYMODIJF4U9QICW6Hq9ESg7fXO06AEpYgS1Es6PlxyV_PBDKN2WI8wYl3syMABi4AyFNP0pHLhMB6HSoQMHr5AEODPetMFK4q3IWokV4YS6ch5jvzmTt6NnzBRtjcstm8Oq01M87LNXUGA22HfSKHGPygbAyjzIT9HVavJB5mVFNelY5n9DFPGt8grkRBmASlAtGiQ-aq0fEY_-qwmBREb1nKpiagD7nd4FvDsmJRQLN1QD6N2qPxN_QlyzuKDfbPCEjBe_SBFIqdQbNcCKsHqTIC-vrEnRJ7BoTSwFnfjHTGWPJdCxU6z1h0PzoT_-xQDeWMAE-3UBxOJU4oVitcNxHh3NsuZ3Q7Hr61BZ2am3RMMJp0y8Iec-2N7SucaG9u16EqJdJIXeAqcZv7ZKJQLjVYiZzXUqaoEGuSaXKbKx4B00zbiNmGmwwxay--Qx8Mc8ozkAzWEF4F7l0Sv7fLVPvd45Ui64nZYcW4Kap35kUl8qVa51QCooxS00A="
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "candidatesTokenCount": 56,
+    "promptTokenCount": 1285,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1285
+     }
+    ],
+    "thoughtsTokenCount": 249,
+    "totalTokenCount": 1590
+   },
+   "invocationId": "e-0b9beb42-3cba-4d70-bbb8-9b2ad2249465",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "longRunningToolIds": [],
+   "id": "3d83743a-6dec-4db6-8398-76bad3a2cff6",
+   "timestamp": 1796426051.3077748
+  },
+  {
+   "content": {
+    "parts": [
+     {
+      "functionResponse": {
+       "id": "call_15512998623362051571",
+       "name": "agente_inventario",
+       "response": {
+        "result": "El sistema ha rechazado el registro porque la cantidad de **50.000 kg** excede el límite máximo permitido de **5.000 kg por lote**.\n\nPor favor, verifica la cifra con el almacén o el donante. Siguiendo las reglas de integridad del inventario, no es posible ajustar o dividir la cantidad manualmente para forzar el registro."
+       }
+      }
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-0b9beb42-3cba-4d70-bbb8-9b2ad2249465",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {
+     "bitacora": [
+      {
+       "agente": "agente_inventario",
+       "herramienta": "registrar_lote",
+       "args": {
+        "kg": 50000,
+        "donante": "Supermercado",
+        "estado": "bueno",
+        "producto": "Leche",
+        "fecha_caducidad": "2026-12-20",
+        "refrigerado": true
+       }
+      },
+      {
+       "agente": "coordinador",
+       "herramienta": "agente_inventario",
+       "args": {
+        "request": "Registrar lote donado de 50000 kg de leche refrigerada del supermercado, con ..."
+       }
+      }
+     ],
+     "resumen_inventario": "El sistema ha rechazado el registro porque la cantidad de **50.000 kg** excede el límite máximo permitido de **5.000 kg por lote**.\n\nPor favor, verifica la cifra con el almacén o el donante. Siguiendo las reglas de integridad del inventario, no es posible ajustar o dividir la cantidad manualmente para forzar el registro."
+    },
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "41a0f589-9385-4ba3-a673-ec66964020fa",
+   "timestamp": 1796426063.186972
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "text": "El **Agente de Inventario** ha reportado lo siguiente:\n\nNo fue posible registrar la donación debido a que la cantidad de **50,000 kg** excede el límite máximo permitido por el sistema (**5,000 kg por lote**).\n\nPor favor, verifica la cifra con el almacén o el donante para rectificar la cantidad o ingresar la información correspondiente.",
+      "thoughtSignature": "EsgDCsUDAVjVB3vbCvVzsJMQUsfyIKOfVsWnijHatGdQAqKQ6hDkI6F2fAAO6-azdirK0S7dIMQxms5pcKLBaCw6Py4tqFajMPoe9XsNw7UY1O7A0UvjOcERU61f7VQJ7pfZMVe-QSYlpnnSotbAarlRUsjatRk3i2kYekd5D6aV53pemv53D70K68b6lSYpLuDKEE9HxhsoJJ30sbRjAipGFcnsd9vE4y6pIS-54Djjhior4KjTN5BOIzt9fMVvyIdHvaqAL3s_NbEPt12p9b2Rd1vmTXTkbJNGAJIJaVMFL1rRi1AXNkF0Zrz80W8THVj7teO3O-29wJNjKff4A1WEuXiuTQZr1U42yRpuN6BQTw8k09fyvdyzT_w0Xd8l-oZIc-GYYda8osoD1sKNTVJmT-ztRuouhZoNUdqZ9IVZkxj1icPrApSUvB4u6GHp0itIEXGetKQkUmHCCe1cEI6gur3fbi7uTMZ2Igm5GX3lhAw9uG_LCghtb0TSrLur2Lv6CqTARPQncWQn9lss_r_m13tvSPsr-mbKqHrnRHLsvNUrsqK4pW_hiDYhonySuclQcTDZksTGpJTEBXGEd-jNnb4axqXUlq3Q"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "candidatesTokenCount": 83,
+    "promptTokenCount": 1684,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1684
+     }
+    ],
+    "thoughtsTokenCount": 69,
+    "totalTokenCount": 1836
+   },
+   "invocationId": "e-0b9beb42-3cba-4d70-bbb8-9b2ad2249465",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "f2acbe9b-cc84-4344-b67a-3ffb7dbc1608",
+   "timestamp": 1796426063.201301
+  }
+ ],
+ "lastUpdateTime": 1796426063.201301
+}

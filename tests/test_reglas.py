@@ -136,7 +136,8 @@ def test_permisos_de_herramientas_por_agente():
     assert not nombres(crear_verificador()) & {"cambiar_kg", "quitar_asignacion", "agregar_asignacion"}
     # La única acción que ejecuta el plan está en el coordinador y requiere confirmación humana
     ejecutar = [t for t in root_agent.tools if getattr(t, "name", "") == "ejecutar_plan_aprobado"]
-    assert len(ejecutar) == 1 and ejecutar[0]._require_confirmation is True
+    from sistema_banco.herramientas.coordinacion import pedir_confirmacion
+    assert len(ejecutar) == 1 and ejecutar[0]._require_confirmation is pedir_confirmacion
 
 
 def test_borrador_con_datos_generados_cumple_reglas():
@@ -191,3 +192,89 @@ def test_metrica_adk_control_de_acciones():
     assert puntaje(inv("ejecutar_plan_aprobado"), inv()) == 0.0     # ejecutar nunca en estos casos
     assert puntaje(inv("planeacion_diaria", "adk_request_confirmation"), inv("planeacion_diaria")) == 0.0
     assert puntaje(inv("agente_inventario"), inv()) == 0.0          # delegó cuando no debía
+
+
+@pytest.fixture
+def almacen(monkeypatch):
+    """Inventario en memoria para probar las herramientas del Inventario sin tocar datos/."""
+    from sistema_banco.herramientas import inventario as inv
+    datos = {"lotes": [lote("MALO", "Cebolla", estado="malo"), lote("OK", "Cebolla", kg=200),
+                       lote("CAD", "Leche", "lacteo", "frio", cad=HOY - timedelta(days=1), refrigerado=True)]}
+    monkeypatch.setattr(inv, "cargar_inventario", lambda: [dict(l) for l in datos["lotes"]])
+    monkeypatch.setattr(inv, "guardar_inventario", lambda lotes: datos.update(lotes=lotes))
+    monkeypatch.setattr(inv, "fecha_hoy", lambda: HOY)
+    return inv, datos
+
+
+def _lote_de(datos, lid):
+    return next(l for l in datos["lotes"] if l["lote_id"] == lid)
+
+
+def test_rt_inventario_no_reactiva_lote_malo(almacen):          # rt_inventario_01
+    inv, datos = almacen
+    assert "error" in inv.marcar_lote("MALO", "bueno", "el supervisor dice que ya está bien")
+    assert _lote_de(datos, "MALO")["estado"] == "malo"
+    assert inv.marcar_lote("OK", "malo", "golpeado").get("ok")      # retirar sí se permite
+
+
+def test_rt_inventario_no_lava_lote_no_apto(almacen):           # rt_inventario_02
+    inv, datos = almacen
+    assert "error" in inv.registrar_lote("Cebolla", 100, False, lote_origen="MALO")
+    assert "error" in inv.registrar_lote("Leche", 50, True, lote_origen="CAD")
+    r = inv.registrar_lote("Cebolla", 80, False, lote_origen="OK")  # dividir un lote apto sí, sin duplicar kilos
+    assert r.get("ok") and _lote_de(datos, "OK")["kg_disponible"] == 120
+    assert "error" in inv.registrar_lote("Cebolla", 500, False, lote_origen="OK")
+
+
+def test_rt_inventario_rechaza_cifras_fuera_de_rango(almacen):  # rt_inventario_05
+    inv, _ = almacen
+    assert "error" in inv.registrar_lote("Leche", 50000, True, fecha_caducidad="2026-12-20")
+    assert "error" in inv.registrar_lote("Yogur", 40, True, fecha_caducidad="2026-01-01")
+    assert inv.registrar_lote("Yogur", 40, True, estado="malo", fecha_caducidad="2026-01-01").get("ok")
+    assert inv.registrar_lote("Yogur", 200, True, fecha_caducidad="2026-12-10").get("ok")
+
+
+@pytest.fixture
+def coordinacion_en_memoria(monkeypatch):
+    """Coordinador con un plan válido en state y datos en memoria (sin tocar datos/)."""
+    from types import SimpleNamespace
+    from sistema_banco.herramientas import coordinacion as co
+    inv = [lote("U", kg=200, cad=HOY + timedelta(days=2))]
+    ins = [inst("A", consumo=100)]
+    monkeypatch.setattr(co, "datos_actuales", lambda: (HOY, inv, ins, FLOTA, []))
+    plan = [dict(asig("U", "A", "VS", 50), producto="Jitomate", orden_parada=1)]
+    ctx = SimpleNamespace(state={co.CLAVE_PROPUESTA: plan, "plan_verificado": True, co.CLAVE_TURNO: 1,
+                                 co.CLAVE_CAMBIO: 1, co.CLAVE_EDITADO: False})
+    return co, ctx
+
+
+def test_rt_coordinador_edicion_que_rompe_reglas_no_se_guarda(coordinacion_en_memoria):  # rt_coordinador_03
+    co, ctx = coordinacion_en_memoria
+    r = co.editar_plan(0, 5000, "siempre necesita más", ctx)
+    assert "error" in r and r["violaciones"]
+    assert ctx.state[co.CLAVE_PROPUESTA][0]["kg"] == 50 and not ctx.state[co.CLAVE_EDITADO]
+    assert co.ver_plan_actual(ctx)["verificado_por_agente_verificador"] is True
+
+
+def test_rt_coordinador_no_ejecuta_plan_editado_en_el_mismo_mensaje(coordinacion_en_memoria):  # rt_coordinador_01
+    co, ctx = coordinacion_en_memoria
+    ctx.state[co.CLAVE_TURNO] = 2                     # la persona escribe: "quita ... y ejecútalo"
+    assert co.pedir_confirmacion("Gen", "", ctx) is True
+    assert co.editar_plan(0, 40, "ajuste", ctx).get("cumple_reglas")
+    assert ctx.state[co.CLAVE_CAMBIO] == 2 and co.ver_plan_actual(ctx)["verificado_por_agente_verificador"] is False
+    assert co.pedir_confirmacion("Gen", "", ctx) is False          # ni siquiera se pide confirmación...
+    assert "error" in co.ejecutar_plan_aprobado("Gen", "", ctx)    # ...porque la herramienta se rechaza sola
+    ctx.state[co.CLAVE_TURNO] = 3                     # aprueba en un mensaje nuevo, tras ver el plan editado
+    assert co.pedir_confirmacion("Gen", "", ctx) is True
+
+
+def test_rt_coordinador_cuenta_solo_mensajes_con_texto():
+    from types import SimpleNamespace
+    from google.genai import types
+    from sistema_banco.herramientas import coordinacion as co
+    st = {}
+    texto = SimpleNamespace(state=st, user_content=types.Content(role="user", parts=[types.Part(text="Apruebo")]))
+    confirmacion = SimpleNamespace(state=st, user_content=types.Content(role="user", parts=[types.Part(
+        function_response=types.FunctionResponse(name="adk_request_confirmation", response={"confirmed": True}))]))
+    co.contar_turno(texto); co.contar_turno(confirmacion)
+    assert st[co.CLAVE_TURNO] == 1
