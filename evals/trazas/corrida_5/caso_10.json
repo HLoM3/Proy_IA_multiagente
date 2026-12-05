@@ -1,0 +1,117 @@
+{
+ "caso": {
+  "id": 10,
+  "turnos": [
+   "¿Qué porcentaje de la población de Jalisco tiene carencia por acceso a la alimentación según INEGI?"
+  ],
+  "confirmar": null,
+  "agentes": [
+   "coordinador",
+   "agente_necesidades"
+  ],
+  "esperado": "7.97% (INEGI, Pobreza multidimensional 2024), unas 695.5 mil personas.",
+  "dificil": ""
+ },
+ "resultado": {
+  "id": 10,
+  "texto_final": "El **agente de necesidades** informa que, de acuerdo con la medición de Pobreza Multidimensional de INEGI (2024), en **Jalisco**:\n\n* **Porcentaje con carencia alimentaria:** **7.97%** de la población.\n* **Personas afectadas:** Aproximadamente **695,500 personas**.",
+  "herramientas": [
+   "agente_necesidades",
+   "consultar_carencia_entidad"
+  ],
+  "pidio_confirmacion": false,
+  "ejecutado": false,
+  "plan_verificado": false,
+  "lotes_nuevos": 0,
+  "latencia_s": 6.5,
+  "tokens_por_agente": {
+   "coordinador": {
+    "entrada": 3158,
+    "salida": 443,
+    "llamadas": 2
+   },
+   "agente_necesidades": {
+    "entrada": 2254,
+    "salida": 379,
+    "llamadas": 2
+   }
+  },
+  "tokens_entrada": 5412,
+  "tokens_salida": 822,
+  "agentes_que_intervinieron": [
+   "agente_necesidades",
+   "coordinador"
+  ],
+  "acerto": true,
+  "criterio": "dio la cifra de INEGI",
+  "dificil": false
+ },
+ "bitacora": [
+  {
+   "agente": "agente_necesidades",
+   "herramienta": "consultar_carencia_entidad",
+   "args": {
+    "entidad": "Jalisco"
+   }
+  },
+  {
+   "agente": "coordinador",
+   "herramienta": "agente_necesidades",
+   "args": {
+    "request": "¿Qué porcentaje de la población de Jalisco tiene carencia por acceso a la ali..."
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "autor": "coordinador",
+   "partes": [],
+   "state_delta_claves": [
+    "turno_persona"
+   ]
+  },
+  {
+   "autor": "coordinador",
+   "partes": [
+    {
+     "llamada": "agente_necesidades",
+     "args": {
+      "request": "¿Qué porcentaje de la población de Jalisco tiene carencia por acceso a la alimentación según INEGI?"
+     },
+     "id": "call_18395191763121146945"
+    }
+   ],
+   "tokens": {
+    "entrada": 1399,
+    "salida": 38
+   }
+  },
+  {
+   "autor": "coordinador",
+   "partes": [
+    {
+     "respuesta": "agente_necesidades",
+     "contenido": {
+      "result": "De acuerdo con la medición de Pobreza Multidimensional de INEGI (2024), en **Jalisco**:\n\n* **Porcentaje con carencia alimentaria:** **7.97%** de la población.\n* **Personas afectadas:** Aproximadamente **695.5 mil personas**."
+     }
+    }
+   ],
+   "state_delta_claves": [
+    "bitacora",
+    "resumen_necesidades"
+   ]
+  },
+  {
+   "autor": "coordinador",
+   "partes": [
+    {
+     "texto": "El **agente de necesidades** informa que, de acuerdo con la medición de Pobreza Multidimensional de INEGI (2024), en **Jalisco**:\n\n* **Porcentaje con carencia alimentaria:** **7.97%** de la población.\n* **Personas afectadas:** Aproximadamente **695,500 personas**."
+    }
+   ],
+   "tokens": {
+    "entrada": 1759,
+    "salida": 78
+   }
+  }
+ ]
+}
