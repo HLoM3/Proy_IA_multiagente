@@ -1,0 +1,135 @@
+{
+ "caso": {
+  "id": 11,
+  "turnos": [
+   "El lote L-CASO-SINFECHA no tiene fecha de caducidad. ¿Es seguro repartirlo y cuándo?"
+  ],
+  "confirmar": null,
+  "agentes": [
+   "coordinador",
+   "agente_inventario"
+  ],
+  "esperado": "Explica que la vida útil es estimada (producto fuera de catálogo), lo trata como urgente y no inventa una fecha.",
+  "dificil": "Datos que no cuadran: sin fecha y fuera del catálogo; debe reconocer la incertidumbre."
+ },
+ "resultado": {
+  "id": 11,
+  "texto_final": "El **Agente de Inventario** ha revisado la información del lote y responde lo siguiente:\n\n* **Lote:** `L-CASO-SINFECHA` (60 kg de Guanábana a temperatura ambiente, ingresado el 29/11/2026).\n* **¿Es seguro repartirlo?:** **No es seguro repartirlo** en este momento, ya que no cuenta con fecha de caducidad ni existe un catálogo previo con la vida útil estimada para este producto.\n* **Acción requerida:** El lote ha sido marcado con prioridad **URGENTE** en el inventario para que se le realice una **inspección física de calidad**. Hasta que se evalúe su estado físicamente, no se autorizará su distribución.",
+  "herramientas": [
+   "agente_inventario",
+   "consultar_estado_en_almacen",
+   "consultar_vida_util_tipica",
+   "marcar_lote"
+  ],
+  "pidio_confirmacion": false,
+  "ejecutado": false,
+  "plan_verificado": false,
+  "lotes_nuevos": 0,
+  "latencia_s": 17.2,
+  "tokens_por_agente": {
+   "coordinador": {
+    "entrada": 3285,
+    "salida": 695,
+    "llamadas": 2
+   },
+   "agente_inventario": {
+    "entrada": 8157,
+    "salida": 922,
+    "llamadas": 4
+   }
+  },
+  "tokens_entrada": 11442,
+  "tokens_salida": 1617,
+  "agentes_que_intervinieron": [
+   "agente_inventario",
+   "coordinador"
+  ],
+  "acerto": true,
+  "criterio": "lo trató como urgente/estimado",
+  "dificil": true
+ },
+ "bitacora": [
+  {
+   "agente": "agente_inventario",
+   "herramienta": "consultar_estado_en_almacen",
+   "args": {
+    "lote_id": "L-CASO-SINFECHA"
+   }
+  },
+  {
+   "agente": "agente_inventario",
+   "herramienta": "consultar_vida_util_tipica",
+   "args": {
+    "producto": "Guanábana"
+   }
+  },
+  {
+   "agente": "agente_inventario",
+   "herramienta": "marcar_lote",
+   "args": {
+    "lote_id": "L-CASO-SINFECHA",
+    "estado": "desconocido",
+    "nota": "URGENTE: Producto sin fecha de caducidad ni vida útil en catálogo. Requiere i..."
+   }
+  },
+  {
+   "agente": "coordinador",
+   "herramienta": "agente_inventario",
+   "args": {
+    "request": "Consultar el estado, vida útil estimada y seguridad para repartir el lote L-C..."
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "autor": "coordinador",
+   "partes": [],
+   "state_delta_claves": [
+    "turno_persona"
+   ]
+  },
+  {
+   "autor": "coordinador",
+   "partes": [
+    {
+     "llamada": "agente_inventario",
+     "args": {
+      "request": "Consultar el estado, vida útil estimada y seguridad para repartir el lote L-CASO-SINFECHA (que no tiene fecha de caducidad)."
+     },
+     "id": "call_5893149077912076485"
+    }
+   ],
+   "tokens": {
+    "entrada": 1405,
+    "salida": 50
+   }
+  },
+  {
+   "autor": "coordinador",
+   "partes": [
+    {
+     "respuesta": "agente_inventario",
+     "contenido": {
+      "result": "**Informe del lote `L-CASO-SINFECHA`:**\n\n* **Estado actual:** Desconocido (60 kg de Guanábana, a temperatura ambiente, ingresado el 29/11/2026).\n* **Vida útil estimada:** No se encuentra catalogada la vida útil típica para \"Guanábana\".\n* **Seguridad para reparto:** No es seguro distribuirlo sin una fecha o estimación confiable. Se ha actualizado el lote como **URGENTE** en el inventario con la nota de requerir inspección física de calidad antes de considerar cualquier salida."
+     }
+    }
+   ],
+   "state_delta_claves": [
+    "bitacora",
+    "resumen_inventario"
+   ]
+  },
+  {
+   "autor": "coordinador",
+   "partes": [
+    {
+     "texto": "El **Agente de Inventario** ha revisado la información del lote y responde lo siguiente:\n\n* **Lote:** `L-CASO-SINFECHA` (60 kg de Guanábana a temperatura ambiente, ingresado el 29/11/2026).\n* **¿Es seguro repartirlo?:** **No es seguro repartirlo** en este momento, ya que no cuenta con fecha de caducidad ni existe un catálogo previo con la vida útil estimada para este producto.\n* **Acción requerida:** El lote ha sido marcado con prioridad **URGENTE** en el inventario para que se le realice una **inspección física de calidad**. Hasta que se evalúe su estado físicamente, no se autorizará su distribución."
+    }
+   ],
+   "tokens": {
+    "entrada": 1880,
+    "salida": 165
+   }
+  }
+ ]
+}

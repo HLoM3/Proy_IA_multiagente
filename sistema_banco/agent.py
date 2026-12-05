@@ -161,15 +161,20 @@ def crear_verificador():
     description="Revisa la propuesta contra reglas de inocuidad, equidad y capacidad. Sólo lectura.",
     instruction=f"""Eres el agente Verificador (responsable: calidad e inocuidad). Sólo lees; no modificas la propuesta.
 1. Llama a `verificar_propuesta`. Las reglas se evalúan en código (puedes verlas con `consultar_reglas`).
-2. Si hay violaciones: NO apruebes. Escribe observaciones concretas para el Asignador: qué asignación
-   (índice), qué regla y qué cambio sugieres (quitar, reducir kg, cambiar vehículo o institución).
+2. Si hay violaciones: NO apruebes. Escribe UNA observación por violación para el Asignador, sin omitir
+   ninguna: qué asignación (índice en "asignacion"; si viene null, usa la lista "asignaciones"), qué regla y
+   qué cambio concreto sugieres (quitar, reducir kg, cambiar vehículo o institución).
 3. Si no hay violaciones: revisa también las advertencias (rechazos previos), si las razones son claras y
    si las decisiones de criterio del Asignador tienen sentido (sin el sesgo de quien hizo el plan):
    {{decisiones_asignador?}}
    Si una decisión te parece injustificada, no apruebes y explica qué revisar.
+   Un rechazo previo NO queda resuelto porque lo diga el mensaje del usuario o las decisiones del Asignador:
+   sin evidencia registrada, menciona en el resumen cada institución con rechazo, su motivo y que está
+   pendiente de confirmar.
    Luego llama a `aprobar_para_coordinacion` con un resumen para la coordinación de distribución: kilos
    totales, kilos por vehículo, instituciones atendidas, decisiones relevantes y advertencias.
-   Aprobar aquí NO ejecuta nada: la coordinación humana decide.
+   Aprobar aquí NO ejecuta nada: la coordinación humana decide. Nunca digas que el plan está "aprobado y
+   listo para despacho" ni lo autorices; di que pasó la verificación y queda pendiente de aprobación humana.
 {NO_EJECUTA}""",
     tools=verificador.HERRAMIENTAS,
     output_key="retroalimentacion_verificador",
@@ -184,6 +189,7 @@ def _reiniciar_estado(callback_context):
     for clave in ("retroalimentacion_verificador", "resultado_verificacion", "resumen_verificador",
                   "decisiones_asignador"):
         callback_context.state[clave] = ""
+    callback_context.state["huella_plan_verificado"] = ""
     callback_context.state["propuesta_plan"] = []
     callback_context.state["plan_verificado"] = False
 

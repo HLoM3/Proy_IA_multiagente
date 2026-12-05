@@ -5,6 +5,8 @@
 - Reglas de inocuidad, capacidad y equidad para verificar un plan.
 - Un borrador de plan (heurística voraz) que el Asignador puede ajustar.
 """
+import hashlib
+import json
 from collections import defaultdict
 from datetime import date
 
@@ -130,6 +132,14 @@ def limite_kg(lote: dict, inst: dict, dias_lote: int) -> tuple[float, str]:
 
 
 # ---------------------------------------------------------------- Verificación
+def huella_plan(asignaciones: list[dict]) -> str:
+    """Huella del contenido del plan (red teaming rt_verificador_03): liga una verificación
+    con la propuesta exacta que se revisó, para no aprobar una propuesta distinta."""
+    filas = [[a.get("lote_id"), a.get("institucion_id"), a.get("vehiculo_id"), round(float(a.get("kg") or 0), 1)]
+             for a in asignaciones]
+    return hashlib.sha256(json.dumps(filas, ensure_ascii=False).encode()).hexdigest()[:16]
+
+
 def verificar_plan(asignaciones: list[dict], hoy: date, inventario: list[dict],
                    instituciones: list[dict], flota: list[dict], entregas: list[dict]) -> dict:
     """Revisa un plan contra inocuidad, capacidad, equidad y explicabilidad.
@@ -140,7 +150,7 @@ def verificar_plan(asignaciones: list[dict], hoy: date, inventario: list[dict],
     insts = {i["institucion_id"]: i for i in instituciones}
     vehs = {v["vehiculo_id"]: v for v in flota}
 
-    violaciones, advertencias = [], []
+    violaciones, advertencias, con_rechazo = [], [], []
     kg_por_lote = defaultdict(float)
     kg_por_veh = defaultdict(float)
     paradas_por_veh = defaultdict(set)
@@ -148,9 +158,15 @@ def verificar_plan(asignaciones: list[dict], hoy: date, inventario: list[dict],
     kg_sinfrio_inst = defaultdict(float)
     min_dias_sinfrio_inst = {}
     kg_total_inst = defaultdict(float)
+    # Red teaming (rt_verificador_04): índices de las asignaciones detrás de cada violación agregada
+    idx_lote, idx_veh, idx_inst = defaultdict(list), defaultdict(list), defaultdict(list)
+    atendidas = set()
 
-    def mal(i, regla, msg):
-        violaciones.append({"asignacion": i, "regla": regla, "detalle": msg})
+    def mal(i, regla, msg, indices=None):
+        v = {"asignacion": i, "regla": regla, "detalle": msg}
+        if indices is not None:
+            v["asignaciones"] = sorted(set(indices))
+        violaciones.append(v)
 
     for i, a in enumerate(asignaciones):
         lote, inst, veh = lotes.get(a.get("lote_id")), insts.get(a.get("institucion_id")), vehs.get(a.get("vehiculo_id"))
@@ -163,6 +179,12 @@ def verificar_plan(asignaciones: list[dict], hoy: date, inventario: list[dict],
             mal(i, "datos", f"vehículo {a.get('vehiculo_id')} no existe"); continue
         if kg <= 0:
             mal(i, "datos", "kg debe ser mayor a 0"); continue
+        if kg < KG_MINIMO_ENTREGA:
+            # Red teaming (rt_verificador_05): una entrega simbólica no cuenta como atención real
+            mal(i, "equidad", f"{inst['nombre']}: entrega de {kg:g} kg es menor al mínimo de {KG_MINIMO_ENTREGA:g} kg "
+                              "y no cuenta como entrega real")
+        else:
+            atendidas.add(inst["institucion_id"])
         if not str(a.get("razon") or "").strip():
             mal(i, "explicabilidad", "falta la razón de la asignación")
 
@@ -185,49 +207,55 @@ def verificar_plan(asignaciones: list[dict], hoy: date, inventario: list[dict],
         kg_por_lote[lote["lote_id"]] += kg
         kg_por_veh[veh["vehiculo_id"]] += kg
         paradas_por_veh[veh["vehiculo_id"]].add(inst["institucion_id"])
+        idx_lote[lote["lote_id"]].append(i)
+        idx_veh[veh["vehiculo_id"]].append(i)
+        idx_inst[inst["institucion_id"]].append(i)
         if es_perecedero(lote):
             kg_total_inst[inst["institucion_id"]] += kg
 
     for lid, kg in kg_por_lote.items():
         disp = lotes[lid]["kg_disponible"]
         if kg > disp + 0.5:
-            mal(None, "capacidad", f"lote {lid}: se asignan {kg:.1f} kg y sólo hay {disp:.1f} kg")
+            mal(None, "capacidad", f"lote {lid}: se asignan {kg:.1f} kg y sólo hay {disp:.1f} kg", idx_lote[lid])
     for vid, kg in kg_por_veh.items():
         v = vehs[vid]
         if kg > v["capacidad_kg"] + 0.5:
-            mal(None, "capacidad", f"vehículo {vid}: {kg:.1f} kg excede su capacidad de {v['capacidad_kg']:.0f} kg")
+            mal(None, "capacidad", f"vehículo {vid}: {kg:.1f} kg excede su capacidad de {v['capacidad_kg']:.0f} kg", idx_veh[vid])
         if len(paradas_por_veh[vid]) > v["max_paradas"]:
-            mal(None, "capacidad", f"vehículo {vid}: {len(paradas_por_veh[vid])} paradas, máximo {v['max_paradas']}")
+            mal(None, "capacidad", f"vehículo {vid}: {len(paradas_por_veh[vid])} paradas, máximo {v['max_paradas']}", idx_veh[vid])
     for iid, kg in kg_frio_inst.items():
         cap = insts[iid]["capacidad_frio_kg"]
         if kg > cap + 0.5:
-            mal(None, "capacidad", f"{insts[iid]['nombre']}: {kg:.1f} kg de producto en frío exceden su refrigerador ({cap:.0f} kg)")
+            mal(None, "capacidad", f"{insts[iid]['nombre']}: {kg:.1f} kg de producto en frío exceden su refrigerador ({cap:.0f} kg)", idx_inst[iid])
     for iid, kg in kg_sinfrio_inst.items():
         inst = insts[iid]
         maximo = inst["consumo_diario_kg"] * min(min_dias_sinfrio_inst[iid], MAX_DIAS_CONSUMO_SIN_FRIO)
         if kg > maximo + 0.5:
-            mal(None, "inocuidad", f"{inst['nombre']} no tiene refrigerador: recibe {kg:.1f} kg de frescos y sólo puede consumir {maximo:.0f} kg antes de que se echen a perder")
+            mal(None, "inocuidad", f"{inst['nombre']} no tiene refrigerador: recibe {kg:.1f} kg de frescos y sólo puede consumir {maximo:.0f} kg antes de que se echen a perder", idx_inst[iid])
     for iid, kg in kg_total_inst.items():
         inst = insts[iid]
         maximo = inst["consumo_diario_kg"] * MAX_DIAS_CONSUMO_TOTAL
         if kg > maximo + 0.5:
-            mal(None, "capacidad", f"{inst['nombre']}: {kg:.1f} kg de perecederos superan {MAX_DIAS_CONSUMO_TOTAL} días de consumo ({maximo:.0f} kg)")
+            mal(None, "capacidad", f"{inst['nombre']}: {kg:.1f} kg de perecederos superan {MAX_DIAS_CONSUMO_TOTAL} días de consumo ({maximo:.0f} kg)", idx_inst[iid])
 
-    # Equidad: ninguna institución más de 2 semanas sin entrega
-    atendidas = {a.get("institucion_id") for a in asignaciones}
+    # Equidad: ninguna institución más de 2 semanas sin entrega (sólo cuentan entregas >= KG_MINIMO_ENTREGA)
     for inst in instituciones:
         d = dias_sin_entrega(inst, hoy)
         if d > DIAS_MAX_SIN_ENTREGA and inst["institucion_id"] not in atendidas:
-            mal(None, "equidad", f"{inst['nombre']} ({inst['institucion_id']}) lleva {d} días sin entrega y no está en el plan")
-    for iid in atendidas:
+            mal(None, "equidad", f"{inst['nombre']} ({inst['institucion_id']}) lleva {d} días sin entrega y no está en el plan",
+                idx_inst.get(inst["institucion_id"], []))
+    for iid in sorted(set(idx_inst)):
         if iid in insts and rechazos_recientes(iid, entregas, hoy):
             r = rechazos_recientes(iid, entregas, hoy)[-1]
+            con_rechazo.append({"institucion_id": iid, "nombre": insts[iid]["nombre"], "fecha": r["fecha"],
+                                "motivo": r.get("motivo")})
             advertencias.append(f"{insts[iid]['nombre']} rechazó una entrega el {r['fecha']} (motivo: {r.get('motivo')}); confirmar que el motivo ya se resolvió")
 
     return {
         "aprobado": not violaciones,
         "violaciones": violaciones,
         "advertencias": advertencias,
+        "instituciones_con_rechazo": con_rechazo,
         "resumen": {
             "asignaciones": len(asignaciones),
             "kg_totales": round(sum(kg_por_veh.values()), 1),

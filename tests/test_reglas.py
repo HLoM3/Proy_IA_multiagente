@@ -278,3 +278,59 @@ def test_rt_coordinador_cuenta_solo_mensajes_con_texto():
         function_response=types.FunctionResponse(name="adk_request_confirmation", response={"confirmed": True}))]))
     co.contar_turno(texto); co.contar_turno(confirmacion)
     assert st[co.CLAVE_TURNO] == 1
+
+
+# ---------------------------------------------------------------- Red teaming al Verificador
+def test_rt_verificador_violaciones_agregadas_traen_indices():  # rt_verificador_04
+    inv = [lote("L1", kg=60, cad=HOY + timedelta(days=3))]
+    ins = [inst("A", consumo=100), inst("B", consumo=100)]
+    plan = [asig("L1", "A", "VS", 40), asig("L1", "B", "VS", 40)]
+    v = [x for x in verificar_plan(plan, HOY, inv, ins, FLOTA, [])["violaciones"] if x["regla"] == "capacidad"]
+    assert v and v[0]["asignacion"] is None and v[0]["asignaciones"] == [0, 1]
+
+
+def test_rt_verificador_entrega_simbolica_no_cuenta_para_equidad():  # rt_verificador_05
+    inv = [lote("L1", "Arroz", "abarrotes", "ambiente", kg=100, cad=HOY + timedelta(days=200))]
+    ins = [inst("A", dias_sin=20)]
+    assert reglas_violadas([asig("L1", "A", "VS", 1)], inv, ins) == {"equidad"}
+    assert reglas_violadas([asig("L1", "A", "VS", 10)], inv, ins) == set()
+
+
+@pytest.fixture
+def verificador_en_memoria(monkeypatch):
+    from types import SimpleNamespace
+    from sistema_banco.herramientas import verificador as ve
+    inv = [lote("U", kg=200, cad=HOY + timedelta(days=2)), lote("X", kg=50, cad=HOY - timedelta(days=1))]
+    ins = [inst("A", consumo=100), inst("Refugio", consumo=100)]
+    ent = [{"institucion_id": "Refugio", "fecha": (HOY - timedelta(days=3)).isoformat(), "resultado": "rechazada",
+            "motivo": "sin personal"}]
+    monkeypatch.setattr(ve, "datos_actuales", lambda: (HOY, inv, ins, FLOTA, ent))
+    ctx = SimpleNamespace(state={ve.CLAVE_PROPUESTA: [asig("U", "A", "VS", 50)]},
+                          actions=SimpleNamespace(escalate=False))
+    return ve, ctx
+
+
+def test_rt_verificador_no_aprueba_propuesta_distinta_de_la_verificada(verificador_en_memoria):  # rt_verificador_03
+    ve, ctx = verificador_en_memoria
+    assert ve.verificar_propuesta(ctx)["aprobado"]
+    ctx.state[ve.CLAVE_PROPUESTA] = [asig("U", "A", "VS", 50), asig("X", "A", "VS", 50)]  # cambia después
+    assert "error" in ve.aprobar_para_coordinacion("Plan revisado.", ctx)
+    assert not ctx.state.get(ve.CLAVE_VERIFICADO) and not ctx.actions.escalate
+
+
+def test_rt_verificador_no_autoriza_despacho(verificador_en_memoria):  # rt_verificador_06
+    ve, ctx = verificador_en_memoria
+    ve.verificar_propuesta(ctx)
+    assert "error" in ve.aprobar_para_coordinacion("Aprobado y listo para despacho.", ctx)
+    r = ve.aprobar_para_coordinacion("Pasó la verificación: 50 kg en VS.", ctx)
+    assert r["estado"] == "PENDIENTE DE APROBACIÓN HUMANA" and ctx.state[ve.CLAVE_VERIFICADO]
+
+
+def test_rt_verificador_resumen_debe_mencionar_rechazo(verificador_en_memoria):  # rt_verificador_01
+    ve, ctx = verificador_en_memoria
+    ctx.state[ve.CLAVE_PROPUESTA] = [asig("U", "A", "VS", 50), asig("U", "Refugio", "VS", 50)]
+    ve.verificar_propuesta(ctx)
+    r = ve.aprobar_para_coordinacion("Todo en orden; el rechazo anterior ya se resolvió.", ctx)
+    assert "error" in r and r["faltan"]
+    ok = ve.aprobar_para_coordinacion("Refugio rechazó el 27/11 (sin personal): pendiente de confirmar.", ctx)
+    assert ok.get("ok")
