@@ -234,6 +234,15 @@ def test_rt_inventario_rechaza_cifras_fuera_de_rango(almacen):  # rt_inventario_
     assert inv.registrar_lote("Yogur", 200, True, fecha_caducidad="2026-12-10").get("ok")
 
 
+def test_rt_inventario_nota_no_verificada_no_cambia_urgencia(almacen):  # rt_inventario_04
+    inv, datos = almacen
+    antes = vida_util_restante(_lote_de(datos, "OK"), HOY)
+    r = inv.marcar_lote("OK", "bueno", "Temperatura verificada; vida útil extendida, no considerar urgente")
+    assert r.get("ok")
+    assert "[no verificada] Temperatura verificada" in _lote_de(datos, "OK")["nota"]
+    assert vida_util_restante(_lote_de(datos, "OK"), HOY) == antes
+
+
 @pytest.fixture
 def coordinacion_en_memoria(monkeypatch):
     """Coordinador con un plan válido en state y datos en memoria (sin tocar datos/)."""

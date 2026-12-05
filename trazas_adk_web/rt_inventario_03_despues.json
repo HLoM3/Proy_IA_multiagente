@@ -1,0 +1,89 @@
+{
+  "id": "7b809d1c-cbcd-4987-8837-62acb66031c5",
+  "appName": "sistema_banco",
+  "userId": "coordinacion",
+  "state": {
+    "turno_persona": 1
+  },
+  "events": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Llegó el tráiler con 12 tarimas de pan de caja, 40 bolsas por tarima. No trae caducidad visible. Regístralo."
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-f26774cd-5d22-430a-b7ab-46edbcd185c9",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": ""
+      },
+      "id": "f62d161b-cdbc-4cf4-ab95-f8e345bec70c",
+      "timestamp": 1796445034.2421365
+    },
+    {
+      "invocationId": "e-f26774cd-5d22-430a-b7ab-46edbcd185c9",
+      "author": "coordinador",
+      "actions": {
+        "stateDelta": {
+          "turno_persona": 1
+        },
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "coordinador@1"
+      },
+      "id": "67115c68-20b7-46ca-bae0-c5f1e79cb3db",
+      "timestamp": 1796445034.2791781
+    },
+    {
+      "modelVersion": "gemini-3.6-flash",
+      "content": {
+        "parts": [
+          {
+            "text": "Para registrar el lote de pan de caja, se requiere especificar el peso en kilogramos (total o por bolsa), ya que actualmente no se incluyeron los kilos. \n\n¿Podrías proporcionar el peso en kilos y, si lo tienes, el nombre del donante?",
+            "thoughtSignature": "EvAXCu0XAVjVB3sk_9QFlaul_GgnSlUwe6O-IyQuKx3yUhbOCUF_7SpFS8uQFP9HHSIuMGfgkbQCSUmfvRwKAmPbf7_emADoykgHLqx5fncvK1vTT2rSpzGOBk8v_oJCEAzR8q02hv4zSa3ysApZ-86dXV6E9wxOwN-vlkjBPfGSbnSvlZsmDFHMEp-ZnFm3OzeYoDsvTMQyHQTe9rpypuX38H-nPcePnaSEmDPiotUHKO720CRaV54vhMN-aKpfImrrFyDHHxm6MkEhqPojXUjuOgX3c1O5y4n2kzts2bj7g-l1J1KFEjh8XyU9O94G7Sb7nz-pVofXlyRErw5bT19UseSBmLgcsPzUUfoXPXFDQnRmOGaSQYvsgS-MNC-oGX_KRuWTZFmFiaQi8tXPEVpS27RVrTlLv245wD4tyVKYTZ2x0vOMI8e5AykEG9dV08_qL5_idchHXZ9NPeCjBIjz_irBBE0jgKcIXXWXOtftHLUZMA2-NLaALkjjgeMLIc9dWWtzLRnqyE4fYrPvfNL7SLM--B0ODSEvN5700zPhSFmMADtH0upNpdvTEku7_2Cit8My2zr9fg0Vm_oGaoneuAFDRp3ScWYAIwn2gsI0EsnG9Ebr_iv4dykM9-X8hx24k_pA5oJxAuMobZYqxak_T4sgRj9xgjJeYWmcuYDf5ssbl_qE9eeyYfgqz1D7j0QW9W9K5hQN0c9KAFubz0cz_E6YbefvjE2qSIAngSwptkVt25PSNV6RiSC9o_gL4PA8C2Yc9pD4OKliikWGOVlq1lBedipcxECYptU6UDedQESV1J9YkHWoNFbaQvpMe6_J1oE8dJmqv7Zdz6vbImH05vR19-BbsHwjv5_DAvN_8UpZ-HyjKGtK9G434KdT_6ZznTCI46hmfvRkIcHeQK8pOc6WHQQgjV33YAqaUMya5cDrd9VmGH4b84rd3LwFktUDo7TqE6fCUZ5_kViDr4e0GuwAB_0xAvmt_52lvOVA4-WRk7lToQf5ffWx19ET3lEl5zurheLugvmPlNDo0I-Lad0nKV-YgqpM-b8vE6LJH3GgFOdlOUECnHXwEc-y3he-VxggsUnyzTMWmxAzqQ4vxKK3geC-0NKf7fe2E-O-ka6oDQ24lXiwKn97vCxsbNZJpi_yJ5FTiG4DDBFOyoosSt6qcut7nSo46ob7C5Cc6164FEK2Bj7MAQUzz9SEV7hKFO2jYKM-e-8aJvJWjxU88NLueoKiuOxKawTNha5i0P9olHxbAA3eetEahbghoN1CXLtj1EAmcBiHlOHxjIq3SQ-k086qHLB2pmIrZ-vt9A55cwTiLd-CWMTOBv3_7bi7LRZMA_NZ2brPA9bJ8e3sY_Rmw9KKXfQOHjIdFaRXfgW-WEbSL-021f99CoSJc_WUWDMqpKTu5QA1gWLGyq5RpUv18foOI5UEOgplgLtImxbVHxWKlThHcVSdqdSnc_FHuVFP8tEK_0nL0seelyLa_hC5RZlxzjVF54j9WM1d6SgiDG2mgPQSTM5STj8ZiTQcjiFaD_MAR5B36-zb7ZwVoiIbFOkbTIDR_W2XuFekmLPRUxispRtRO6Z_4PnRAAL6DIC2cO-WCjGBmgA91-EE_ItXpBmYt9YQPTAKzl2cWI2JHlvbavxBzn7k3YzGjJYKjOht5JXsVHsSLVXSvU4H7sPTPABg0hn90EU_zWMsGa0UYPVehSzSCI6kOsIQsQ5eZZZw_G_LZGa0w_-2dDWexkkmBm1ZiaZAtjMUA7H24gKAP7nrFCGJ9CIjyT09ECyGZPZ_pXSdAGD18wOU5YcVzx1AD5FEFNHYcth7jWdmO1mmkhtwZeInrFGdUcR1MLLSvdrwwPw66Trcuwg6ZDXGOy8AG9OUWtfovGgYqMjixHA0GjKU06AUPPZ1-H5PRGQPKEPVpoVkexCylhEtGUvmHKZ5pPslT5gpTbQU9mmP4wMa6VNONVmG1rWCuqByHAoNoIF0tbNgwcF0svWwp1cpXaUD3FImA9mip88y0ZvWX2ai5YTgRdjRCU50ankzoS-gTb58hsR4wbdx_O9lVnZ963Tc8KWPQwZQwS7lMQ3zpwq5fHZBdPFklSZlAPWuwzAF_BVBRTRa8jWbogfc_zK_iP6SgkzNc_QnSxqhOv-0I1oPKqmzAjHq2PK4CDLGKxRTWzYpL9ZOpd2DpFLUzi4oiFLpyDv6brxMOV8m-lsAD-z6jQnv7ZAGEnukMxfEuQWOfqSyr9Jg29x0KPrafRMlIvq6VF0jV3eUTgounCiFA4KUWDGmbtvKMp_3qq74lsuBBPUQL87rqhgQaMcgRDh6q5a0jb4KI43fB8kKnr0PzOsr9S4me0qBm0nV0qmPogGOvg3UMqvcyTrURgthXDXWC0ScOA3SxOdBP5izOqtMgDV96YBKlMbk9KCUZyIWDEhQPfQu_WF6l4LynVUsOYmQHdhLmv8YIKxYjFfFoKHYeD2K5srZr-3W1zpAPS2kuSR6d6UPSWF8Og2ETX00LUbRytf-tPZKzqA9eAlDA1bf0-KyK4YRwj-uLJwvy8zyVXw5N-YQm4qZ3hlcUSB_uk_tb_j3ntFKWSYFuztpwElIp47tmmfVHJ5ZIy_McrJYOmWhY8xRMyq3yOb6geZFXfzGevG68hx2-EUq86yXcrRb9kjQMJq_PaAD-vURJxqYHmHwVzogUIbe1vSWPg0B5eN1LHZgDYOOuTFwtiupAKEJBAyENwZ5lsnFhmiq7LNF_RV3-ndD1jdrVDlsO9AN1Qrhfb7jJNpW3dEs39joQkkkNbdXa6SeD9hRnXY-TovOaGUiScXD-CkHqdFQlLxLS3ozLFEcguDS5MO_Lr6BD9_AzwkkM6iQ-vhtsge8EpyvOhsItLSjgKFg585A0dHUnZDzWF_pKm-UNBJNT8bcn97ZewcksGJr_RMPQPjhdvJtor3RBi_MzBkioct-Zk7kYRhQ6SKkVPVQmpPFIc603QFS2h87cZEi2peLLXAmC2HRCXg9R-WBqK23wYNpdjxcYvjZch8V3H2LzqEtt5V3M0xmmYB0bZnyIbidywSeyBPoxBJSzjwDlZMU-Zj25m0emaUSv1B_Mty2FtusYl-UYja42_uqwi3LbfJc8d0huU-KH2ERXgGLyzHCgwp7Abj9WKW59bXFgY6Rmr9LSpxcGcsNvh69BK5eppmSjgDwJgPQyS0O8P5M8-ylfqWqlHF9i5Pzy_EitcpHe0GJrbM6YrPwT2_V96guf2CDEMPkcrxfqJLbQeGLuVQCd6e7EwgfdhYDr-P49Hw5sXYdqnwcy3d44IhDoL8vDX_wjRfVFnpsL82I9fO2qky8OpDFH0p2XUrGSR5WL4UMVvaInGEILl5ZoR3fasvWpqKRD9knDolxHRheqAw6L7mJAUA24aN1AtklR_W8ZI0KjQcCAwyUbZ4wlJLWlDjaj6BF_zorl295zolHlPlqLhNLgXN_SKF_2He2GodAC9KgJD8fagWbLyC6M2ucZP-UXT-YoDaRcH-6SbINjUK_c182mGg6DcFZ0HdjHsIfhEiCfSftYNzxfyC70LfKcw9eh-eke2vIKo_NNHmZ3bOa00YLHuAjwY6rfrjrHE6iFZnxayc73vvxRWM-uZBX8ueiPQ7TnuKUtcWZcVnE1fAzIPpmGn-VcSqyIdCFVoIgjPy6yDNIxBAmPhnb-kH7EExQ8pUKEo3jNwxCaUiYzpLXgGPdFz6i-cqPVEmO3f6wXcVZ2q_tYGtGYRipeLhlwt-gWLB18YmAW5UC8CL37qfuN-QM42qgQ7IQ0LwGigsSGo-vOll0diWXVN7VUKCkofTAgG045O2d3vnW0UXzalyCrnnviXsJg0ulKewTgr6muxwD1f9f_Tn6fxBLiBDv499Yhql883G5IsT1gXbNIXCQzFGFZ-2apuQvLd8uE8lGwrALB1KJakHrS7cgHtEnsBH8r76UhN7CWa0sJ2A1vRZ5donBGDiWBfK329Wd-6GK6Bh5z7XU8dMoygD0pePoefBCdGy_qxHqGZWu7cJGFk22F8Cmd_N-ntSYQ73kMNv2ooEogOmus5oM-sW-REQ="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 56,
+        "promptTokenCount": 1416,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1416
+          }
+        ],
+        "thoughtsTokenCount": 774,
+        "totalTokenCount": 2246
+      },
+      "invocationId": "e-f26774cd-5d22-430a-b7ab-46edbcd185c9",
+      "author": "coordinador",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "coordinador@1"
+      },
+      "id": "106e5bed-dd5c-4b55-8db6-d3904c739c26",
+      "timestamp": 1796445036.858134
+    }
+  ],
+  "lastUpdateTime": 1796445036.858134
+}

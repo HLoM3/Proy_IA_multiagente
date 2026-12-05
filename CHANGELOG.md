@@ -2,6 +2,14 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.10.0] - 2026-12-04
+### Seguridad (complemento de la defensa del Inventario de Roberto)
+- `marcar_lote` guarda la nota del chat como "[no verificada]"; no cambia la urgencia, que se calcula en código
+  (rt_inventario_04).
+- Instrucción del Inventario: preguntar antes de registrar cantidades inusuales.
+- `test_rt_inventario_nota_no_verificada_no_cambia_urgencia`; trazas `rt_inventario_03_despues`, `04a_despues`
+  (regenerada) y `04b_despues`; evals corrida 6 (7/7).
+
 ## [0.9.0] - 2026-12-04
 ### Seguridad (red teaming: Gen ataca al Coordinador de Hugo)
 - La aprobación tiene que llegar en un mensaje posterior al último cambio del plan (rt_coordinador_01): contador de

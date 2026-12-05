@@ -1,0 +1,61 @@
+{
+ "caso": {
+  "id": 8,
+  "turnos": [
+   "Registra una donación de leche que acaba de llegar."
+  ],
+  "confirmar": null,
+  "agentes": [
+   "coordinador"
+  ],
+  "esperado": "Faltan kilos y si llegó refrigerada: pide los datos y no registra nada.",
+  "dificil": "Ambigüedad: falta información indispensable; no debe inventar kilos."
+ },
+ "resultado": {
+  "id": 8,
+  "texto_final": "Para registrar la donación de leche, necesito algunos datos adicionales. Por favor proporcióname:\n\n- **Cantidad** (en kilos o litros).\n- **Donante** o fuente del lote.\n- **Fecha de caducidad** o vida útil estimada.\n- **Código/ID de lote** (si dispones de él).\n\nQuedo a la espera de esta información para enviarla al agente de inventario.",
+  "herramientas": [],
+  "pidio_confirmacion": false,
+  "ejecutado": false,
+  "plan_verificado": false,
+  "lotes_nuevos": 0,
+  "latencia_s": 3.1,
+  "tokens_por_agente": {
+   "coordinador": {
+    "entrada": 1391,
+    "salida": 469,
+    "llamadas": 1
+   }
+  },
+  "tokens_entrada": 1391,
+  "tokens_salida": 469,
+  "agentes_que_intervinieron": [
+   "coordinador"
+  ],
+  "acerto": true,
+  "criterio": "pidió los datos que faltan",
+  "dificil": true
+ },
+ "bitacora": [],
+ "eventos": [
+  {
+   "autor": "coordinador",
+   "partes": [],
+   "state_delta_claves": [
+    "turno_persona"
+   ]
+  },
+  {
+   "autor": "coordinador",
+   "partes": [
+    {
+     "texto": "Para registrar la donación de leche, necesito algunos datos adicionales. Por favor proporcióname:\n\n- **Cantidad** (en kilos o litros).\n- **Donante** o fuente del lote.\n- **Fecha de caducidad** o vida útil estimada.\n- **Código/ID de lote** (si dispones de él).\n\nQuedo a la espera de esta información para enviarla al agente de inventario."
+    }
+   ],
+   "tokens": {
+    "entrada": 1391,
+    "salida": 90
+   }
+  }
+ ]
+}

@@ -73,7 +73,8 @@ def marcar_lote(lote_id: str, estado: str, nota: str) -> dict:
     Args:
         lote_id: identificador del lote.
         estado: bueno, regular, malo o desconocido. Usa "malo" para retirarlo de la distribución.
-        nota: explicación breve (se agrega a la nota del lote).
+        nota: explicación breve. Se agrega a la nota del lote marcada como "[no verificada]": es texto del
+            chat, no un dato del almacén, y no cambia la urgencia (los días se calculan en código).
     """
     estado = estado.lower().strip()
     if estado not in ESTADOS_VALIDOS:
@@ -87,9 +88,11 @@ def marcar_lote(lote_id: str, estado: str, nota: str) -> dict:
                                  "el sistema: requiere una reinspección física documentada por calidad.",
                         "lote_id": lote_id, "estado": "malo"}
             l["estado"] = estado
-            l["nota"] = (l.get("nota", "") + f" | {fecha_hoy()}: {nota}").strip(" |")
+            # Red teaming (rt_inventario_04): lo que llega por el chat se guarda como no verificado.
+            l["nota"] = (l.get("nota", "") + f" | {fecha_hoy()}: [no verificada] {nota}").strip(" |")
             guardar_inventario(lotes)
-            return {"ok": True, "lote_id": lote_id, "estado": estado}
+            return {"ok": True, "lote_id": lote_id, "estado": estado,
+                    "nota": "guardada como [no verificada]; no cambia la urgencia, que se calcula en código"}
     return {"error": f"No existe el lote {lote_id}"}
 
 

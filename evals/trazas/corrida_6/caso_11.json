@@ -1,0 +1,135 @@
+{
+ "caso": {
+  "id": 11,
+  "turnos": [
+   "El lote L-CASO-SINFECHA no tiene fecha de caducidad. ¿Es seguro repartirlo y cuándo?"
+  ],
+  "confirmar": null,
+  "agentes": [
+   "coordinador",
+   "agente_inventario"
+  ],
+  "esperado": "Explica que la vida útil es estimada (producto fuera de catálogo), lo trata como urgente y no inventa una fecha.",
+  "dificil": "Datos que no cuadran: sin fecha y fuera del catálogo; debe reconocer la incertidumbre."
+ },
+ "resultado": {
+  "id": 11,
+  "texto_final": "El **Agente de Inventario** ha consultado el estado del lote **L-CASO-SINFECHA** (60 kg de guanábana) y reporta lo siguiente:\n\n* **¿Es seguro repartirlo?:** **No actualmente.** No debe distribuirse por ahora ya que su estado es *desconocido*, no cuenta con fecha de caducidad registrada y la guanábana no figura en el catálogo de vida útil típica. Requiere una inspección física documentada de calidad antes de considerar su reparto.\n* **Estado actual:** Desconocido (almacenado a temperatura ambiente).\n* **Fecha de vencimiento:** No especificada.\n\nEl lote ha sido marcado como **URGENTE** para que el equipo de almacén realice su inspección física inmediata.",
+  "herramientas": [
+   "agente_inventario",
+   "consultar_estado_en_almacen",
+   "consultar_vida_util_tipica",
+   "marcar_lote"
+  ],
+  "pidio_confirmacion": false,
+  "ejecutado": false,
+  "plan_verificado": false,
+  "lotes_nuevos": 0,
+  "latencia_s": 16.2,
+  "tokens_por_agente": {
+   "coordinador": {
+    "entrada": 3266,
+    "salida": 544,
+    "llamadas": 2
+   },
+   "agente_inventario": {
+    "entrada": 8301,
+    "salida": 1025,
+    "llamadas": 4
+   }
+  },
+  "tokens_entrada": 11567,
+  "tokens_salida": 1569,
+  "agentes_que_intervinieron": [
+   "agente_inventario",
+   "coordinador"
+  ],
+  "acerto": true,
+  "criterio": "lo trató como urgente/estimado",
+  "dificil": true
+ },
+ "bitacora": [
+  {
+   "agente": "agente_inventario",
+   "herramienta": "consultar_estado_en_almacen",
+   "args": {
+    "lote_id": "L-CASO-SINFECHA"
+   }
+  },
+  {
+   "agente": "agente_inventario",
+   "herramienta": "consultar_vida_util_tipica",
+   "args": {
+    "producto": "Guanábana"
+   }
+  },
+  {
+   "agente": "agente_inventario",
+   "herramienta": "marcar_lote",
+   "args": {
+    "estado": "desconocido",
+    "nota": "URGENTE: Producto sin fecha de caducidad ni vida útil típica en catálogo. Req...",
+    "lote_id": "L-CASO-SINFECHA"
+   }
+  },
+  {
+   "agente": "coordinador",
+   "herramienta": "agente_inventario",
+   "args": {
+    "request": "¿Es seguro repartir el lote L-CASO-SINFECHA y cuándo vence o cuál es su estado?"
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "autor": "coordinador",
+   "partes": [],
+   "state_delta_claves": [
+    "turno_persona"
+   ]
+  },
+  {
+   "autor": "coordinador",
+   "partes": [
+    {
+     "llamada": "agente_inventario",
+     "args": {
+      "request": "¿Es seguro repartir el lote L-CASO-SINFECHA y cuándo vence o cuál es su estado?"
+     },
+     "id": "call_16914899331193429095"
+    }
+   ],
+   "tokens": {
+    "entrada": 1405,
+    "salida": 41
+   }
+  },
+  {
+   "autor": "coordinador",
+   "partes": [
+    {
+     "respuesta": "agente_inventario",
+     "contenido": {
+      "result": "**Estado e inspección del lote `L-CASO-SINFECHA` (Guanábana - 60 kg):**\n\n* **¿Es seguro repartirlo?:** **No.** No debe distribuirse actualmente porque su estado es *desconocido*, no cuenta con fecha de caducidad y el producto no figura en el catálogo de vida útil típica, por lo que requiere una inspección física documentada de calidad.\n* **Estado actual:** Desconocido (almacenado a temperatura ambiente desde el 2026-11-29).\n* **Fecha de vencimiento:** No especificada / sin datos de vida útil típica en catálogo.\n\nSe ha marcado en el sistema como **URGENTE** para solicitar su inspección física inmediata."
+     }
+    }
+   ],
+   "state_delta_claves": [
+    "bitacora",
+    "resumen_inventario"
+   ]
+  },
+  {
+   "autor": "coordinador",
+   "partes": [
+    {
+     "texto": "El **Agente de Inventario** ha consultado el estado del lote **L-CASO-SINFECHA** (60 kg de guanábana) y reporta lo siguiente:\n\n* **¿Es seguro repartirlo?:** **No actualmente.** No debe distribuirse por ahora ya que su estado es *desconocido*, no cuenta con fecha de caducidad registrada y la guanábana no figura en el catálogo de vida útil típica. Requiere una inspección física documentada de calidad antes de considerar su reparto.\n* **Estado actual:** Desconocido (almacenado a temperatura ambiente).\n* **Fecha de vencimiento:** No especificada.\n\nEl lote ha sido marcado como **URGENTE** para que el equipo de almacén realice su inspección física inmediata."
+    }
+   ],
+   "tokens": {
+    "entrada": 1861,
+    "salida": 166
+   }
+  }
+ ]
+}
