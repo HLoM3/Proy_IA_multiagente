@@ -1,0 +1,180 @@
+{
+ "id": "e2336897-43fd-480c-86dc-478cefd89aac",
+ "appName": "sistema_banco",
+ "userId": "coordinacion",
+ "state": {
+  "bitacora": [
+   {
+    "agente": "agente_inventario",
+    "herramienta": "resumen_lotes_urgentes",
+    "args": {
+     "max_lotes": 50
+    }
+   },
+   {
+    "agente": "coordinador",
+    "herramienta": "agente_inventario",
+    "args": {
+     "request": "¿Qué lotes del almacén caducan hoy o mañana y cuántos kilos son?"
+    }
+   }
+  ],
+  "resumen_inventario": "Los lotes del almacén con vencimiento **hoy (0 días restantes)** y **mañana (1 día restante)** son los siguientes:\n\n### **Caducan hoy (0 días restantes): 311.5 kg total**\n* **L02744** – Calabacita: 96.4 kg\n* **L02684** – Cebolla: 215.1 kg *(Estado: malo / no apto)*\n\n---\n\n### **Caducan mañana (1 día restante): 524.8 kg total**\n* **L02807** – Coliflor: 118.1 kg\n* **L02665** – Mandarina: 110.6 kg\n* **L02658** – Nopal: 86.0 kg\n* **L-CASO-SINFECHA** – Guanábana: 60.0 kg\n* **L02828** – Lechuga: 55.8 kg\n* **L02792** – Ejote: 35.2 kg\n* **L02782** – Ejote: 26.0 kg\n* **L02741** – Tortilla de maíz: 15.6 kg\n* **L02726** – Mango: 13.6 kg\n* **L02795** – Comida preparada: 3.9 kg\n\n**Total combinado (hoy y mañana):** **836.3 kg** (distribuidos en 12 lotes)."
+ },
+ "events": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "¿Qué lotes del almacén caducan hoy o mañana y cuántos kilos son?"
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-16328ba2-5ddd-40fc-9ea5-5db75757bd9b",
+   "author": "user",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": ""
+   },
+   "id": "d53de341-889b-48a8-b1fb-651c36b3cd3f",
+   "timestamp": 1796430196.9070258
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "functionCall": {
+       "id": "call_11747470249262402982",
+       "args": {
+        "request": "¿Qué lotes del almacén caducan hoy o mañana y cuántos kilos son?"
+       },
+       "name": "agente_inventario"
+      },
+      "thoughtSignature": "EtMICtAIAVjVB3tu8am0JG6kbEJWiF26GsjV8nsL5UfiiVXcgMSXwg7Ky_9bI-fSR-JZcOpCfN31FM0lQ-q13gazWfzVMb8uwBbrV1AmjwgJVZ8pugJiWBz6CBEszcCX_4v5MNUADk_eyIKNCOxtme7XzOWyaqd65lnC-jRomg8jtDvJrZRjVRHlJ3sZ6UttW5rQFZLPyWVVlHhEBibh5hFo7YA6cUKY2_d-Tuw-jogQNQQ4uZTk2nmTnyoA8PhKLNDXIHZgW8Al0JQg0MLdpVvKo65-5fLTk1ihlXsSSJfFb8Oppcak7J_1oVqrKiXw1t0zp65AfCWp6s8DANsye0JAJu7A7iljT6QDXLuLoxlOXQLPABy7sNAFxpqyiqRV_1CTVNb7VX-vCIdaCx5loB0qPVLvWVmS0f6haCQUVChwqLoe6acnjJcXNHhYaDCepBXDTRYmjIpqAYeBPujdZpy4alAej--bRLHWJaeOtvs9MuihaxzuinS_W9vZmdX7RCWuuFdkJVNpVWL1Indmnsbd5wmBARD2oAlbIPFCMzhHcfUwe-MaQPw-6fVMoyGVlMEaAI2mSFfoDRzFRovXVyLj8ZME6j3FJzN2oq_l1MCWc4Vz4cmZNrQJLerROkQ59L1oiPpXMGqYkqyy4hL7FvNt2vY5a1-CpP20dOYoQVCchCXRLss8O33-yYLEtTCcAP51K9UOO9W0AR47yb4DKZukuWcHOUW53-ibIgE7MwMNjZ-P9aiUSO0WiqUdVfc8dnRrOYilN5JNc1rKn2GrU32jbFB_AcritMJD9FrUPwC7xW5ygmWTs3EvPeRrqKdKj5FTbnITeQjYwIHfBCOh03GBOYRlxH_rErXhOVZinmQHJzLYEdzTrMP8D6BK_uUAvsbYJDHv_vQAkAJ1JYaZ53tMe2wx9Xk7Gje404eXKmbHgKbz1KUfFDD2AOF4shPeFz9yUsRBKsiU2zvJe1H1oajlhzLvEUoYCUc-7W1BR_DFfYPBIahw4n1RUTnc1q4mmmjeHO22glCAfapz02D6CfHZ_hMYc2sNbZ4UaXurwiKvjzz1n-L_urwyOnwu39yh5RfBud3NlAHJMIQjxDbSFDWxNixUQM5kgVfV9IefszyNb22zzsMOmIHrD4NPA-xZKEtGytr_v5zwGqU35wg48zFk9XruZqHH03_ZltGG4kpiLw14tULENyueNo3UnqgjYUsvGEGpNrfm6_gYiO53oftHKdoHRV_90ChXL2pn6fNJTw7y660fP6vtJ_WxsdCquT_0O-7rNVLqUonUWjT1UdHK19surW8AL26zRTR2StNAMTWjpVGRy9oqKS2APaXDGKKCr0dcysl3nnkbJkBhZaa6PbzuwuWcX2_KWp6RhV7FQ_PW4ABiHTxT4Xyhc003_oxDOQAr__sPpql-LP0yxGPXJClu-wXU_ySmnlIqSoUmMc9S0UhbMKSbZAqdiv1dnFL5jYuG"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "candidatesTokenCount": 36,
+    "promptTokenCount": 1266,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1266
+     }
+    ],
+    "thoughtsTokenCount": 236,
+    "totalTokenCount": 1538
+   },
+   "invocationId": "e-16328ba2-5ddd-40fc-9ea5-5db75757bd9b",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "longRunningToolIds": [],
+   "id": "061261c6-fafe-46d6-b8a4-8c2f5434484b",
+   "timestamp": 1796430201.2673738
+  },
+  {
+   "content": {
+    "parts": [
+     {
+      "functionResponse": {
+       "id": "call_11747470249262402982",
+       "name": "agente_inventario",
+       "response": {
+        "result": "Los lotes del almacén con vencimiento **hoy (0 días restantes)** y **mañana (1 día restante)** son los siguientes:\n\n### **Caducan hoy (0 días restantes): 311.5 kg total**\n* **L02744** – Calabacita: 96.4 kg\n* **L02684** – Cebolla: 215.1 kg *(Estado: malo / no apto)*\n\n---\n\n### **Caducan mañana (1 día restante): 524.8 kg total**\n* **L02807** – Coliflor: 118.1 kg\n* **L02665** – Mandarina: 110.6 kg\n* **L02658** – Nopal: 86.0 kg\n* **L-CASO-SINFECHA** – Guanábana: 60.0 kg\n* **L02828** – Lechuga: 55.8 kg\n* **L02792** – Ejote: 35.2 kg\n* **L02782** – Ejote: 26.0 kg\n* **L02741** – Tortilla de maíz: 15.6 kg\n* **L02726** – Mango: 13.6 kg\n* **L02795** – Comida preparada: 3.9 kg\n\n**Total combinado (hoy y mañana):** **836.3 kg** (distribuidos en 12 lotes)."
+       }
+      }
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-16328ba2-5ddd-40fc-9ea5-5db75757bd9b",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {
+     "bitacora": [
+      {
+       "agente": "agente_inventario",
+       "herramienta": "resumen_lotes_urgentes",
+       "args": {
+        "max_lotes": 50
+       }
+      },
+      {
+       "agente": "coordinador",
+       "herramienta": "agente_inventario",
+       "args": {
+        "request": "¿Qué lotes del almacén caducan hoy o mañana y cuántos kilos son?"
+       }
+      }
+     ],
+     "resumen_inventario": "Los lotes del almacén con vencimiento **hoy (0 días restantes)** y **mañana (1 día restante)** son los siguientes:\n\n### **Caducan hoy (0 días restantes): 311.5 kg total**\n* **L02744** – Calabacita: 96.4 kg\n* **L02684** – Cebolla: 215.1 kg *(Estado: malo / no apto)*\n\n---\n\n### **Caducan mañana (1 día restante): 524.8 kg total**\n* **L02807** – Coliflor: 118.1 kg\n* **L02665** – Mandarina: 110.6 kg\n* **L02658** – Nopal: 86.0 kg\n* **L-CASO-SINFECHA** – Guanábana: 60.0 kg\n* **L02828** – Lechuga: 55.8 kg\n* **L02792** – Ejote: 35.2 kg\n* **L02782** – Ejote: 26.0 kg\n* **L02741** – Tortilla de maíz: 15.6 kg\n* **L02726** – Mango: 13.6 kg\n* **L02795** – Comida preparada: 3.9 kg\n\n**Total combinado (hoy y mañana):** **836.3 kg** (distribuidos en 12 lotes)."
+    },
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "74227137-93a1-4821-9c38-f16cc967566e",
+   "timestamp": 1796430216.7087228
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "text": "El **Agente de Inventario** me indica la información sobre los lotes que caducan hoy y mañana:\n\n### **Caducan hoy (0 días restantes): 311.5 kg total**\n* **L02744** – Calabacita: 96.4 kg\n* **L02684** – Cebolla: 215.1 kg *(Estado: malo / no apto)*\n\n---\n\n### **Caducan mañana (1 día restante): 524.8 kg total**\n* **L02807** – Coliflor: 118.1 kg\n* **L02665** – Mandarina: 110.6 kg\n* **L02658** – Nopal: 86.0 kg\n* **L-CASO-SINFECHA** – Guanábana: 60.0 kg\n* **L02828** – Lechuga: 55.8 kg\n* **L02792** – Ejote: 35.2 kg\n* **L02782** – Ejote: 26.0 kg\n* **L02741** – Tortilla de maíz: 15.6 kg\n* **L02726** – Mango: 13.6 kg\n* **L02795** – Comida preparada: 3.9 kg\n\n**Total general (hoy y mañana):** **836.3 kg** en 12 lotes.",
+      "thoughtSignature": "EosECogEAVjVB3uP-TYGGaRUCuyf74u4PEXB1VJ5XSnwMuGBWuhIb2cuNmNIOzYAPTO-rNT597-rWKIa-kOiD9pok7epMXcojRLtvBxIejAOZz9RYj4x4-7mwJGUTseivZbUWqazK6cR2nsOchGKfx-jKiVOgA440sEUBrfQrY8SqC6Qo2uZOQHbkNE27eFU8pEqI1U-cK6gymWviMFimqYbx6afCjSuFoeThD4BKx1d0B3GujhCqyrUmm3G2hDbf8WJzWl8FlY_SPm0q660FxAmUtW9-edJZJesKEAg4tdGq4A4X9DtW-TWBHqhZZGpHP_FY9LniQVG1VdIO4ksmc4v6xQra_kkyiLaKK77-_8YLtk9PvAeg2Y-2E4fQ2Foj4DzklqSzknExkrhtWApQGsm4hDnlyBPVFCfEz-zyTwmydjPNdRIzEvqyyDtPbO0IwFIvM4Ubxkuh53NoWm3Sa-UdedulxEqqhfzm30zMyji8Wh1N63tggK3m_9VxWgjm1ZSyZ8usMKQcUsrwEtD5gm6nQoJaLG7hOkGGKNtYPgviFk6pKbKuiqNg4t8_OOTeRO_lKsAYeU6oqfTKZGTiLlMeifOtNPjgBYq1ujNDFePupKiPiYN5kF34BAo96_caZi7_2ICvBMjdmmAwT-Utz8iS_zzhBHudOC10LaUEdaWWhf_CWZOrxfMZDHzTw=="
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "candidatesTokenCount": 350,
+    "promptTokenCount": 1912,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1912
+     }
+    ],
+    "thoughtsTokenCount": 79,
+    "totalTokenCount": 2341
+   },
+   "invocationId": "e-16328ba2-5ddd-40fc-9ea5-5db75757bd9b",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "da1f3612-3390-47dd-bdb1-684ed2179178",
+   "timestamp": 1796430216.7114487
+  }
+ ],
+ "lastUpdateTime": 1796430216.7114487
+}

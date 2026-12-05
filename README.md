@@ -57,6 +57,13 @@ ADK mostrará la confirmación de `ejecutar_plan_aprobado`; sólo si confirmas s
 
 Las salidas aprobadas quedan en `salidas/<fecha>/` (salidas de inventario, órdenes de ruta, avisos simulados).
 
+## Despliegue (Cloud Run)
+
+El sistema está desplegado en Cloud Run con la interfaz de adk web: https://banco-alimentos-414976665028.us-central1.run.app/dev-ui/ (app `sistema_banco`).
+Imagen: `Dockerfile`; despliegue: `despliegue/desplegar_cloud_run.ps1` (ver `despliegue/README.md`). La llave de
+Gemini es una llave dedicada con límite de gasto, guardada en Secret Manager. Prueba en la nube:
+`trazas_adk_web/cloud_run_prueba.json`.
+
 ## API keys
 
 En `.env`: `GOOGLE_API_KEY` es la llave por defecto. Cada responsable puede poner la suya en

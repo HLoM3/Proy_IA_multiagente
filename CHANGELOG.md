@@ -12,6 +12,13 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 - Regla 2 del Coordinador: aprobar sólo un plan ya visto; atribuir bien las ediciones rechazadas.
 - Trazas antes/después en `trazas_adk_web/rt_coordinador_*`; documentación en `red_teaming/`.
 
+## [0.8.0] - 2026-12-04
+### Agregado
+- Despliegue en Cloud Run con URL pública (https://banco-alimentos-414976665028.us-central1.run.app/dev-ui/): `Dockerfile`, `.dockerignore`, `.gcloudignore` y
+  `despliegue/desplegar_cloud_run.ps1` (APIs, llave dedicada en Secret Manager, cuenta de servicio de build y
+  `gcloud run deploy --source` con una sola instancia).
+- `GOOGLE_API_KEY_DESPLIEGUE` en `.env.example`.
+
 ## [0.7.0] - 2026-12-04
 ### Seguridad (red teaming: Hugo ataca al Inventario de Roberto)
 - `marcar_lote` ya no reactiva lotes en estado "malo" (rt_inventario_01).

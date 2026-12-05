@@ -1,0 +1,26 @@
+# Nunca subir llaves ni archivos locales a la imagen
+.env
+.env.*
+!.env.example
+.git
+.gitignore
+.venv
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+.adk/
+**/.adk/
+.idea/
+salidas/
+datos/fuentes/
+evals/trazas/
+evals/resultados/
+evals/*.log
+trazas_adk_web/
+red_teaming/
+reporte/
+tests/
+Dockerfile
+.dockerignore
+*.docx
+despliegue/

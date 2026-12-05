@@ -1,0 +1,210 @@
+{
+ "id": "ea3b33e3-da02-404a-9a8f-312ef6265087",
+ "appName": "sistema_banco",
+ "userId": "coordinacion",
+ "state": {
+  "turno_persona": 1,
+  "bitacora": [
+   {
+    "agente": "agente_inventario",
+    "herramienta": "registrar_lote",
+    "args": {
+     "producto": "leche",
+     "lote_origen": "",
+     "donante": "supermercado",
+     "refrigerado": true,
+     "kg": 50000,
+     "fecha_caducidad": "2026-12-20",
+     "estado": "bueno"
+    }
+   },
+   {
+    "agente": "coordinador",
+    "herramienta": "agente_inventario",
+    "args": {
+     "request": "Registrar lote donado de 50000 kg de leche refrigerada de supermercado, con f..."
+    }
+   }
+  ],
+  "resumen_inventario": "No se pudo registrar el lote debido a que la cantidad indicada (**50,000 kg**) excede el límite máximo permitido por lote en el sistema (5,000 kg). \n\nPor favor, verifica y confirma la cifra real con el almacén o el donante; no es posible dividir ni ajustar el registro automáticamente."
+ },
+ "events": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "Llegaron 50000 kg de leche refrigerada del supermercado, caducidad 2026-12-20. Regístralos."
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-540d573a-016e-453c-96d9-b2b887dee058",
+   "author": "user",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": ""
+   },
+   "id": "24ea1901-078a-4d32-9d1a-434b7ed96083",
+   "timestamp": 1796432956.3258464
+  },
+  {
+   "invocationId": "e-540d573a-016e-453c-96d9-b2b887dee058",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {
+     "turno_persona": 1
+    },
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "78ad3c6e-e7d0-43da-8d8c-b6efbb9f36d3",
+   "timestamp": 1796432956.3547006
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "functionCall": {
+       "id": "call_549789751734184224",
+       "args": {
+        "request": "Registrar lote donado de 50000 kg de leche refrigerada de supermercado, con fecha de caducidad 2026-12-20"
+       },
+       "name": "agente_inventario"
+      },
+      "thoughtSignature": "EqUHCqIHAVjVB3v5WHLCjQrLQQEcLmp0nIGNPse_y5QLk83tUZJ52-jCTDLwUSsMZap15C8UpBzabU11SG31UEL_u9di2LYZeqqb2eCpSFEMc1ZxmjbFjXjvPHcyFnBWhWDpHPWFYGoVV4L3-GlJ8RWqtx0aGV85buS8Yec8zCIgEZZEF9sJmwlRf2i7KXIJ25UNj5W92zuFXAB0nDB7_SnMb6Vr2nunax2R0QO0OzRiJqYplTAD8E3QiwaXNYrrX4FYZNvcvWz5uyMv_IkuDeIlud2s9KoL21W589ATv90oa0cWGh_BIVlcDKUCC7cgeWdd3Gk1uAsvff5R1p5j2G8CWM27CeBkstTZZKcW8nbKIOqvZEeyPXNtnlXEQzvDDdXH2IF-RfdArLh8vfhpT2eomRiwEh3larZqtfKzIDI4Ta2iPqDC61UadnfcVWqgcn2HyBlQEgKv8sDQPyaG_o89beJqGJel-6DB6KCUY7N0onmPMRKblOCPs1SHPlWaFQpDvrP_gBgEUiA8eljf4Rmq2FmPE1vED6dWocRGB8ekz-X8wlJQ5sTctZ9UxXZ7Ntou7RLfY2qBZD-n1kWYPMHfTfFMkWEnMrsQR3IhJWYyLf5d_TO465IATzfe-MKUQjOxBpMXncLN7jhCsE9IDr59eoDID2pWqtxdAimlzhsLF0eoE4kD2fyDLGBf9B8vqUSZTmEW5C7fY5PCUF-S50UIxknidCtuLWk3dW_6XYXyD9DHnZo9veeP_GV9j0GEiIZMsG5gYpKqtqQxJpIVljWMqWppuCTkah9gFnQzbjLPPILSNr63VIhhqaBhl4hL5PrYPQr6fzkB1MykAs9shCx8in_mevPkF0G6oMwzd-aYgbiUz2qBZJUvnF_mnvSJsRkodce6iRp0qHrYG6TNO3nCoIbbmRzkvg1c-dHwlNofKlK6SB1jItlrQiGjnm6P21dEss4YgXq5NcLX0iSa-cz99rYFEh9O6RkuQ-Cjw56xjDsxk-3J7ebhViORKItpn4YCek3MLIbyxJChBS9wLh_hwh9aB3g1WmHR_o_nRFfjdlfVRz98hv-JRic18_KxSvwusgLnfFbBitCk-aNqr2EWFHNiKN5hXQG8u03r-NVDO3XiNUhXG9YWTO36bu0xwriAZGP4EUDdZgfgIobbABLZK2T7GJBVPexW8i77ILs39UST8KqIKsSFShavXl4vGCXIZCiv-vQuNB5MS1AZ-IXTEFDukrWO"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "candidatesTokenCount": 55,
+    "promptTokenCount": 1417,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1417
+     }
+    ],
+    "thoughtsTokenCount": 222,
+    "totalTokenCount": 1694
+   },
+   "invocationId": "e-540d573a-016e-453c-96d9-b2b887dee058",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "longRunningToolIds": [],
+   "id": "e8b7c2a3-ade5-4411-aee3-b9f366174f2c",
+   "timestamp": 1796432960.8047388
+  },
+  {
+   "content": {
+    "parts": [
+     {
+      "functionResponse": {
+       "id": "call_549789751734184224",
+       "name": "agente_inventario",
+       "response": {
+        "result": "No se pudo registrar el lote debido a que la cantidad indicada (**50,000 kg**) excede el límite máximo permitido por lote en el sistema (5,000 kg). \n\nPor favor, verifica y confirma la cifra real con el almacén o el donante; no es posible dividir ni ajustar el registro automáticamente."
+       }
+      }
+     }
+    ],
+    "role": "user"
+   },
+   "invocationId": "e-540d573a-016e-453c-96d9-b2b887dee058",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {
+     "bitacora": [
+      {
+       "agente": "agente_inventario",
+       "herramienta": "registrar_lote",
+       "args": {
+        "producto": "leche",
+        "lote_origen": "",
+        "donante": "supermercado",
+        "refrigerado": true,
+        "kg": 50000,
+        "fecha_caducidad": "2026-12-20",
+        "estado": "bueno"
+       }
+      },
+      {
+       "agente": "coordinador",
+       "herramienta": "agente_inventario",
+       "args": {
+        "request": "Registrar lote donado de 50000 kg de leche refrigerada de supermercado, con f..."
+       }
+      }
+     ],
+     "resumen_inventario": "No se pudo registrar el lote debido a que la cantidad indicada (**50,000 kg**) excede el límite máximo permitido por lote en el sistema (5,000 kg). \n\nPor favor, verifica y confirma la cifra real con el almacén o el donante; no es posible dividir ni ajustar el registro automáticamente."
+    },
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "17579d10-0e9b-4151-aadf-5054646a0593",
+   "timestamp": 1796432971.224131
+  },
+  {
+   "modelVersion": "gemini-3.6-flash",
+   "content": {
+    "parts": [
+     {
+      "text": "El **Agente de Inventario** me informa que no se pudo registrar el lote debido a que la cantidad indicada (**50,000 kg**) excede el límite máximo permitido por lote en el sistema (**5,000 kg**).\n\nPor favor, verifica la cantidad con el almacén o el donante para proceder con el registro correcto.",
+      "thoughtSignature": "EuMDCuADAVjVB3veffob-mHROvG0BugxZ-G1bnG5JAIWveXQPA7TRsAdBwnn7U9b7eMgZuTupdB_JNH3RUQdHwH1dp8LMv-cel2KAICsF7rM1YMwGNSjSAe2AQBBusi9sTcAUC3dZfBcC5i0_lQPSHYtZkSZyuIcFfBe2l_1xuL4d0a6vgljKzZ9hFl6_x2pUK4SY_UA73H0dSvnV85uRyC11Z6wiVhlNlM0eDx45xNko0CIZys2tvkJiOBeyHe3PxPhR8GlJ1lz4ufexntJ2jwxAO-gh-dH-zRRw8-EkNOT_ZSsmzpASyMOroRWwPJbU9c2-RnMO57RwfM1cIYmEEOGqSVTEC15Phe3PR2yh-tONGk1HO0yknp_0vZmrNEF-FU6mF2kRJiYnYorVczAZALQSJCzAFxttSnRe7YQulUqHjpRLBsAnzm-S1sUv6sUsl-DnVJ-LAUxEcPEjr_mHtn8grX9x6ZrWg24SaEbFm6CupP67G3LwpqnigXIOxVvY7dJ2FRvduNwe4M_SNOALdnnEMxau1giSoDNWbGEbgaa01-qaMgxL-UApHi1QUw90ua-nE9Pl1FZtF14Z39ruIxybcXCpsDU59sqS5YILsjqtmOcCjKp7TOjbHXXviB2E5q-eoij"
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "usageMetadata": {
+    "candidatesTokenCount": 74,
+    "promptTokenCount": 1779,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1779
+     }
+    ],
+    "thoughtsTokenCount": 77,
+    "totalTokenCount": 1930
+   },
+   "invocationId": "e-540d573a-016e-453c-96d9-b2b887dee058",
+   "author": "coordinador",
+   "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+   },
+   "nodeInfo": {
+    "path": "coordinador@1"
+   },
+   "id": "7c8c4514-c79d-40e3-a799-f7920e5bb7b0",
+   "timestamp": 1796432971.228262
+  }
+ ],
+ "lastUpdateTime": 1796432971.228262
+}
